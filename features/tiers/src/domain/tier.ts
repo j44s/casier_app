@@ -1,6 +1,6 @@
 import { formatIban, isValidIban } from "@casier/core/iban";
 import type { LegalForm } from "@casier/core/mock";
-import { isValidEmail } from "@casier/core/validation";
+import { isEuVat, isSirenOrSiret, isValidEmail, stripWhitespace } from "@casier/core/validation";
 
 /**
  * Référentiel unique des tiers (clients et fournisseurs) de l'entreprise, avec rôles cumulables.
@@ -103,8 +103,6 @@ export const toDraft = ({ id: _id, createdAt: _c, updatedAt: _u, ...draft }: Tie
 export const supportsSiret = (kind: TierKind) =>
   kind === "entreprise-francaise" || kind === "association" || kind === "administration";
 
-const compact = (s: string) => s.replace(/\s/g, "");
-
 /** Valeurs enregistrées : rôles dédupliqués, espaces retirés, SIRET sans espace, TVA en majuscules, IBAN normalisé. */
 const normalizeTier = (d: TierDraft): TierDraft => {
   const roles = TIER_ROLES.filter((r) => d.roles.includes(r));
@@ -113,13 +111,13 @@ const normalizeTier = (d: TierDraft): TierDraft => {
     roles,
     name: d.name.trim(),
     contact: d.contact.trim(),
-    siret: supportsSiret(d.kind) ? compact(d.siret) : "",
+    siret: supportsSiret(d.kind) ? stripWhitespace(d.siret) : "",
     addressingId: d.addressingId.trim(),
     address: d.address.trim(),
     postalCode: d.postalCode.trim(),
     city: d.city.trim(),
     country: d.kind === "entreprise-etrangere" ? d.country.trim() : "",
-    vatNumber: compact(d.vatNumber).toUpperCase(),
+    vatNumber: stripWhitespace(d.vatNumber).toUpperCase(),
     legalForm: d.kind === "entreprise-francaise" ? d.legalForm : "",
     customerNumber: roles.includes("client") ? d.customerNumber.trim() : "",
     supplierNumber: roles.includes("fournisseur") ? d.supplierNumber.trim() : "",
@@ -136,8 +134,8 @@ export function validateTier(draft: TierDraft): Partial<Record<TierField, TierEr
   const errors: Partial<Record<TierField, TierError>> = {};
   if (!d.roles.length) errors.roles = "roles";
   if (!d.name) errors.name = "required";
-  if (d.siret && !/^(\d{9}|\d{14})$/.test(d.siret)) errors.siret = "siret";
-  if (d.vatNumber && !/^[A-Z]{2}[0-9A-Z]{2,13}$/.test(d.vatNumber)) errors.vatNumber = "vatNumber";
+  if (d.siret && !isSirenOrSiret(d.siret)) errors.siret = "siret";
+  if (d.vatNumber && !isEuVat(d.vatNumber)) errors.vatNumber = "vatNumber";
   if (d.email && !isValidEmail(d.email)) errors.email = "email";
   if (d.iban && !isValidIban(d.iban)) errors.iban = "iban";
   return errors;
@@ -187,12 +185,6 @@ export function sanitizeTier(raw: unknown): TierDraft {
   if (first) throw new TierValidationError(first[1], first[0]);
   return draft;
 }
-
-/** « 79338444700017 » → « 793 384 447 00017 » ; SIREN : « 793 384 447 ». */
-export const formatSiret = (siret: string) =>
-  siret.length === 14 || siret.length === 9
-    ? `${siret.slice(0, 3)} ${siret.slice(3, 6)} ${siret.slice(6, 9)} ${siret.slice(9)}`.trim()
-    : siret;
 
 /** Prochain numéro libre (« C-0006 » pour client, « F-0009 » pour fournisseur). */
 export function nextTierNumber(tiers: readonly Tier[], role: TierRole): string {

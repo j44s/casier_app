@@ -8,7 +8,7 @@ import { toast } from "sonner";
 import { pickCompany } from "@casier/account/lib/current-company";
 import { COMPANIES, companyById } from "@casier/core/companies";
 import { formatRelative } from "@casier/core/dates";
-import { isValidEmail } from "@casier/core/validation";
+import { isFrenchPhone, isValidEmail } from "@casier/core/validation";
 import { Button } from "@casier/ui/components/button";
 import { Card } from "@casier/ui/components/card";
 import { Checkbox } from "@casier/ui/components/checkbox";
@@ -20,7 +20,6 @@ import { useLocale, useTranslation } from "@casier/ui/hooks/use-i18n";
 import { cn } from "@casier/ui/lib/utils";
 
 import { OWNER_ROLES, type Owner } from "../domain/company";
-import { isPhone } from "../domain/validation";
 import { Note } from "./parts";
 
 /** « Hier, 14:30 » → « hier, 14:30 » (sans toucher au reste, ex. « PM »). */
@@ -226,7 +225,7 @@ export function OwnersTab({
             owners.some((o) => o.id !== editing.id && o.email.toLowerCase() === editing.email.trim().toLowerCase())
           )
             e.email = t("owners.errors.duplicate");
-          if (editing.phone.trim() && !isPhone(editing.phone)) e.phone = t("owners.errors.phone");
+          if (editing.phone.trim() && !isFrenchPhone(editing.phone)) e.phone = t("owners.errors.phone");
           if (Object.values(e).some(Boolean)) {
             setErrors(e);
             return false;

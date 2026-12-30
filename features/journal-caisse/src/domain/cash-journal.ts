@@ -1,3 +1,5 @@
+import { isIsoDate } from "@casier/core/validation";
+
 /**
  * Journal de caisse (Z de caisse) : types, taux de TVA, mouvements d'espèces, dénominations EUR,
  * calculs de synthèse et validations. Pur : ni React, ni navigateur, ni Node.
@@ -362,17 +364,13 @@ export function dayRecapTotals(state: CashJournalState, date: string): DayRecapT
   };
 }
 
-/** Vérifie qu'une chaîne correspond bien à une date `YYYY-MM-DD`. */
-export const isIsoDay = (value: string | null | undefined): value is string =>
-  Boolean(value && /^\d{4}-\d{2}-\d{2}$/.test(value));
-
 /** Date de la première journée clôturée parmi les caisses configurées (`null` si aucune clôture n'existe). */
 export function firstClosedDate(state: CashJournalState): string | null {
   if (state.registers.length === 0) return null;
   const registerIds = new Set(state.registers.map((r) => r.id));
   let earliest: string | null = null;
   for (const entry of Object.values(state.entries)) {
-    if (!registerIds.has(entry.registerId) || entry.status !== "closed" || !isIsoDay(entry.date)) continue;
+    if (!registerIds.has(entry.registerId) || entry.status !== "closed" || !isIsoDate(entry.date)) continue;
     if (!earliest || entry.date < earliest) earliest = entry.date;
   }
   return earliest;
@@ -389,7 +387,7 @@ function addIsoDays(date: string, offsetDays: number): string {
 function firstRegisterEntryDate(state: CashJournalState, registerId: string): string | null {
   let earliest: string | null = null;
   for (const entry of Object.values(state.entries)) {
-    if (entry.registerId !== registerId || !isIsoDay(entry.date)) continue;
+    if (entry.registerId !== registerId || !isIsoDate(entry.date)) continue;
     if (!earliest || entry.date < earliest) earliest = entry.date;
   }
   return earliest;
@@ -402,7 +400,7 @@ function firstRegisterEntryDate(state: CashJournalState, registerId: string): st
  */
 export function registerBlockingDate(state: CashJournalState, registerId: string, date: string): string | null {
   const start = firstRegisterEntryDate(state, registerId);
-  if (!start || !isIsoDay(date) || date <= start) return null;
+  if (!start || !isIsoDate(date) || date <= start) return null;
   let cursor = start;
   while (cursor < date) {
     const status = state.entries[entryKey(registerId, cursor)]?.status;
@@ -421,7 +419,7 @@ export function previousClosingCash(
   registerId: string,
   date: string,
 ): { date: string; cents: number } | null {
-  if (!isIsoDay(date)) return null;
+  if (!isIsoDate(date)) return null;
   let latestDate = "";
   let latestCents: number | null = null;
   for (const entry of Object.values(state.entries)) {

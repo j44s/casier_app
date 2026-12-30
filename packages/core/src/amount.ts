@@ -5,6 +5,7 @@
  * sans espace), ou « » pour un champ vide. Les calculs se font en centimes entiers (pas d'erreur d'arrondi).
  */
 import { DEFAULT_LOCALE, intlLocale, type Locale } from "./i18n";
+import { digitsOnly } from "./validation";
 
 /** Plus grand montant saisissable, en centimes (999 999 999,99 €). */
 export const MAX_AMOUNT_CENTS = 99_999_999_999;
@@ -92,7 +93,7 @@ export function amountInputToCents(text: string): number | null {
  * 123 → 1,23). Tous les chiffres du texte comptent, le reste est ignoré. Aucun chiffre → `null`.
  */
 export function centsFromTypedDigits(text: string): number | null {
-  const digits = text.replace(/\D/g, "").replace(/^0+(?=\d)/, "");
+  const digits = digitsOnly(text).replace(/^0+(?=\d)/, "");
   return digits ? Number(digits) : null;
 }
 

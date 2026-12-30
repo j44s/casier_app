@@ -5,10 +5,11 @@ import { useEffect, useState } from "react";
 
 import { useServices } from "@casier/account/lib/access-store";
 import { localDay } from "@casier/core/dates";
+import { isIsoDate } from "@casier/core/validation";
 import { PageStack } from "@casier/ui/components/page-stack";
 
 import { useCashJournal } from "./application/use-cash-journal";
-import { isIsoDay, setupStatus } from "./domain/cash-journal";
+import { setupStatus } from "./domain/cash-journal";
 import { CashJournalEntryWorkspace } from "./ui/entry-workspace";
 
 /**
@@ -32,7 +33,7 @@ export default function JournalCaisseEntryPage() {
     const rawDate = sp.get("date");
     const registerId = sp.get("caisse") ?? undefined;
     setParams({
-      date: isIsoDay(rawDate) ? rawDate : localDay(new Date()),
+      date: isIsoDate(rawDate) ? rawDate : localDay(new Date()),
       registerId,
     });
   }, []);

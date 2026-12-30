@@ -6,13 +6,12 @@ import { toast } from "sonner";
 
 import { useProfile } from "@casier/account/lib/profile-store";
 import { roleLabel } from "@casier/core/roles";
-import { isValidEmail } from "@casier/core/validation";
+import { isValidEmail, isValidPhone } from "@casier/core/validation";
 import { PageStack } from "@casier/ui/components/page-stack";
 import { StickyTabBar, TabSlider } from "@casier/ui/components/tab-slider";
 import { Tabs, TabsList, TabsTrigger } from "@casier/ui/components/tabs";
 import { useLocale, useTranslation } from "@casier/ui/hooks/use-i18n";
 
-import { isValidPhone } from "./domain/profile";
 import { AccessPanel } from "./ui/access-panel";
 import { EditableSection } from "./ui/editable-section";
 import { FavoriteCompanyPanel } from "./ui/favorite-company-panel";

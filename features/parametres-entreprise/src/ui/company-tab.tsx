@@ -7,8 +7,16 @@ import { toast } from "sonner";
 
 import { amountError, formatEuros, parseAmount } from "@casier/core/amount";
 import type { Locale } from "@casier/core/i18n";
+import { formatSiret } from "@casier/core/format";
 import { formatIban, isValidIban, maskIban } from "@casier/core/iban";
-import { isFrenchPostalCode, isValidEmail } from "@casier/core/validation";
+import {
+  isBic,
+  isFrenchPhone,
+  isFrenchPostalCode,
+  isFrenchVat,
+  isNafCode,
+  isValidEmail,
+} from "@casier/core/validation";
 import { Card } from "@casier/ui/components/card";
 import { Initials } from "@casier/ui/components/initials";
 import { Progress } from "@casier/ui/components/progress";
@@ -22,16 +30,7 @@ import { SwitchField } from "@casier/ui/custom/switch-field";
 import { useLocale, useTranslation } from "@casier/ui/hooks/use-i18n";
 
 import { CATEGORIES, type CompanyInfo, LEGAL_FORMS } from "../domain/company";
-import {
-  formatSiret,
-  isBic,
-  isNaf,
-  isPhone,
-  isVat,
-  missingFields,
-  type RequiredField,
-  vatFromSiret,
-} from "../domain/validation";
+import { missingFields, type RequiredField, vatFromSiret } from "../domain/validation";
 import { Note, YesNo } from "./parts";
 
 type SectionId = "identite" | "contact" | "fiscal" | "banque" | "statut";
@@ -64,11 +63,11 @@ function validate(section: SectionId, d: CompanyInfo): ErrorKey[] {
     if (!isFrenchPostalCode(d.postalCode)) e.push("postalCode");
     if (!d.city.trim()) e.push("city");
     if (!isValidEmail(d.email.trim())) e.push("email");
-    if (!isPhone(d.phone)) e.push("phone");
+    if (!isFrenchPhone(d.phone)) e.push("phone");
   }
   if (section === "fiscal") {
-    if (d.vatNumber.trim() && !isVat(d.vatNumber)) e.push("vatNumber");
-    if (!isNaf(d.naf)) e.push("naf");
+    if (d.vatNumber.trim() && !isFrenchVat(d.vatNumber)) e.push("vatNumber");
+    if (!isNafCode(d.naf)) e.push("naf");
   }
   if (section === "banque") {
     if (d.iban.trim() && !isValidIban(d.iban)) e.push("iban");

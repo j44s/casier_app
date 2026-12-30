@@ -18,8 +18,6 @@ export type AdminCompany = {
   adminManagement: boolean;
 };
 
-export const formatSiret = (s: string) => `${s.slice(0, 3)} ${s.slice(3, 6)} ${s.slice(6, 9)} ${s.slice(9)}`;
-
 /* ---------- collaborateurs ---------- */
 
 /** Statuts d'un utilisateur (libellés traduits par l'interface : `users.statuses.<statut>`). */
@@ -63,5 +61,4 @@ export type Contact = {
   deletable: boolean;
 };
 
-export const formatPhone = (p: string) => p.replace(/(\d{2})(?=\d)/g, "$1 ");
 export const contactName = (c: Pick<Contact, "firstName" | "lastName">) => `${c.firstName} ${c.lastName.toUpperCase()}`;

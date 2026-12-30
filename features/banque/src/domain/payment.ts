@@ -5,6 +5,7 @@
  */
 
 import { amountError, formatAmountInput, parseAmount } from "@casier/core/amount";
+import { isIsoDate } from "@casier/core/validation";
 
 import { round2 } from "./transaction";
 
@@ -104,7 +105,7 @@ export function toManualRecord(d: ManualDraft): PaymentRecord {
  */
 export function parsePaymentRecord(raw: unknown, remaining: number, today: string): PaymentRecord {
   const r = (raw ?? {}) as Partial<Record<keyof PaymentRecord, unknown>>;
-  const date = typeof r.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(r.date) ? r.date : null;
+  const date = typeof r.date === "string" && isIsoDate(r.date) ? r.date : null;
   if (!date || date > today) throw new Error("date");
   const amount = typeof r.amount === "number" && Number.isFinite(r.amount) ? round2(r.amount) : NaN;
   if (!(amount > 0) || amount > remaining + 0.001) throw new Error("amount");

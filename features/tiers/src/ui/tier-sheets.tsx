@@ -3,6 +3,7 @@
 import { Info, Search } from "lucide-react";
 import { useState } from "react";
 
+import { formatSiret } from "@casier/core/format";
 import { foldText } from "@casier/core/text";
 import { Badge } from "@casier/ui/components/badge";
 import { Checkbox } from "@casier/ui/components/checkbox";
@@ -13,7 +14,6 @@ import { useTranslation } from "@casier/ui/hooks/use-i18n";
 import { type DirectoryEntry, TIER_DIRECTORY } from "../domain/directory";
 import {
   EMPTY_TIER,
-  formatSiret,
   nextTierNumber,
   PAYMENT_MEANS,
   PAYMENT_TERMS,

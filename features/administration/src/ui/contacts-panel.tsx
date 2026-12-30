@@ -15,6 +15,7 @@ import {
   TablePagination,
   usePagination,
 } from "@casier/ui/components/data-table";
+import { formatPhone } from "@casier/core/format";
 import { foldText } from "@casier/core/text";
 import { ConfirmDialog } from "@casier/ui/custom/confirm-dialog";
 import { Button } from "@casier/ui/components/button";
@@ -23,7 +24,7 @@ import { Switch } from "@casier/ui/components/switch";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@casier/ui/components/table";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@casier/ui/components/tooltip";
 import { useTranslation } from "@casier/ui/hooks/use-i18n";
-import { type Contact, contactName, formatPhone } from "../domain/admin";
+import { type Contact, contactName } from "../domain/admin";
 
 type Key = "name" | "email" | "phone";
 

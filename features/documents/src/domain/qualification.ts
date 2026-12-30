@@ -1,4 +1,5 @@
 import { amountError, completeAmounts, formatAmountInput, parseAmount } from "@casier/core/amount";
+import { isIsoDate } from "@casier/core/validation";
 
 import type { FolderBase } from "./folder-types";
 import type { Item } from "./item";
@@ -201,10 +202,7 @@ export function draftFromItem(item: Pick<Item, "name" | "qualification">): Quali
 
 /* ---------- montants et dates ---------- */
 
-/* Montants : lecture, écriture et règles communes de `@casier/core/amount`. */
-
-const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
-const isIsoDate = (v: string) => ISO_DATE.test(v) && !Number.isNaN(Date.parse(`${v}T00:00:00Z`));
+/* Montants : `@casier/core/amount` ; dates ISO : `@casier/core/validation`. */
 
 /* ---------- validation ---------- */
 

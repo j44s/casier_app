@@ -14,6 +14,7 @@ import {
   TablePagination,
   usePagination,
 } from "@casier/ui/components/data-table";
+import { formatSiret } from "@casier/core/format";
 import { foldText } from "@casier/core/text";
 import { FacetFilter } from "@casier/ui/components/filters";
 import { Badge } from "@casier/ui/components/badge";
@@ -24,7 +25,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { LEGAL_FORMS } from "@casier/core/mock";
 import { useTranslation } from "@casier/ui/hooks/use-i18n";
 
-import { type AdminCompany, formatSiret } from "../domain/admin";
+import type { AdminCompany } from "../domain/admin";
 
 type Key = "fileNumber" | "name" | "email" | "siret" | "legalForm";
 

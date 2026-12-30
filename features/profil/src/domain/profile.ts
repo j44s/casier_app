@@ -6,8 +6,6 @@ export const PHOTO_MAX_BYTES = 5 * 1024 * 1024;
 
 const DAY = 86_400_000;
 
-export const isValidPhone = (v: string) => /^\+?[0-9][0-9 .-]{7,19}$/.test(v.trim());
-
 /** Ce qui compte pour la complétude du profil (champs de `Profile`, @casier/account). */
 type ProfileFacts = { avatar: string | null; jobTitle: string; phone: string; passwordChangedAt: string };
 

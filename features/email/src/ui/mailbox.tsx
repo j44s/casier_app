@@ -685,7 +685,7 @@ export function Mailbox({ onOpenSettings }: { onOpenSettings: (section?: string)
 
   return (
     <>
-      <div className="bg-card flex h-[calc(100svh-10rem)] min-h-[560px] overflow-hidden rounded-xl border">
+      <div className="bg-card flex min-h-0 flex-1 overflow-hidden rounded-xl border">
         {list}
         {detail}
       </div>

@@ -1,7 +1,7 @@
 # 0001. Structure du code : monorepo, un paquet par écran ou module, clean architecture, routes minces
 
 - Statut : Acceptée
-- Date : 2026-12-11 (regroupe les anciennes ADR 0001, 0002, 0006 et 0013 le 2026-12-15 ; complétée le 2026-12-21)
+- Date : 2026-12-11 (regroupe les anciennes ADR 0001, 0002, 0006 et 0013 le 2026-12-15 ; complétée les 2026-12-21 et 2026-12-30)
 
 ## Contexte
 
@@ -78,6 +78,9 @@ reste dans le fichier). Avant d'utiliser une API de Next.js, lire `node_modules/
   composant déjà présent dans `@casier/core` / `@casier/ui` réutilisé (plutôt que dupliqué).
 - **Code mort** : lancer `npm run deadcode`, supprimer les fichiers et exports devenus inutiles (notamment après
   retrait d'un onglet ou déplacement de fonctionnalité) et retirer `export` sur les symboles purement internes.
+- **Traductions (ADR 0009)** : mettre à jour `fr.json` et `en.json` à chaque ajout, modification ou suppression de
+  texte affiché, supprimer les clés de traduction qui ne sont plus utilisées (après vérification hors de `i18n/`), puis
+  relancer `npm run i18n` pour régénérer les `messages.ts`.
 - **Refactorisation et découpage** : factoriser les blocs ou handlers dupliqués ; contrôler la taille des composants
   d'interface (au-delà d'environ **350–400 lignes**, ou dès qu'un fichier mélange plusieurs états/sections/modales) et
   découper dans un sous-dossier `ui/<zone>/` (comme `ui/settings/` ou `ui/calendar/`) avec les calculs purs déplacés

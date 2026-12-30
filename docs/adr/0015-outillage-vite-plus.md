@@ -1,7 +1,7 @@
 # 0015. Vite+ pour tout l'outillage du monorepo, Next.js pour l'application
 
 - Statut : Acceptée
-- Date : 2026-12-14 (regroupe les anciennes ADR 0015 et 0016 le 2026-12-15 ; complétée le 2026-12-21)
+- Date : 2026-12-14 (regroupe les anciennes ADR 0015 et 0016 le 2026-12-15 ; complétée les 2026-12-21 et 2026-12-30)
 
 ## Contexte
 
@@ -44,6 +44,8 @@ Vite+ apporte à la fois le lint, le formatage et un lanceur de tâches (`vp run
 En plus de `npm run fmt -- <chemins>` et `npm run typecheck`, chaque création ou modification d'un module ou écran
 passe par :
 
+- `npm run i18n` (ou `npm run i18n:check`, déjà inclus dans `npm run typecheck`) après tout changement touchant les
+  textes : parité `fr / en`, suppression des clés inutilisées et régénération des `messages.ts` (ADR 0009) ;
 - `npm run lint` (objectif : **0 erreur et 0 avertissement** — corriger tout nouvel avertissement introduit) ;
 - `npm run arch:check` (respect des couches et du sens des imports) ;
 - `npm run deadcode` (détection des fichiers jamais importés, exports morts et exports purement internes).

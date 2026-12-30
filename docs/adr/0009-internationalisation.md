@@ -1,7 +1,7 @@
 # 0009. Internationalisation : i18next, un fichier JSON par paquet
 
 - Statut : Acceptée
-- Date : 2026-12-11
+- Date : 2026-12-11 (complétée le 2026-12-30)
 
 ## Contexte
 
@@ -113,3 +113,17 @@ tous les écrans ne sont pas traduits. `formatList` et `formatNumber` s'appuient
   pas une adresse, et les écrans doivent pouvoir sortir de Next.
 - **Un seul fichier JSON pour toute l'application** : chaque écran y écrirait ses textes, et les traductions ne
   suivraient pas le découpage en paquets (ADR 0001).
+
+## Complément (2026-12-30) — Maintenance des traductions à chaque modification
+
+À chaque création ou modification d'un écran ou d'un module :
+
+- **Ajout ou mise à jour** : écrire chaque nouveau texte dans `fr.json` et `en.json` (jamais en dur dans le JSX),
+  avec les mêmes clés et variables `{{…}}`, puis régénérer les fichiers typés avec `npm run i18n` (ne jamais éditer
+  `messages.ts` ni `registry.ts` à la main).
+- **Nettoyage des clés obsolètes** : dès qu'un texte, un titre, une description, un onglet ou un bloc est supprimé,
+  rechercher les usages de ses clés hors de `i18n/` et supprimer des deux fichiers (`fr.json` et `en.json`) toute clé
+  qui n'est plus utilisée, puis relancer `npm run i18n`.
+- **Vérification** : `npm run i18n:check` (lancé par `npm run typecheck`) valide la parité `fr / en`, les variables
+  et la fraîcheur des fichiers générés ; la compilation TypeScript vérifie ensuite qu'aucune clé supprimée ne reste
+  référencée dans le code.

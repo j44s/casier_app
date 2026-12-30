@@ -43,9 +43,11 @@ export default function ParametresEntreprisePage() {
   const { t } = useTranslation(["parametres-entreprise", "common"]);
   const company = useCurrentCompany();
   const { can } = useServices();
-  const canEdit = can("parametres-entreprise", "update");
-  const canCreate = can("parametres-entreprise", "create");
-  const canDelete = can("parametres-entreprise", "delete");
+  const [canEdit, canCreate, canDelete] = can([
+    ["parametres-entreprise", "update"],
+    ["parametres-entreprise", "create"],
+    ["parametres-entreprise", "delete"],
+  ]);
   const { settings, update, newToken } = useCompanySettings(company.id);
 
   const [tab, setTab] = useState<Tab>("entreprise");

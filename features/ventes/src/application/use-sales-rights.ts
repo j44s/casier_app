@@ -9,10 +9,11 @@ export type SalesService = Extract<ServiceId, "ventes" | "devis" | "factures">;
 /** Droits d'un service de l'écran Ventes, passés au module qui l'affiche (ADR 0001). */
 export function useSalesRights(service: SalesService): Rights {
   const { can } = useServices();
-  return {
-    read: can(service, "read"),
-    create: can(service, "create"),
-    update: can(service, "update"),
-    delete: can(service, "delete"),
-  };
+  const [read, create, update, del] = can([
+    [service, "read"],
+    [service, "create"],
+    [service, "update"],
+    [service, "delete"],
+  ]);
+  return { read, create, update, delete: del };
 }

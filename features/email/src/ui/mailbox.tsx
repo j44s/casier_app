@@ -282,9 +282,11 @@ export function Mailbox({ onOpenSettings }: { onOpenSettings: (section?: string)
   const { t } = useTranslation(["email", "common"]);
   const locale = useLocale();
   const { can } = useServices();
-  const canWrite = can("email", "create");
-  const canSort = can("email", "update");
-  const canDelete = can("email", "delete");
+  const [canWrite, canSort, canDelete] = can([
+    ["email", "create"],
+    ["email", "update"],
+    ["email", "delete"],
+  ]);
   const { settings } = useEmailSettings();
   const { emails, markRead, setStarred, move, deleteForever, receive } = useEmails();
 

@@ -21,8 +21,8 @@ export default function JournalCaisseEntryPage() {
   const { state } = useCashJournal();
   const setupComplete = setupStatus(state).complete;
   // La saisie n'est accessible que si le service principal « journal-caisse » est actif et le paramétrage finalisé.
-  const canJournal = can("journal-caisse");
-  const allowed = canJournal && can("journal-caisse-saisie") && setupComplete;
+  const [canJournal, canEntry] = can(["journal-caisse", "journal-caisse-saisie"]);
+  const allowed = canJournal && canEntry && setupComplete;
   const [hydrated, setHydrated] = useState(false);
   const [params, setParams] = useState<{ date: string; registerId?: string } | null>(null);
 

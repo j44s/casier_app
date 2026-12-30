@@ -159,9 +159,11 @@ export function CasierApp() {
 
   /* ---------- permissions (documents.create / update / delete) ---------- */
   const { can } = useServices();
-  const canCreate = can("documents", "create");
-  const canUpdate = can("documents", "update");
-  const canDelete = can("documents", "delete");
+  const [canCreate, canUpdate, canDelete] = can([
+    ["documents", "create"],
+    ["documents", "update"],
+    ["documents", "delete"],
+  ]);
 
   /* ---------- corbeille (avec le droit de suppression seulement, même par l'adresse ?corbeille=1) ---------- */
   const inTrash = Boolean(location.trash) && canDelete;

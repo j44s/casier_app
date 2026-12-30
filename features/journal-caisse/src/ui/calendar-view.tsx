@@ -25,9 +25,11 @@ export function CashJournalCalendarView() {
   const { t } = useTranslation(["journal-caisse", "common"]);
   const locale = useLocale();
   const { can } = useServices();
-  const canToggleRest = can("journal-caisse", "update");
-  const canViewEntry = can("journal-caisse-saisie");
-  const canSettings = can("journal-caisse-parametres");
+  const [canToggleRest, canViewEntry, canSettings] = can([
+    ["journal-caisse", "update"],
+    "journal-caisse-saisie",
+    "journal-caisse-parametres",
+  ]);
   const { state, setDayClosedForRest } = useCashJournal();
 
   const today = localDay(new Date());

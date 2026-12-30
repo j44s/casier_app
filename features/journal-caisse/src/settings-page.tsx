@@ -12,7 +12,8 @@ export default function JournalCaisseSettingsPage() {
   const router = useRouter();
   const { can } = useServices();
   // Les paramètres ne sont accessibles que si le service principal « journal-caisse » est aussi actif.
-  const allowed = can("journal-caisse") && can("journal-caisse-parametres");
+  const [canJournal, canSettings] = can(["journal-caisse", "journal-caisse-parametres"]);
+  const allowed = canJournal && canSettings;
 
   useEffect(() => {
     if (!allowed) router.replace("/");

@@ -35,9 +35,11 @@ const EMPTY_CATEGORY: Omit<ProductCategory, "id"> = {
 export function CategoriesTab() {
   const { t } = useTranslation(["journal-caisse", "common"]);
   const { can } = useServices();
-  const canEdit = can("journal-caisse-parametres", "update");
-  const canCreate = can("journal-caisse-parametres", "create");
-  const canDelete = can("journal-caisse-parametres", "delete");
+  const [canEdit, canCreate, canDelete] = can([
+    ["journal-caisse-parametres", "update"],
+    ["journal-caisse-parametres", "create"],
+    ["journal-caisse-parametres", "delete"],
+  ]);
   const { state, addCategory, updateCategory, removeCategory, restoreCategory } = useCashJournal();
 
   const [adding, setAdding] = useState(false);

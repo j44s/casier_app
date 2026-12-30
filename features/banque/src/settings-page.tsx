@@ -32,6 +32,11 @@ const tabFromHash = (): Tab => TABS.find((t) => `#${t.id}` === window.location.h
 export default function BanqueSettingsPage() {
   const { t } = useTranslation("banque");
   const { can } = useServices();
+  const [canCreate, canUpdate, canDelete] = can([
+    ["banque", "create"],
+    ["banque", "update"],
+    ["banque", "delete"],
+  ]);
   const bank = useBanque();
   const [tab, setTab] = useState<Tab>("banques");
   useEffect(() => {
@@ -77,13 +82,9 @@ export default function BanqueSettingsPage() {
         </StickyTabBar>
 
         <TabSlider index={TABS.findIndex((x) => x.id === tab)} labels={labels}>
-          <BanksTab
-            canCreate={can("banque", "create")}
-            canUpdate={can("banque", "update")}
-            canDelete={can("banque", "delete")}
-          />
-          <IbansTab canEdit={can("banque", "update")} />
-          <PaymentsTab canEdit={can("banque", "update")} />
+          <BanksTab canCreate={canCreate} canUpdate={canUpdate} canDelete={canDelete} />
+          <IbansTab canEdit={canUpdate} />
+          <PaymentsTab canEdit={canUpdate} />
         </TabSlider>
       </div>
     </PageStack>

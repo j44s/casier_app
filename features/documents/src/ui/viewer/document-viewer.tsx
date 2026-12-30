@@ -69,7 +69,11 @@ export function DocumentViewer({ items, index, onIndexChange, editable = false, 
   const file = useMemo(() => item && toPreviewFile(item), [item]);
 
   // Découper crée des documents et met l'original à la corbeille : création et suppression nécessaires.
-  const canSplit = editable && can("documents", "create") && can("documents", "delete");
+  const [canCreate, canDelete] = can([
+    ["documents", "create"],
+    ["documents", "delete"],
+  ]);
+  const canSplit = editable && canCreate && canDelete;
   const pdf = usePdfPages(canSplit ? file : null);
   const pageCount = pdf?.pageCount ?? 0;
   const split = useSplitDocument();

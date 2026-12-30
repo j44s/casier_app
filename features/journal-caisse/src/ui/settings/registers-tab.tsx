@@ -20,9 +20,11 @@ import { EditRowActions, RowActions, SettingsEmptyBox } from "./shared";
 export function RegistersTab() {
   const { t } = useTranslation(["journal-caisse", "common"]);
   const { can } = useServices();
-  const canEdit = can("journal-caisse-parametres", "update");
-  const canCreate = can("journal-caisse-parametres", "create");
-  const canDelete = can("journal-caisse-parametres", "delete");
+  const [canEdit, canCreate, canDelete] = can([
+    ["journal-caisse-parametres", "update"],
+    ["journal-caisse-parametres", "create"],
+    ["journal-caisse-parametres", "delete"],
+  ]);
   const isReadOnly = !canCreate && !canEdit && !canDelete;
   const { state, addRegister, updateRegister, removeRegister, restoreRegister } = useCashJournal();
 

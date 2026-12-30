@@ -29,6 +29,10 @@ export default function BanquePage() {
   const { t } = useTranslation(["banque", "common"]);
   const { money, when } = useMoney();
   const { can } = useServices();
+  const [canCreate, canUpdate] = can([
+    ["banque", "create"],
+    ["banque", "update"],
+  ]);
   const bank = useBanque();
   const [filters, setFilters] = useState<TransactionFilters>(NO_FILTERS);
   const [openId, setOpenId] = useState<string | null>(null);
@@ -81,7 +85,7 @@ export default function BanquePage() {
             </span>
             <p className="text-lg font-semibold">{t("page.emptyTitle")}</p>
             <p className="text-muted-foreground max-w-md text-sm">{t("page.emptyText")}</p>
-            {can("banque", "create") && <Button onClick={() => setConnecting(true)}>{t("page.connect")}</Button>}
+            {canCreate && <Button onClick={() => setConnecting(true)}>{t("page.connect")}</Button>}
           </div>
         ) : (
           <>
@@ -93,7 +97,7 @@ export default function BanquePage() {
                 today={today}
                 selected={filters.accountId}
                 onSelect={(accountId) => setFilters((f) => ({ ...f, accountId }))}
-                onConnect={can("banque", "create") ? () => setConnecting(true) : undefined}
+                onConnect={canCreate ? () => setConnecting(true) : undefined}
               />
               <div className="grid gap-3 sm:grid-cols-3">
                 <Stat
@@ -134,7 +138,7 @@ export default function BanquePage() {
       <TransactionSheet
         tx={open}
         accounts={bank.accounts}
-        editable={can("banque", "update")}
+        editable={canUpdate}
         onClose={() => setOpenId(null)}
         onUnmatch={(id) => bank.setMatch(id, null)}
         onNote={bank.setNote}

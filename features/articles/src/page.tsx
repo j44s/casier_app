@@ -17,12 +17,13 @@ export default function ArticlesPage() {
   const { t } = useTranslation(["articles", "common"]);
   const company = useCurrentCompany();
   const { can } = useServices();
-  const rights: Rights = {
-    read: can("articles", "read"),
-    create: can("articles", "create"),
-    update: can("articles", "update"),
-    delete: can("articles", "delete"),
-  };
+  const [read, create, update, del] = can([
+    ["articles", "read"],
+    ["articles", "create"],
+    ["articles", "update"],
+    ["articles", "delete"],
+  ]);
+  const rights: Rights = { read, create, update, delete: del };
 
   return (
     <PageStack>

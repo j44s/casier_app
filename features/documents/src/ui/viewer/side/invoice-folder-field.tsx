@@ -35,8 +35,11 @@ export function InvoiceFolderField({ item, draft, set, error }: InvoiceFolderFie
   const tierRole: TierRole = base === "fournisseur" ? "fournisseur" : "client";
   const { tiers, allTiers, add } = useTiers(tierRole);
   const { can } = useServices();
-  const canCreateTier =
-    can(tierRole === "client" ? "ventes" : "achats", "create") && hasRoot && can("documents", "create");
+  const [canCreateTierService, canCreateDocument] = can([
+    [tierRole === "client" ? "ventes" : "achats", "create"],
+    ["documents", "create"],
+  ]);
+  const canCreateTier = canCreateTierService && hasRoot && canCreateDocument;
   const [formKey, setFormKey] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
 

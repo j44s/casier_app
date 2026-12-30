@@ -72,9 +72,11 @@ export function CashJournalEntryView({
 
   const register = state.registers.find((r) => r.id === registerId) ?? state.registers[0] ?? null;
   const stored = register ? state.entries[entryKey(register.id, date)] : undefined;
-  const canWrite = stored
-    ? can("journal-caisse-saisie", "update")
-    : can("journal-caisse-saisie", "create") || can("journal-caisse-saisie", "update");
+  const [canCreate, canUpdate] = can([
+    ["journal-caisse-saisie", "create"],
+    ["journal-caisse-saisie", "update"],
+  ]);
+  const canWrite = stored ? canUpdate : canCreate || canUpdate;
 
   const [draft, setDraft] = useState<CashDayEntry>(() =>
     stored ? structuredClone(stored) : createEmptyEntry(register?.id ?? "", date, new Date().toISOString()),

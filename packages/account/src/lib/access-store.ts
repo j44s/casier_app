@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo } from "react";
+import { useMemo } from "react";
 
 import {
   type Action,
@@ -49,19 +49,36 @@ export function useGrants(): Grants {
   return useStore(grantsStore);
 }
 
+type CanTarget = ServiceId | readonly [service: ServiceId, action?: Action];
+type CanResult<T extends readonly CanTarget[]> = { -readonly [K in keyof T]: boolean };
+
+interface CanFn {
+  (service: ServiceId, action?: Action): boolean;
+  <const T extends readonly CanTarget[]>(checks: T): CanResult<T>;
+}
+
 /**
  * Droits du compte connecté :
  * - `can("messagerie")` : accès au service (affiché ou non) ;
- * - `can("documents", "delete")` : une action précise.
+ * - `can("documents", "delete")` : une action précise ;
+ * - `can([["documents", "create"], ["documents", "update"], "messagerie"])` : plusieurs droits d'un coup,
+ *   retournés dans le même ordre sous forme de tuple typé `[boolean, boolean, …]`.
  * Au rendu serveur, ce sont les permissions par défaut du rôle.
  */
 export function useServices() {
   const account = useCurrentAccount();
   const granted = useGrants()[account.id];
-  const can = useCallback(
-    (service: ServiceId, action?: Action) => hasPermission(account.role, granted, service, action),
-    [account.role, granted],
-  );
+  const can = useMemo<CanFn>(() => {
+    const fn = (target: ServiceId | readonly CanTarget[], action?: Action) => {
+      if (typeof target === "string") return hasPermission(account.role, granted, target, action);
+      return target.map((entry) =>
+        typeof entry === "string"
+          ? hasPermission(account.role, granted, entry)
+          : hasPermission(account.role, granted, entry[0], entry[1]),
+      );
+    };
+    return fn as CanFn;
+  }, [account.role, granted]);
   const services = useMemo(() => SERVICE_IDS.filter((s) => can(s)), [can]);
   const permissions = granted ?? defaultPermissions(account.role);
   return { can, services, permissions };

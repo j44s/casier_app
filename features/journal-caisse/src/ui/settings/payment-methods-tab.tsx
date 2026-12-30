@@ -31,9 +31,11 @@ const EMPTY_PAYMENT_METHOD: Omit<PaymentMethodConfig, "id"> = {
 export function PaymentMethodsTab() {
   const { t } = useTranslation(["journal-caisse", "common"]);
   const { can } = useServices();
-  const canEdit = can("journal-caisse-parametres", "update");
-  const canCreate = can("journal-caisse-parametres", "create");
-  const canDelete = can("journal-caisse-parametres", "delete");
+  const [canEdit, canCreate, canDelete] = can([
+    ["journal-caisse-parametres", "update"],
+    ["journal-caisse-parametres", "create"],
+    ["journal-caisse-parametres", "delete"],
+  ]);
   const { state, addPaymentMethod, updatePaymentMethod, removePaymentMethod, restorePaymentMethod } = useCashJournal();
 
   const [adding, setAdding] = useState(false);

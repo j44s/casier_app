@@ -1,0 +1,207 @@
+{
+  "title": "My profile",
+  "tabs": {
+    "profile": "My profile",
+    "favorite": "Favourite company",
+    "access": "My access"
+  },
+  "fields": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "role": "Role",
+    "jobTitle": "Job title",
+    "email": "E-mail address",
+    "phone": "Phone",
+    "required": "{{label}} is required"
+  },
+  "personal": {
+    "title": "Personal information",
+    "description": "Your name appears in the application and in your exchanges with the firm. Your role is assigned by the firm and cannot be changed here."
+  },
+  "contact": {
+    "title": "Contact details",
+    "description": "Used to contact you and to send you e-mail notifications.",
+    "emailHint": "A confirmation link will be sent to the new address.",
+    "invalidPhone": "Invalid number (e.g. +33 6 12 34 56 78)",
+    "confirmEmail": "Confirm your new address",
+    "confirmEmailSent": "A link has been sent to {{email}} (simulation)."
+  },
+  "editable": {
+    "saved": "{{section}}: changes saved"
+  },
+  "hero": {
+    "editPhoto": "Edit profile photo",
+    "changePhoto": "Change photo",
+    "importPhoto": "Upload a photo",
+    "deletePhoto": "Delete photo",
+    "photoDeleted": "Photo deleted",
+    "photoUpdated": "Profile photo updated",
+    "notAnImage": "Choose an image (JPG, PNG, WebP…)",
+    "tooHeavy": "Image too large (5 MB maximum)",
+    "cannotSave": "The photo could not be saved in this browser",
+    "unreadable": "This image could not be read"
+  },
+  "preferences": {
+    "title": "Preferences",
+    "description": "Saved as soon as you change them.",
+    "language": "Interface language",
+    "languageDescription": "Applies to the whole application, for this account.",
+    "languageSaved": "Language saved",
+    "monthlySummary": "Monthly summary",
+    "monthlySummaryDescription": "One e-mail a month with your companies’ activity.",
+    "monthlySummaryLabel": "Receive the monthly summary by e-mail",
+    "monthlySummaryOn": "Monthly summary enabled",
+    "monthlySummaryOff": "Monthly summary disabled"
+  },
+  "security": {
+    "title": "Security",
+    "description": "Protect access to your files.",
+    "password": "Password",
+    "changedSince": "Changed {{since}}",
+    "changePassword": "Change password",
+    "sessions": "Active sessions",
+    "signOutOthers": "Sign out other sessions",
+    "othersSignedOut": "Other sessions signed out",
+    "thisBrowser": "This browser",
+    "activeNow": "Active now",
+    "currentSession": "Current session",
+    "signOut": "Sign out",
+    "signedOut": "{{device}} signed out",
+    "timeout": "Session expiry",
+    "timeoutDescription": "Automatic sign-out after {{minutes}} minutes of inactivity; every action resets the timer.",
+    "remainingTitle": "Time left before automatic sign-out",
+    "expiresIn": "Expires in {{remaining}}",
+    "test": "Test",
+    "testDescription": "Simulate the end of the session, without waiting.",
+    "warn": "Warn ({{seconds}} s)",
+    "expireNow": "Expire now",
+    "passwordChanged": "Password changed"
+  },
+  "password": {
+    "stayConnected": "You will stay signed in on this device.",
+    "current": "Current password",
+    "next": "New password",
+    "confirm": "Confirm new password",
+    "currentRequired": "Enter your current password",
+    "invalid": "The new password does not meet the rules",
+    "same": "The new password must differ from the current one",
+    "mismatch": "The two passwords do not match"
+  },
+  "twoFactor": {
+    "title": "Two-factor authentication",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "description": "A one-time code is required in addition to your password each time you sign in.",
+    "enable": "Enable",
+    "disable": "Disable",
+    "method": "Method",
+    "appMethod": "Authenticator app",
+    "smsTo": "SMS to {{phone}}",
+    "enabledOn": "enabled on {{date}}",
+    "backupCodes": "Backup codes",
+    "remaining_one": "{{count}} code left",
+    "remaining_other": "{{count}} codes left",
+    "regenerate": "Generate new codes",
+    "enabledToast": "Two-factor authentication enabled",
+    "disabledToast": "Two-factor authentication disabled",
+    "newCodesTitle": "New backup codes",
+    "newCodesDescription": "The old codes no longer work. Keep these somewhere safe.",
+    "disableTitle": "Disable two-factor authentication?",
+    "disableDescription": "Your account will only be protected by your password. Your backup codes will be deleted.",
+    "qr": "QR code to scan",
+    "code": "6-digit code",
+    "codesCopied": "Codes copied",
+    "downloadTxt": "Download (.txt)",
+    "fileHeader": "Casier backup codes",
+    "fileName": "casier-backup-codes.txt",
+    "setupTitle": "Enable two-factor authentication",
+    "step": "Step {{step}} of 3 · {{name}}",
+    "steps": {
+      "method": "Method",
+      "verify": "Verification",
+      "codes": "Backup codes"
+    },
+    "appText": "Google Authenticator, Microsoft Authenticator, 1Password… Recommended.",
+    "sms": "SMS",
+    "smsText": "A code sent to {{phone}}.",
+    "smsNeedsPhone": "Add a phone number to your profile first.",
+    "scan": "Scan this QR code with your app, or enter the key manually.",
+    "copyKey": "Copy key",
+    "keyCopied": "Key copied",
+    "enterCode": "Then enter the 6-digit code shown by the app:",
+    "smsSent": "A 6-digit code has just been sent to",
+    "demo": "Demo: any 6-digit code is accepted.",
+    "codesKept": "I have saved my backup codes",
+    "continue": "Continue",
+    "verify": "Verify",
+    "keepCodes_app": "Keep these codes somewhere safe: each one lets you sign in once if you lose access to your app.",
+    "keepCodes_sms": "Keep these codes somewhere safe: each one lets you sign in once if you lose access to your phone."
+  },
+  "summary": {
+    "completion": "Profile completion",
+    "complete": "Your profile is complete.",
+    "incomplete": "Complete your profile to make exchanges with the firm easier.",
+    "completedAt": "Profile {{value}}% complete",
+    "checklist": {
+      "photo": "Profile photo",
+      "jobTitle": "Job title",
+      "phone": "Phone",
+      "twoFactor": "Two-factor authentication enabled",
+      "password": "Password changed within the last 6 months"
+    },
+    "account": "Account",
+    "environment": "Environment",
+    "memberSince": "Member since",
+    "rolesByCompany": "Role by company",
+    "access": "My access",
+    "accessGroups": {
+      "common": "Common to everyone",
+      "role": "Specific to the {{role}} role"
+    },
+    "notGranted": "Not granted",
+    "rightsOf": "Rights on {{service}}",
+    "rightDenied": "{{right}}: not granted",
+    "accessHelp": "Your access is managed by your firm. To get new access, contact your firm."
+  },
+  "favorite": {
+    "title": "Favourite company",
+    "description": "It opens automatically in the company space and appears at the top of the list.",
+    "search": "Search for a company…",
+    "searchLabel": "Search for a company",
+    "noMatch": "No company matches “{{query}}”.",
+    "files_one": "{{count}} file",
+    "files_other": "{{count}} files",
+    "chosen": "{{name}} is your favourite company",
+    "removed": "Favourite company removed",
+    "yours": "Your favourite",
+    "perks": {
+      "opened": "Opened when you sign in",
+      "first": "At the top of the company list",
+      "star": "Marked with a star"
+    },
+    "remove": "Remove favourite",
+    "none": "No favourite company: the first company in the list opens by default.",
+    "switchHint": "You can still switch company from the top of the sidebar; your favourite does not change."
+  },
+  "access": {
+    "description": "View the services and permissions granted to your account for the active company.",
+    "editDescription": "Enable or disable services and permissions, then save your changes.",
+    "search": "Search access…",
+    "searchLabel": "Search access",
+    "noMatch": "No access matches “{{query}}”.",
+    "roleRights": "Role permissions",
+    "saved": "Access rights saved",
+    "ownAdminLock": "Locked for your account",
+    "summaryTitle": "Summary",
+    "stats": {
+      "full": "Full access",
+      "partial": "Partial access",
+      "none": "Not granted"
+    },
+    "levels": {
+      "full": "Granted",
+      "partial": "Partial",
+      "none": "Not granted"
+    }
+  }
+}

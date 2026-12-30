@@ -1,0 +1,113 @@
+{
+  "title": "Messages",
+  "newConversation": {
+    "button": "New conversation",
+    "emptyHint": "Or start a new one with your accountancy firm.",
+    "description": "Your message is sent to your contact at the firm.",
+    "recipient": "Recipient",
+    "subject": "Subject",
+    "subjectPlaceholder": "E.g. Question about my VAT",
+    "message": "Message",
+    "send": "Send"
+  },
+  "inbox": {
+    "conversations": "Conversations",
+    "all": "All",
+    "unread": "Unread",
+    "search": "Search messages",
+    "noMatch": "No conversations found",
+    "noUnread": "No unread messages",
+    "empty": "No conversations",
+    "selectPrompt": "Select a conversation to view its messages",
+    "you": "You: {{text}}",
+    "from": "{{name}}: {{text}}",
+    "attachment": "Attachment",
+    "company": "Company",
+    "cabinet": "Firm",
+    "typing": "Typing…"
+  },
+  "thread": {
+    "label": "Conversation: {{subject}}",
+    "back": "Back to conversations",
+    "cabinetSubtitle": "{{company}} · {{client}} · handled by {{contact}}",
+    "theCabinet": "the firm",
+    "quickRepliesLabel": "Quick replies",
+    "replyAs": "Reply as {{name}}…",
+    "readOnly": "Read-only: you are not allowed to write in this messaging space.",
+    "quickReplies": {
+      "client": {
+        "onIt": "Thanks, I’ll take care of it.",
+        "sendToday": "I’ll send it to you today.",
+        "callMe": "Could you give me a call?"
+      },
+      "cabinet": {
+        "received": "Received, thank you!",
+        "lookInto": "I’ll look into it and get back to you.",
+        "sendProof": "Could you send me the supporting document?"
+      }
+    }
+  },
+  "messages": {
+    "unavailable": "File unavailable",
+    "read": "Read",
+    "sent": "Sent",
+    "typing": "Typing"
+  },
+  "composer": {
+    "placeholder": "Write a message…",
+    "attachments": "Attachments",
+    "uploading": "Uploading",
+    "removeAttachment": "Remove {{name}}",
+    "attach": "Attach a file",
+    "fromFiles": "From Files",
+    "fromComputer": "From my computer",
+    "message": "Message",
+    "send": "Send",
+    "hint": "Enter to send · Shift + Enter for a new line",
+    "uploadError": "“{{name}}”: {{error}}"
+  },
+  "picker": {
+    "title": "Attach from Files",
+    "description": "The files stay in your documents: the message only contains a link to them.",
+    "search": "Search for a file",
+    "files": "Files",
+    "empty": "No files found",
+    "attach": "Attach",
+    "attachCount": "Attach ({{count}})"
+  },
+  "cabinetInbox": {
+    "allCompanies": "All companies",
+    "company": "Company",
+    "emptyHint": "Find here the conversations of every company the firm looks after."
+  },
+  "settings": {
+    "tabs": {
+      "entreprises": "All companies",
+      "reglages": "Settings"
+    },
+    "unread_one": "{{count}} unread message",
+    "unread_other": "{{count}} unread messages"
+  },
+  "preferences": {
+    "title": "Conversation display",
+    "description": "Choose how your conversations are displayed. Changes apply immediately.",
+    "saved": "Preference saved",
+    "resetDone": "Default settings restored",
+    "reset": "Restore default settings",
+    "layout": "Message layout",
+    "layoutDescription": "Where to place your messages relative to those of your contact.",
+    "split": "On either side",
+    "splitDescription": "The firm’s messages on one side, yours on the other.",
+    "start": "All on the same side",
+    "startDescription": "All messages aligned, with the author’s name.",
+    "direction_rtl": "The reading direction follows your browser’s language ({{language}}): right to left, so the layout is mirrored.",
+    "direction_ltr": "The reading direction follows your browser’s language ({{language}}): left to right. In a right-to-left language (Arabic, Hebrew…), the layout is mirrored.",
+    "preview": "Preview",
+    "sample": {
+      "request": "Hello, could you send me the November bank statement?",
+      "reply": "Hello {{name}}, yes of course.",
+      "followUp": "I’ll attach it later today.",
+      "thanks": "Perfect, thank you!"
+    }
+  }
+}

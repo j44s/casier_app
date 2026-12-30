@@ -1,0 +1,319 @@
+{
+  "page": {
+    "title": "Administration"
+  },
+  "tabs": {
+    "entreprises": "Companies",
+    "utilisateurs": "Users",
+    "contacts": "Contacts"
+  },
+  "columns": {
+    "name": "Name",
+    "email": "Email",
+    "actions": "Actions"
+  },
+  "companies": {
+    "count_one": "{{count}} company",
+    "count_other": "{{count}} companies",
+    "search": "Name, file number, email, SIRET",
+    "legalForm": "Legal form",
+    "management": "Administrative management",
+    "managementOf": "Administrative management for {{name}}",
+    "managementFilter": {
+      "all": "Management: all",
+      "on": "Management enabled",
+      "off": "Management disabled"
+    },
+    "managementEnabled": "Administrative management enabled",
+    "managementDisabled": "Administrative management disabled",
+    "fileNumber": "File number",
+    "siret": "SIRET number",
+    "empty": "No companies found"
+  },
+  "users": {
+    "count_one": "{{count}} user",
+    "count_other": "{{count}} users",
+    "search": "Employee ID, name, email",
+    "role": "Role",
+    "noRole": "No role",
+    "status": "Status",
+    "statuses": {
+      "actif": "Active",
+      "invitation": "Invitation pending",
+      "inactif": "Inactive"
+    },
+    "enteredSince": "Joined since",
+    "clearDate": "Clear date",
+    "matricule": "Employee ID",
+    "access": "Access",
+    "entryDate": "Start date",
+    "exitDate": "End date",
+    "viewInvitation": "View invitation",
+    "resetPassword": "Reset password",
+    "resetSent": "Password reset link sent",
+    "simulated": "{{email}} (simulated)",
+    "empty": "No users found",
+    "updated": "User updated",
+    "add": {
+      "action": "Add a user",
+      "title": "Add a user",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "created": "User added"
+    },
+    "reopen": {
+      "action": "Reopen account",
+      "reopened": "Account reopened"
+    },
+    "invitation": {
+      "title": "Pending invitation",
+      "description": "{{name}} hasn’t activated their account yet.",
+      "cancel": "Cancel invitation",
+      "cancelled": "Invitation cancelled",
+      "resend": "Resend",
+      "resent": "Invitation resent"
+    },
+    "edit": {
+      "title": "Edit user",
+      "demoRole": "Demo account: its role cannot be changed.",
+      "invalidDates": "The end date must be after the start date.",
+      "ownAccess": "You can’t remove your own access to administration."
+    },
+    "accessSummary": {
+      "byRole": "Based on role",
+      "none": "No permissions",
+      "permissions_one": "{{count}} permission",
+      "permissions_other": "{{count}} permissions",
+      "custom": "Custom · {{label}}"
+    }
+  },
+  "access": {
+    "title": "Access rights",
+    "roleRights": "Role permissions",
+    "byRole": "Based on role",
+    "all": "All permissions",
+    "allHint": "Every action of every service available to this role.",
+    "staffOnly": "Reserved for firm staff.",
+    "rolesOnly": "Reserved for the {{roles}} role.",
+    "notForRole": "Not available for this role.",
+    "needRole": "Assign a role first.",
+    "actionsOf": "Actions: {{service}}",
+    "allActions": "All actions",
+    "allActionsTitle": "{{id}}.* · all actions",
+    "permissions": "Permissions",
+    "none": "No permissions"
+  },
+  "services": {
+    "documents": {
+      "description": "File explorer, preview and trash.",
+      "actions": {
+        "read": "Browse and open files",
+        "create": "Create folders, import files",
+        "update": "Rename, move",
+        "delete": "Move to trash"
+      }
+    },
+    "depot": {
+      "description": "“Upload” button in the app bar.",
+      "actions": {
+        "create": "Upload files"
+      }
+    },
+    "recherche": {
+      "description": "“Search” button and ⌘K shortcut.",
+      "actions": {
+        "read": "Search files"
+      }
+    },
+    "messagerie": {
+      "description": "Conversations with the firm.",
+      "actions": {
+        "read": "Read conversations",
+        "create": "Write and start conversations"
+      }
+    },
+    "actualites": {
+      "description": "Firm news on the home page and the news page.",
+      "actions": {
+        "read": "Read news"
+      }
+    },
+    "tableau-de-bord": {
+      "description": "Company indicators and charts (other services).",
+      "actions": {
+        "read": "View the dashboard"
+      }
+    },
+    "demarches": {
+      "description": "Access to government portals: ameli, URSSAF, impots.gouv… (other services).",
+      "actions": {
+        "read": "View online procedures"
+      }
+    },
+    "parametres-entreprise": {
+      "description": "Company profile, document collection, vault owners and guests.",
+      "actions": {
+        "read": "View settings",
+        "create": "Add owners, invite",
+        "update": "Edit the profile, collection and access",
+        "delete": "Remove owners and guests"
+      }
+    },
+    "banque": {
+      "description": "Company accounts and transactions, bank connections, invoice payments.",
+      "actions": {
+        "read": "View accounts and transactions",
+        "create": "Connect a bank",
+        "update": "Pay, record a payment, reconcile, manage IBANs and settings",
+        "delete": "Remove a bank"
+      }
+    },
+    "ventes": {
+      "description": "Sales screen and customers (quotes and invoices each have their own service).",
+      "actions": {
+        "read": "Open the Sales screen, view customers",
+        "create": "Create customers",
+        "update": "Edit customers",
+        "delete": "Delete customers"
+      }
+    },
+    "devis": {
+      "description": "“Quotes” tab of the Sales screen.",
+      "actions": {
+        "read": "View quotes",
+        "create": "Create quotes",
+        "update": "Edit, send, change the status of a quote",
+        "delete": "Delete a draft quote"
+      }
+    },
+    "factures": {
+      "description": "“Invoices” tab of the Sales screen (invoices and credit notes) and invoices to approve on the home page.",
+      "actions": {
+        "read": "View invoices and credit notes",
+        "create": "Create invoices and credit notes",
+        "update": "Edit, send, record payment, approve or reject an invoice",
+        "delete": "Delete a draft invoice"
+      }
+    },
+    "articles": {
+      "description": "Items screen (item catalog).",
+      "actions": {
+        "read": "Open the Items screen, view items",
+        "create": "Create items",
+        "update": "Edit items",
+        "delete": "Delete items"
+      }
+    },
+    "achats": {
+      "description": "Supplier invoices and amounts to pay (home page widget).",
+      "actions": {
+        "read": "View purchases"
+      }
+    },
+    "journal-caisse": {
+      "description": "Cash register journal (Z-report): module activation and monthly calendar.",
+      "actions": {
+        "read": "Open the cash journal and view the calendar",
+        "update": "Mark a day as closed or rest day"
+      }
+    },
+    "journal-caisse-saisie": {
+      "description": "Daily Z-report entry (sales, payments, cash drawer and closing).",
+      "actions": {
+        "read": "View a daily cash register entry",
+        "create": "Open and enter a new cash register day",
+        "update": "Edit an entry, mark as closed day and close the register"
+      }
+    },
+    "journal-caisse-parametres": {
+      "description": "Management of cash registers, product categories and payment methods.",
+      "actions": {
+        "read": "View cash journal settings",
+        "create": "Add registers, categories and payment methods",
+        "update": "Edit registers, categories and payment methods",
+        "delete": "Delete registers, categories or payment methods"
+      }
+    },
+    "livrables": {
+      "description": "Documents prepared by the firm, to be approved by the company (home page widget).",
+      "actions": {
+        "read": "View deliverables",
+        "update": "Approve a deliverable"
+      }
+    },
+    "email": {
+      "description": "Mailbox, sorting rules and settings.",
+      "actions": {
+        "read": "Read emails",
+        "create": "Write, reply, forward",
+        "update": "Organize (labels, archive, follow-ups) and change settings",
+        "delete": "Delete"
+      }
+    },
+    "trousseau": {
+      "description": "Passwords protected by a code.",
+      "actions": {
+        "read": "View passwords",
+        "create": "Add",
+        "update": "Edit",
+        "delete": "Delete"
+      }
+    },
+    "assistance": {
+      "description": "Support settings and requests.",
+      "actions": {
+        "read": "View",
+        "update": "Change settings"
+      }
+    },
+    "messagerie-cabinet": {
+      "description": "Conversations of all companies, as seen by the firm.",
+      "actions": {
+        "read": "Read conversations",
+        "create": "Reply to companies"
+      }
+    },
+    "gestion-actualites": {
+      "description": "Write and publish firm news.",
+      "actions": {
+        "read": "View",
+        "create": "Write",
+        "update": "Edit, publish",
+        "delete": "Delete"
+      }
+    },
+    "administration": {
+      "description": "Companies, users, contacts and access rights.",
+      "actions": {
+        "read": "View",
+        "create": "Add",
+        "update": "Edit, manage permissions",
+        "delete": "Delete"
+      }
+    },
+    "suivi-ouvertures": {
+      "description": "Client files, onboarding collections and invitations.",
+      "actions": {
+        "read": "View",
+        "create": "Invite",
+        "update": "Approve, send reminders",
+        "delete": "Delete"
+      }
+    }
+  },
+  "contacts": {
+    "count_one": "{{count}} contact",
+    "count_other": "{{count}} contacts",
+    "search": "Name, email, phone number",
+    "deletableOnly": "Deletable contacts only",
+    "phone": "Phone",
+    "deleteOf": "Delete {{name}}",
+    "lockedLabel": "Cannot delete: contact linked to a client file",
+    "lockedHint": "Linked to a client file: cannot be deleted",
+    "empty": "No contacts found",
+    "deleteTitle": "Delete this contact?",
+    "deleteDescription": "{{name}} will be removed from the firm’s contacts.",
+    "deleted": "Contact deleted"
+  }
+}

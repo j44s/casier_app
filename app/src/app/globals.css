@@ -1,0 +1,8 @@
+/* Thème et design system partagés (Tailwind, couleurs, polices) : voir packages/ui. */
+@import "@casier/ui/globals.css";
+
+/* Classes Tailwind utilisées par les écrans (features/*), le compte (packages/account) et le socle (packages/core). */
+@source "../../../features";
+@source "../../../packages/account/src";
+@source "../../../packages/core/src";
+@source "../../../packages/preview/src";

@@ -1,0 +1,194 @@
+{
+  "page": {
+    "title": "Onboarding tracking",
+    "tabs": {
+      "dossiers": "Client files",
+      "collectes": "Membership documents",
+      "invitations": "Invitations"
+    },
+    "todo": {
+      "dossiers_one": "{{count}} client file",
+      "dossiers_other": "{{count}} client files",
+      "collectes_one": "{{count}} request with documents to review",
+      "collectes_other": "{{count}} requests with documents to review",
+      "invitations_one": "{{count}} invitation to send",
+      "invitations_other": "{{count}} invitations to send"
+    }
+  },
+  "simulation": "Simulation: no email is actually sent.",
+  "remindSent": "Reminder sent",
+  "stages": {
+    "sans": "No owner",
+    "a-inviter": "To invite",
+    "invite": "Invitation sent",
+    "partiel": "Partially open",
+    "ouvert": "Open"
+  },
+  "ownerStatus": {
+    "actif": "Registered",
+    "invite": "Invited",
+    "non-invite": "Not invited"
+  },
+  "dossiers": {
+    "filterByStage": "Filter by status",
+    "count_one": "{{count}} client file",
+    "count_other": "{{count}} client files",
+    "search": "Company name or file number",
+    "columns": {
+      "fileNumber": "File number",
+      "name": "File name",
+      "owners": "Registered owners",
+      "stage": "Status",
+      "importDate": "Import date",
+      "detail": "Details"
+    },
+    "registered_one": "{{count}}/{{total}} registered",
+    "registered_other": "{{count}}/{{total}} registered",
+    "noOwner": "No owner",
+    "view": "View file {{name}}",
+    "itemLabel": "Files",
+    "empty": "No client files found"
+  },
+  "dossier": {
+    "invitationsSent_one": "Invitation sent",
+    "invitationsSent_other": "{{count}} invitations sent",
+    "steps": {
+      "imported": "File imported",
+      "owners": "Owners identified",
+      "ownersDetail_one": "{{count}} owner",
+      "ownersDetail_other": "{{count}} owners",
+      "invitations": "Invitations sent",
+      "toSend": "{{total}} to send",
+      "access": "Access activated",
+      "registered": "{{active}}/{{total}} registered"
+    },
+    "history": {
+      "title": "History",
+      "imported": "File imported into the secure vault",
+      "invited": "Invitation sent to {{name}}",
+      "activated": "{{name}} activated their access"
+    },
+    "importedOn": "Imported on {{date}}",
+    "progress": "Onboarding progress",
+    "owners": "Owners ({{total}})",
+    "inviteAll": "Invite all {{total}}",
+    "noOwners": "No owner is linked to this file: nobody can access it yet.",
+    "registeredOn": "Registered on {{date}} · last signed in on {{lastLogin}}",
+    "invitedOn": "Invited on {{date}}, awaiting activation",
+    "notInvited": "Not invited yet",
+    "invite": "Invite",
+    "remind": "Send reminder",
+    "ownerAdded": "Owner added",
+    "ownerAddedHint": "You can now invite them.",
+    "addOwner": "Add an owner",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address"
+  },
+  "pieces": {
+    "kbis": "Kbis extract",
+    "statutes": "Signed articles of association",
+    "idCard": "Director’s ID",
+    "rib": "Company bank details (RIB)",
+    "sepaMandate": "SEPA direct debit mandate",
+    "engagementLetter": "Signed engagement letter"
+  },
+  "pieceStatus": {
+    "validee": "Approved",
+    "a-valider": "To review",
+    "manquante": "Missing",
+    "refusee": "Rejected"
+  },
+  "collections": {
+    "search": "Company or contact",
+    "summary_one": "{{pending}} in progress · {{count}} approved",
+    "summary_other": "{{pending}} in progress · {{count}} approved",
+    "pendingTitle": "Requests in progress",
+    "approvedTitle": "Approved requests",
+    "piecesValidated": "Documents approved",
+    "toReview": "{{total}} to review",
+    "missing_one": "{{count}} missing",
+    "missing_other": "{{count}} missing",
+    "readyToApprove": "Ready to approve",
+    "updatedOn": "Updated on {{date}}",
+    "approvedOn": "Approved on {{date}}",
+    "emptyPending": "No requests in progress",
+    "emptyPendingSearch": "No matching requests in progress",
+    "emptyApproved": "No approved requests",
+    "emptyApprovedSearch": "No matching approved requests"
+  },
+  "collection": {
+    "inProgress": "Request in progress",
+    "kpi": {
+      "validated": "Approved",
+      "toReview": "To review",
+      "missing": "Missing"
+    },
+    "requested": "Requested documents ({{total}})",
+    "pieceUpdatedOn": "Updated on {{date}}",
+    "notUploaded": "Not uploaded yet",
+    "refuse": "Reject",
+    "refused": "Document rejected",
+    "refusedHint": "{{piece}}: the contact will need to upload it again.",
+    "validated": "Document approved",
+    "timeline": "Timeline",
+    "opened": "Request opened",
+    "lastUpdate": "Last updated",
+    "remindHint_one": "{{contact}}: {{count}} document to upload (simulation).",
+    "remindHint_other": "{{contact}}: {{count}} documents to upload (simulation).",
+    "remind_one": "Send a reminder for {{count}} document",
+    "remind_other": "Send a reminder for {{count}} documents",
+    "noMissing": "No missing documents",
+    "allValidatedRequired": "All documents must be approved",
+    "approved": "Membership approved",
+    "approve": "Approve membership"
+  },
+  "invitations": {
+    "status": {
+      "prete": "Ready",
+      "erreur": "Error",
+      "envoyee": "Sent"
+    },
+    "all": "All",
+    "sent_one": "{{count}} invitation sent",
+    "sent_other": "{{count}} invitations sent",
+    "notSent_one": "{{count}} with errors not sent: fix the addresses first.",
+    "notSent_other": "{{count}} with errors not sent: fix the addresses first.",
+    "noneSent": "No invitations sent",
+    "noneSentHint": "The selected invitations have errors.",
+    "deleted": "Invitation deleted",
+    "fixed": "Address corrected",
+    "fixedHint": "The invitation is ready to send.",
+    "search": "File number or name",
+    "date": "Invitation date",
+    "clearDate": "Clear date",
+    "filterByStatus": "Filter by status",
+    "sendAll": "Send all",
+    "sendAllCount": "Send all ({{total}})",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "send": "Send",
+    "deselect": "Clear selection",
+    "selectAll": "Select all unsent invitations",
+    "columns": {
+      "dossier": "File",
+      "date": "Date",
+      "status": "Status"
+    },
+    "select": "Select {{fileNumber}} – {{name}}",
+    "recipients_one": "{{count}} recipient",
+    "recipients_other": "{{count}} recipients",
+    "delete": "Delete invitation {{fileNumber}}",
+    "showRecipients": "Show recipients",
+    "hideRecipients": "Hide recipients",
+    "itemLabel": "Invitations",
+    "empty": "No invitations found",
+    "recipientError": {
+      "invalid": "Invalid email address",
+      "missing": "Missing email address"
+    },
+    "emailPlaceholder": "address@example.com",
+    "newEmail": "New email address for {{name}}",
+    "fix": "Fix"
+  }
+}

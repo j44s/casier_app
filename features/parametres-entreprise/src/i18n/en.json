@@ -1,0 +1,249 @@
+{
+  "page": {
+    "title": "Company settings",
+    "description": "{{company}} profile, document collection and vault access.",
+    "missingBadge": "Fields to complete"
+  },
+  "tabs": {
+    "entreprise": "Company",
+    "collecte": "Collection and filing",
+    "proprietaires": "Owners",
+    "invites": "Guests"
+  },
+  "parts": {
+    "copyLabel": "Copy {{label}}"
+  },
+  "fields": {
+    "legalName": "Legal name",
+    "tradeName": "Trade name",
+    "legalForm": "Legal form",
+    "siret": "SIRET",
+    "address": "Address",
+    "address2": "Address line 2",
+    "postalCode": "Postal code",
+    "city": "City",
+    "country": "Country",
+    "email": "Email",
+    "phone": "Phone",
+    "vatNumber": "EU VAT number",
+    "naf": "NAF code",
+    "vatFranchise": "VAT exemption (franchise en base)",
+    "vatOnDebits": "VAT on invoicing",
+    "approvedAssociation": "Member of an approved association",
+    "deee": "WEEE eco-contribution",
+    "iban": "IBAN",
+    "bic": "BIC",
+    "capital": "Share capital",
+    "category": "Category",
+    "rcs": "RCS number",
+    "rmNumber": "Trade register (RM) number",
+    "rmNumberShort": "Trade register (RM)",
+    "rmDepartment": "Registration department",
+    "insurance": "Insurance policy",
+    "registry": "Register"
+  },
+  "categories": {
+    "commercant": "Merchant",
+    "artisan": "Craftsperson",
+    "autre": "Other"
+  },
+  "company": {
+    "siret": "SIRET {{siret}}",
+    "copySiret": "the SIRET",
+    "approvedPlatform_on": "Approved platform: registered",
+    "approvedPlatform_off": "Approved platform: not registered",
+    "completion": "Profile {{percent}}% complete",
+    "missing_one": "{{count}} field to complete",
+    "missing_other": "{{count}} fields to complete",
+    "allFilled": "Everything is filled in",
+    "saved": "{{section}}: changes saved",
+    "notApplicable": "Not applicable",
+    "inRne": "Registered with the RNE",
+    "sections": {
+      "identite": {
+        "title": "Identity",
+        "description": "What identifies the company."
+      },
+      "contact": {
+        "title": "Address and contact details",
+        "description": "Registered office and company contact."
+      },
+      "fiscal": {
+        "title": "Tax",
+        "description": "VAT, business activity and options."
+      },
+      "banque": {
+        "title": "Bank details",
+        "description": "Hidden by default."
+      },
+      "statut": {
+        "title": "Status and registration",
+        "description": "Required for companies."
+      }
+    },
+    "sheets": {
+      "identite": "The SIRET and legal name come from the register: contact your accounting firm to change them.",
+      "contact": "Company registered office and contact details shown on your documents.",
+      "fiscal": "VAT, business activity and tax options.",
+      "banque": "Account used for direct debits and shown on your invoices.",
+      "statut": "Share capital and registration."
+    },
+    "errors": {
+      "tradeName": "Enter the trade name.",
+      "address": "Enter the address.",
+      "postalCode": "5 digits, e.g. 75008.",
+      "city": "Enter the city.",
+      "email": "Invalid email address.",
+      "phone": "Invalid number, e.g. 01 23 45 67 89.",
+      "vatNumber": "Expected format: FR + 2 characters + SIREN.",
+      "naf": "Expected format: 2 digits, a dot, 2 digits and a letter (e.g. 47.11B).",
+      "iban": "Invalid IBAN (check your entry).",
+      "bic": "Invalid BIC (8 or 11 characters).",
+      "capital": "Invalid amount.",
+      "rcs": "Enter the RCS number.",
+      "rmNumber": "Enter the number.",
+      "rmDepartment": "Department number, e.g. 35.",
+      "insurance": "Enter the policy and the insurer."
+    },
+    "form": {
+      "fromRegistry_m": "From the register.",
+      "fromRegistry_f": "From the register.",
+      "vatFromSiret": "Calculate from the SIRET",
+      "vatFranchiseHint": "The company does not charge VAT (art. 293 B of the French Tax Code).",
+      "vatOnDebits": "VAT payable on invoicing (débits)",
+      "vatOnDebitsHint": "VAT due when invoicing rather than when payment is received.",
+      "deeeHint": "Electrical and electronic equipment.",
+      "bankNote": "This information is shown in full only here; it is hidden everywhere else.",
+      "capitalNotApplicable": "Share capital not applicable",
+      "department": "Department",
+      "insurance": "Insurance policy number and insurer address",
+      "otherConfirm": "You confirm that you have no RCS number, are not a craftsperson, and are registered with the RNE.",
+      "otherRne": "Since January 1, 2023, every business (sole trader, company, micro-entrepreneur…) must be registered with the National Business Register (RNE), which brings together the former registers (RCS, RM…)."
+    }
+  },
+  "collect": {
+    "renameExample": "2026-12-03 · Invoice · Bureau Plus · €486.30.pdf",
+    "email": {
+      "title": "Collection address",
+      "description": "Forward your invoices to this address: attachments arrive in “Documents to file”.",
+      "copy": "the collection address"
+    },
+    "printer": {
+      "title": "Virtual printer",
+      "description": "Add this printer on your computer: “printing” a document drops it into your files.",
+      "copy": "the printer address",
+      "regenerate": "Generate a new address"
+    },
+    "automations": {
+      "title": "Automations",
+      "description": "Applied to documents received through email collection and the virtual printer.",
+      "rename": "Automatic renaming",
+      "renameHint": "Received files are renamed with their date, type, supplier and amount.",
+      "rename_on": "Automatic renaming enabled",
+      "rename_off": "Automatic renaming disabled",
+      "example": "Example: {{name}}",
+      "file": "File automatically",
+      "fileHint": "Invoices go straight into the right folder, without going through “Documents to file”.",
+      "file_on": "Automatic filing enabled",
+      "file_off": "Automatic filing disabled",
+      "fileScope": "Applies to invoices from email collection."
+    },
+    "alias": {
+      "description": "Choose the part before the @. The old address will stop receiving documents.",
+      "invalid": "3 to 40 characters: lowercase letters, digits, dot, hyphen or underscore.",
+      "saved": "Collection address updated",
+      "label": "Address",
+      "note": "Remember to update the forwarding rules of your mailbox and to let your suppliers know."
+    },
+    "regen": {
+      "title": "Generate a new printer address?",
+      "description": "The current address will stop working: the printer will need to be set up again on each computer.",
+      "confirm": "Generate",
+      "done": "New printer address generated",
+      "reminder": "Remember to set up the printer again on your computers."
+    }
+  },
+  "owners": {
+    "note": "Only partners and managers can be owners of the vault. They have access to all files and to the company settings.",
+    "add": "Add an owner",
+    "roles": {
+      "gerant": "Manager",
+      "associe": "Partner"
+    },
+    "active": "Active",
+    "invited": "Invitation sent",
+    "editName": "Edit {{name}}",
+    "alsoOwner": "Also owner of",
+    "openFolder": "Open this folder",
+    "updateRequested": "Update requested {{when}}",
+    "requestUpdate": "Request a profile update",
+    "requestSent": "Request sent",
+    "requestSentDescription": "{{name}} will receive an email to review their profile.",
+    "editTitle": "Edit owner",
+    "addDescription": "They will receive an email invitation to set up their access.",
+    "editDescription": "Contact details and accessible folders.",
+    "sendInvitation": "Send invitation",
+    "removed": "{{name}} is no longer an owner",
+    "invitationSent": "Invitation sent",
+    "invitationSentDescription": "{{email}} will receive an email.",
+    "updated": "Owner updated",
+    "errors": {
+      "firstName": "Enter the first name.",
+      "lastName": "Enter the last name.",
+      "email": "Invalid email address.",
+      "duplicate": "This person is already an owner.",
+      "phone": "Invalid number, e.g. 06 12 34 56 78."
+    },
+    "firstName": "First name",
+    "lastName": "Last name",
+    "role": "Position",
+    "folders": "Accessible folders",
+    "currentFolder": "Current folder"
+  },
+  "guests": {
+    "note": "Invite an outside person (accountant, banker, partner…) with limited access to the files of {{company}}. You choose what they can do and until when.",
+    "invite": "Invite someone",
+    "emptyTitle": "No guests yet",
+    "emptyText": "Invited people will be able to view, download or edit files depending on the access you give them.",
+    "access": {
+      "lecture": "View",
+      "telechargement": "View and download",
+      "modification": "Edit"
+    },
+    "accessHint": {
+      "lecture": "See files, without downloading them.",
+      "telechargement": "See and download files.",
+      "modification": "See, download, upload, rename and move files."
+    },
+    "expiries": {
+      "30": "30 days",
+      "90": "90 days",
+      "never": "No limit",
+      "custom": "Date"
+    },
+    "expiredOn": "Expired on {{date}}",
+    "until": "Until {{date}}",
+    "noLimit": "No time limit",
+    "accepted": "Access enabled",
+    "pending": "Pending",
+    "editAccess": "Edit access for {{name}}",
+    "removeAccess": "Remove access for {{name}}",
+    "removed": "Access removed",
+    "editTitle": "Edit access",
+    "inviteDescription": "They will receive an email to access the files of {{company}}.",
+    "sendInvitation": "Send invitation",
+    "invitationSent": "Invitation sent",
+    "updated": "Access updated",
+    "errors": {
+      "email": "Invalid email address.",
+      "duplicate": "This person is already invited.",
+      "date": "Choose a future date."
+    },
+    "name": "Name (optional)",
+    "accessLabel": "Access",
+    "duration": "Access duration",
+    "untilLabel": "Until",
+    "message": "Message (optional)",
+    "messagePlaceholder": "Hello, I’m giving you access to our files for…"
+  }
+}

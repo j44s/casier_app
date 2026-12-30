@@ -1,0 +1,31 @@
+{
+  "name": "@casier/tiers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiers (clients et fournisseurs) : référentiel unique avec rôles cumulables, API /api/tiers, hooks TanStack Query et composants réutilisables (onglet, fiche, formulaire).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./domain/*": "./src/domain/*.ts",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./server/routes/*": "./src/server/routes/*.ts",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/account": "*",
+    "@casier/core": "*",
+    "@casier/ui": "*",
+    "@tanstack/react-query": "^5.108.7",
+    "lucide-react": "^1.89.0",
+    "server-only": "^0.0.1",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

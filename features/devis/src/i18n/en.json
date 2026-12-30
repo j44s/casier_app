@@ -1,0 +1,77 @@
+{
+  "tab": {
+    "create": "New quote",
+    "search": "Search a customer or number",
+    "count_one": "{{count}} quote",
+    "count_other": "{{count}} quotes",
+    "items": "Quotes",
+    "empty": "No quotes yet",
+    "emptyFiltered": "No quote matches the filters",
+    "actionsFor": "Actions for {{name}}",
+    "unknownClient": "Deleted customer",
+    "noNumber": "No number",
+    "sentOn": "Sent on {{date}}",
+    "deleted": "Draft deleted",
+    "editDraft": "Resume the draft",
+    "noClient": "Customer to choose"
+  },
+  "filters": {
+    "state": "Quote status",
+    "drafts": "Drafts",
+    "unsent": "Not sent",
+    "states": {
+      "all": "All",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "refused": "Declined",
+      "expired": "Expired"
+    }
+  },
+  "columns": {
+    "client": "Customer",
+    "issuedOn": "Issue date",
+    "validUntil": "Expiry date",
+    "gross": "Amount incl. VAT",
+    "state": "Status"
+  },
+  "states": {
+    "draft": "Draft",
+    "pending": "Pending",
+    "accepted": "Accepted",
+    "refused": "Declined",
+    "expired": "Expired"
+  },
+  "actions": {
+    "markSent": "Mark as sent",
+    "accept": "Mark as accepted",
+    "refuse": "Mark as declined",
+    "invoice": "Create the invoice"
+  },
+  "editor": {
+    "heading": "New quote",
+    "headingDraft": "Draft quote",
+    "paper": "QUOTE",
+    "generate": "Generate the quote",
+    "validity": "Valid for",
+    "validityDays": "{{count}} days",
+    "validUntil": "until {{date}}",
+    "generated": "Quote {{number}} generated",
+    "draftSaved": "Draft saved",
+    "notFound": "This draft no longer exists",
+    "notFoundDescription": "It may have been deleted or already generated.",
+    "backToList": "Back to quotes"
+  },
+  "conditions": {
+    "mentionPlaceholder": "E.g. 30% deposit on order"
+  },
+  "preview": {
+    "validUntil": "Valid until",
+    "operation": "Type of transaction: {{value}}",
+    "delay": "Delivery time: {{value}}",
+    "deliveryAddress": "Delivery address: {{value}}",
+    "payment": "Payment: {{value}}",
+    "bank": "IBAN: {{iban}} · BIC: {{bic}}",
+    "agreement": "Approved",
+    "agreementHint": "Date and customer signature, preceded by “Approved” (Bon pour accord)"
+  }
+}

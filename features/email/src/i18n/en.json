@@ -1,0 +1,271 @@
+{
+  "settingsPage": {
+    "title": "Email settings",
+    "description": "Mailbox layout, automatic sorting, labels, blocked senders, signature and automatic reply."
+  },
+  "folders": {
+    "inbox": "Inbox",
+    "starred": "Starred",
+    "sent": "Sent",
+    "archive": "Archive",
+    "spam": "Spam",
+    "trash": "Trash"
+  },
+  "size": {
+    "b": "{{value}} B",
+    "kb": "{{value}} KB",
+    "mb": "{{value}} MB"
+  },
+  "messageCount_one": "{{count}} message",
+  "messageCount_other": "{{count}} messages",
+  "actions": {
+    "archive": "Archive",
+    "restore": "Move to inbox",
+    "reportSpam": "Report as spam",
+    "deleteForever": "Delete permanently",
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread",
+    "follow": "Star",
+    "unfollow": "Unstar"
+  },
+  "labelMenu": {
+    "title": "Labels",
+    "manage": "Manage labels…"
+  },
+  "mailbox": {
+    "labelFallback": "Label",
+    "periods": {
+      "all": "Any time",
+      "last7": "Last 7 days",
+      "last30": "Last 30 days"
+    },
+    "sentTo": "To: {{names}}",
+    "select": "Select “{{subject}}”",
+    "received": {
+      "inbox": "New message",
+      "spam": "New message (moved to Spam)",
+      "archive": "New message (moved to Archive)",
+      "description": "{{name}}: {{subject}}",
+      "show": "View"
+    },
+    "bulk": {
+      "archived_one": "{{count}} message archived",
+      "archived_other": "{{count}} messages archived",
+      "moved_one": "{{count}} message moved",
+      "moved_other": "{{count}} messages moved",
+      "reported_one": "{{count}} message reported",
+      "reported_other": "{{count}} messages reported",
+      "deletedForever_one": "{{count}} message permanently deleted",
+      "deletedForever_other": "{{count}} messages permanently deleted",
+      "trashed_one": "{{count}} message moved to trash",
+      "trashed_other": "{{count}} messages moved to trash"
+    },
+    "viewPicker": "Folder or label",
+    "folders": "Folders",
+    "labels": "Labels",
+    "manage": "Manage labels and rules",
+    "newMessage": "New message",
+    "searchIn": "Search {{view}}",
+    "searchLabel": "Search emails",
+    "filters": {
+      "unread": "Unread",
+      "starred": "Starred",
+      "attachments": "Attachments",
+      "clear": "Clear"
+    },
+    "selectAll": "Select all",
+    "refresh": "Check for new messages",
+    "emptyTrash": "Empty trash",
+    "trashEmptied": "Trash emptied",
+    "noMatch": "No messages match the filters.",
+    "clearFilters": "Clear filters",
+    "emptyView": "No messages in “{{view}}”.",
+    "selectPrompt": "Select a message to read it",
+    "rulesHint": {
+      "before": "Sort your emails automatically with rules, from the",
+      "link": "email settings",
+      "after": "."
+    }
+  },
+  "composer": {
+    "titles": {
+      "new": "New message",
+      "reply": "Reply",
+      "forward": "Forward"
+    },
+    "description": "Demo: the message is saved in “Sent”; nothing is actually sent.",
+    "to": "To",
+    "remove": "Remove {{name}}",
+    "placeholder": "Name or email address",
+    "recipients": "Recipients",
+    "subject": "Subject",
+    "bodyPlaceholder": "Your message",
+    "body": "Message",
+    "send": "Send",
+    "noRecipient": "Add at least one recipient",
+    "sent": "Message sent",
+    "sentDescription": "You can find it in “Sent”.",
+    "noSubject": "(No subject)"
+  },
+  "detail": {
+    "back": "Back to list",
+    "quote": "On {{date}}, {{name}} <{{email}}> wrote:",
+    "forwardHeader": "---------- Forwarded message ----------\nFrom: {{name}} <{{email}}>\nSubject: {{subject}}",
+    "replyPrefix": "Re: ",
+    "forwardPrefix": "Fwd: ",
+    "toasts": {
+      "archived": "Message archived",
+      "moved": "Message moved",
+      "reported": "Message reported as spam",
+      "deletedForever": "Message permanently deleted",
+      "trashed": "Message moved to trash"
+    },
+    "you": "You",
+    "toLine": "To: {{names}}",
+    "me": "me",
+    "noRecipient": "(no recipients)",
+    "attachments_one": "{{count}} attachment",
+    "attachments_other": "{{count}} attachments",
+    "demoAttachment": "Demo attachment",
+    "demoAttachmentDescription": "“{{name}}” is not available in this demo.",
+    "reply": "Reply",
+    "forward": "Forward"
+  },
+  "settings": {
+    "sections": {
+      "affichage": "Display",
+      "regles": "Sorting rules",
+      "libelles": "Labels",
+      "expediteurs": "Blocked senders",
+      "signature": "Signature",
+      "absence": "Automatic reply"
+    },
+    "nav": "Settings sections",
+    "readOnly": "You can view these settings but not change them: you have not been granted the “Edit” permission for the Emails service.",
+    "saved": "Setting saved"
+  },
+  "display": {
+    "description": "Mailbox layout and list density.",
+    "default": "Default",
+    "defaultRestored": "Default display restored",
+    "readingPane": "Reading pane",
+    "pane": {
+      "rightTitle": "Right of the list",
+      "rightDescription": "The list and the open message side by side.",
+      "noneTitle": "No pane",
+      "noneDescription": "Full-width list; the message opens in its place."
+    },
+    "density": "List density",
+    "densities": {
+      "comfortableTitle": "Comfortable",
+      "comfortableDescription": "Avatar, subject and preview over several lines.",
+      "compactTitle": "Compact",
+      "compactDescription": "One line per message, more messages on screen."
+    },
+    "snippets": "Show a text preview in the list"
+  },
+  "rules": {
+    "description": "Applied in order to every incoming message: automatic labelling, marking as read, starring or archiving.",
+    "applyAll": "Apply to received messages",
+    "sorted_one": "{{count}} message sorted",
+    "sorted_other": "{{count}} messages sorted",
+    "noneToSort": "No messages to sort",
+    "appliedDescription": "Rules and blocked senders applied to messages already received.",
+    "new": "New rule",
+    "empty": "No rules yet. Create one to sort your messages automatically.",
+    "enable": "Enable rule",
+    "disable": "Disable rule",
+    "edit": "Edit rule",
+    "delete": "Delete rule",
+    "enabled": "Rule enabled",
+    "disabled": "Rule disabled",
+    "deleted": "Rule deleted",
+    "condition": {
+      "from": "If the sender contains “{{value}}”",
+      "subject": "If the subject contains “{{value}}”",
+      "body": "If the message contains “{{value}}”",
+      "any": "If the sender, subject or message contains “{{value}}”"
+    },
+    "actions": {
+      "label": "label “{{name}}”",
+      "labelDeleted": "deleted",
+      "markRead": "mark as read",
+      "star": "star",
+      "archive": "archive",
+      "none": "no action"
+    },
+    "fields": {
+      "from": "The sender",
+      "subject": "The subject",
+      "body": "The message",
+      "any": "The sender, subject or message"
+    }
+  },
+  "ruleDialog": {
+    "newTitle": "New rule",
+    "editTitle": "Edit rule",
+    "description": "Sort incoming messages automatically.",
+    "if": "If…",
+    "field": "Field",
+    "contains": "contains",
+    "valuePlaceholder": "e.g. invoice, @example.com",
+    "valueLabel": "Text to look for",
+    "matching_one": "{{count}} current message matches this condition.",
+    "matching_other": "{{count}} current messages match this condition.",
+    "hint": "Case and accents are ignored.",
+    "then": "Then…",
+    "applyLabel": "Apply label",
+    "noLabel": "No label",
+    "label": "Label",
+    "flags": {
+      "markRead": "Mark as read",
+      "star": "Star",
+      "archive": "Archive (skip the inbox)"
+    },
+    "create": "Create rule",
+    "created": "Rule created",
+    "updated": "Rule updated",
+    "appliesNext": "It applies to the next messages you receive."
+  },
+  "labels": {
+    "description": "Organise your messages; a message can have several labels.",
+    "color": "Label colour",
+    "hue": "Hue {{hue}}",
+    "name": "Name of label {{name}}",
+    "renamed": "Label renamed",
+    "delete": "Delete label {{name}}",
+    "deleted": "Label “{{name}}” deleted",
+    "deletedDescription": "It was removed from messages, which are kept.",
+    "newPlaceholder": "New label",
+    "newName": "Name of the new label",
+    "exists": "This label already exists",
+    "created": "Label created"
+  },
+  "blocked": {
+    "description": "Their messages go straight to “Spam”. Block an address or an entire domain.",
+    "unblock": "Unblock {{address}}",
+    "unblocked": "Sender unblocked",
+    "none": "No blocked senders.",
+    "placeholder": "name@example.com or @example.com",
+    "label": "Address or domain to block",
+    "block": "Block",
+    "invalid": "Invalid address",
+    "invalidDescription": "Enter an address (name@example.com) or a domain (@example.com).",
+    "blocked": "Sender blocked"
+  },
+  "signature": {
+    "description": "Added at the end of your new messages and replies.",
+    "placeholder": "First Last\nJob title · Company\n+33 6 00 00 00 00",
+    "save": "Save signature",
+    "saved": "Signature saved"
+  },
+  "autoReply": {
+    "description": "While you are away, automatically replies to incoming messages (except spam).",
+    "enable": "Turn on automatic reply",
+    "subject": "Subject",
+    "subjectLabel": "Automatic reply subject",
+    "messageLabel": "Automatic reply message",
+    "enabled": "Automatic reply turned on",
+    "saved": "Automatic reply saved"
+  }
+}

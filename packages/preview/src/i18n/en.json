@@ -1,0 +1,70 @@
+{
+  "viewer": {
+    "previous": "Previous file",
+    "next": "Next file",
+    "position": "{{index}} / {{total}}",
+    "toolbar": "Document tools",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "fit": "Fit to width",
+    "fitted": "Fit",
+    "zoom": "{{value}}%",
+    "showSide": "Show details",
+    "hideSide": "Hide details",
+    "split": "Split"
+  },
+  "body": {
+    "noPreview": "No preview for this file type.",
+    "download": "Download ({{size}})",
+    "loading": "Loading…",
+    "unreadable": "This file can’t be read.",
+    "truncated": "… (preview limited to the first 512 KB)"
+  },
+  "unsaved": {
+    "title": "Discard changes?",
+    "description": "The information entered for this document hasn’t been saved.",
+    "keep": "Keep editing",
+    "discard": "Discard"
+  },
+  "split": {
+    "title": "Split document",
+    "exit": "Back to the document",
+    "document": "Document {{index}}",
+    "pages_one": "{{count}} page",
+    "pages_other": "{{count}} pages",
+    "documents_one": "{{count}} document",
+    "documents_other": "{{count}} documents",
+    "summary": "{{pages}} · {{documents}}",
+    "cutBefore": "Split before page {{page}}",
+    "cutHere": "Split here",
+    "join": "Join documents {{first}} and {{second}}",
+    "joinTip": "Join both documents",
+    "dropNew": "Drop here to create a new document",
+    "onePerDocument": "One page per document",
+    "everyTwo": "Every 2 pages",
+    "pending": "Splitting…",
+    "confirmMany": "Create {{count}} documents?",
+    "confirmOne": "Save the edited document?",
+    "page": "Page {{page}}",
+    "rotated": "rotated {{degrees}}°",
+    "degrees": "{{degrees}}°",
+    "where": "Document {{group}} · page {{index}} of {{total}}",
+    "previewOf": "Preview of page {{page}}",
+    "closePreview": "Close preview",
+    "show": "Show page {{page}}",
+    "previous": "Previous page",
+    "next": "Next page",
+    "rotate": "Rotate",
+    "remove": "Remove page",
+    "moveBefore": "Move before",
+    "moveAfter": "Move after",
+    "loadingPage": "Loading page",
+    "errors": {
+      "empty": "no pages",
+      "emptyDocument": "a document has no pages",
+      "missingPage": "page does not exist",
+      "pageTwice": "page used twice",
+      "badRotation": "invalid rotation"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@casier/demarches",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Démarches en ligne : accès rapide aux portails administratifs (santé, social, fiscal, juridique).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/core": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "actions": {
+    "add": "Add",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "copy": "Copy",
+    "create": "Create",
+    "delete": "Delete",
+    "done": "Done",
+    "download": "Download",
+    "edit": "Edit",
+    "import": "Import",
+    "next": "Next",
+    "previous": "Previous",
+    "remove": "Remove",
+    "reset": "Reset",
+    "retry": "Try again",
+    "save": "Save",
+    "search": "Search",
+    "show": "Show",
+    "hide": "Hide",
+    "validate": "Confirm",
+    "more": "More"
+  },
+  "states": {
+    "copied": "Copied",
+    "loading": "Loading…",
+    "noResults": "No results",
+    "notProvided": "Not provided",
+    "required": "Required",
+    "toComplete": "To complete",
+    "saved": "Saved",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "clipboard": {
+    "copied": "Copied to clipboard",
+    "failed": "Unable to copy",
+    "failedText": "The browser denied access to the clipboard."
+  },
+  "dates": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} min ago",
+    "hoursAgo": "{{count}} h ago",
+    "todayAt": "Today, {{time}}",
+    "yesterdayAt": "Yesterday, {{time}}",
+    "groups": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "thisWeek": "This week",
+      "thisMonth": "This month",
+      "older": "Older"
+    },
+    "since": {
+      "today": "today",
+      "days_one": "{{count}} day ago",
+      "days_other": "{{count}} days ago",
+      "months_one": "{{count}} month ago",
+      "months_other": "{{count}} months ago"
+    }
+  },
+  "roles": {
+    "mainteneur": "Maintainer",
+    "collaborateur": "Staff member",
+    "adherent": "Member",
+    "invite": "Guest"
+  },
+  "serviceGroups": {
+    "entreprise": "Company space",
+    "utilisateur": "User space",
+    "cabinet": "Firm tools"
+  },
+  "services": {
+    "documents": "Files",
+    "depot": "File upload",
+    "recherche": "Search",
+    "messagerie": "Messages",
+    "actualites": "News",
+    "tableau-de-bord": "Dashboard",
+    "demarches": "Online procedures",
+    "parametres-entreprise": "Company settings",
+    "banque": "Bank accounts",
+    "ventes": "Sales",
+    "devis": "Quotes",
+    "factures": "Invoices",
+    "articles": "Items",
+    "achats": "Purchases",
+    "journal-caisse": "Cash register journal",
+    "journal-caisse-saisie": "Cash register entry",
+    "journal-caisse-parametres": "Cash register journal settings",
+    "livrables": "Deliverables",
+    "email": "E-mails",
+    "trousseau": "Keychain",
+    "assistance": "Support",
+    "messagerie-cabinet": "Messages from all companies",
+    "gestion-actualites": "News management",
+    "administration": "Administration",
+    "suivi-ouvertures": "Onboarding tracking"
+  },
+  "environments": {
+    "production": "Production",
+    "preproduction": "Pre-production",
+    "recette": "Acceptance",
+    "developpement": "Development"
+  },
+  "permissions": {
+    "read": "Read",
+    "create": "Create",
+    "update": "Edit",
+    "delete": "Delete"
+  },
+  "password": {
+    "error": "At least 8 characters, with an uppercase letter, a lowercase letter and a digit, without ' \" ` ; \\ < >.",
+    "rules": {
+      "length": "At least 8 characters",
+      "upper": "An uppercase letter",
+      "lower": "A lowercase letter",
+      "digit": "A digit",
+      "forbidden": "None of the characters ' \" ` ; \\ < >"
+    }
+  },
+  "validation": {
+    "email": "Invalid e-mail address",
+    "required": "This field is required"
+  },
+  "sidebar": {
+    "title": "Sidebar",
+    "description": "Application navigation.",
+    "toggle": "Show or hide the sidebar"
+  },
+  "table": {
+    "show": "Show",
+    "perPage": "per page",
+    "itemsPerPage": "{{item}} per page",
+    "range": "{{from}}–{{to}} of {{total}}",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "resetFilters": "Reset filters"
+  },
+  "filters": {
+    "clearSelection": "Clear selection",
+    "period": "Period",
+    "from": "From",
+    "to": "To",
+    "invalidPeriod": "The start date must be before the end date.",
+    "clearPeriod": "Clear period",
+    "since": "Since {{date}}",
+    "until": "Until {{date}}",
+    "removeFilter": "Remove filter {{label}}",
+    "presets": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      "month": "This month"
+    },
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected"
+  },
+  "recipients": {
+    "placeholder": "Add one or more email addresses",
+    "invalid": "“{{email}}” is not a valid email address.",
+    "remove": "Remove {{email}}",
+    "suggestions": "Suggestions"
+  }
+}

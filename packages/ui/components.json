@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-vega",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@casier/ui/components",
+    "utils": "@casier/ui/lib/utils",
+    "hooks": "@casier/ui/hooks",
+    "lib": "@casier/ui/lib",
+    "ui": "@casier/ui/components"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "progress": "Step {{current}} of {{total}}",
+  "signIn": {
+    "title": "Hello {{name}}",
+    "subtitle": "We’re getting your workspace ready.",
+    "done": "All set",
+    "steps": {
+      "access": "Checking your access",
+      "space": "Loading your workspace",
+      "dashboard": "Preparing the dashboard"
+    }
+  },
+  "signOut": {
+    "title": "See you soon, {{name}}",
+    "subtitle": "Closing your session securely.",
+    "done": "You are signed out",
+    "steps": {
+      "clean": "Cleaning up and closing the session"
+    }
+  },
+  "expired": {
+    "title": "Your session has expired",
+    "subtitle": "For your security, {{name}}, you were signed out after {{minutes}} minutes of inactivity.",
+    "done": "You have been signed out securely",
+    "steps": {
+      "clean": "Cleaning up and closing the session",
+      "redirect": "Preparing the redirection"
+    },
+    "redirectBefore": "You will be redirected to the sign-in page in",
+    "redirectSeconds": "{{seconds}} s",
+    "redirectAfter": ".",
+    "reconnect": "Sign in again now"
+  },
+  "warning": {
+    "title": "Your session is about to expire",
+    "before": "No activity for almost {{minutes}} minutes. For your security, you will be signed out in",
+    "after": ".",
+    "signOut": "Sign out",
+    "stay": "Stay signed in"
+  }
+}

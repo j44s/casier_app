@@ -1,0 +1,22 @@
+{
+  "name": "@casier/account",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compte connecté et profil (session de démonstration, store navigateur), avatar.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./lib/*": "./src/lib/*.ts",
+    "./components/*": "./src/components/*.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/core": "*",
+    "@casier/ui": "*"
+  },
+  "peerDependencies": {
+    "react": "19.3.1"
+  }
+}

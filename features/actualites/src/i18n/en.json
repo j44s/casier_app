@@ -1,0 +1,37 @@
+{
+  "page": {
+    "title": "News from your accounting firm",
+    "backHome": "Back to home",
+    "count_one": "{{count}} news item",
+    "count_other": "{{count}} news items",
+    "countInPeriod_one": "{{count}} news item in this period",
+    "countInPeriod_other": "{{count}} news items in this period",
+    "filterLabel": "Filter by creation date",
+    "from": "Created from",
+    "to": "Created until",
+    "invalidPeriod": "The end date must be after the start date.",
+    "emptyTitle": "No news in this period",
+    "showAll": "Show all news",
+    "loadMore": "Load more",
+    "loaded": "{{shown}} of {{total}}"
+  },
+  "presets": {
+    "all": "All",
+    "30d": "Last 30 days",
+    "3m": "Last 3 months"
+  },
+  "card": {
+    "readMore": "Read more"
+  },
+  "conditions": {
+    "payrollEngagement": "Payroll engagement letter"
+  },
+  "widgets": {
+    "news": {
+      "name": "Firm news",
+      "description": "The latest news published by your firm.",
+      "title": "News from your accounting firm",
+      "seeAll": "See all news"
+    }
+  }
+}

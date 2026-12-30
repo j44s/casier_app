@@ -1,0 +1,41 @@
+{
+  "name": "@casier/accueil",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Accueil : tableau de bord (raccourcis, tâches, finances, actualités du cabinet, nouveautés, sécurité).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./settings-page": "./src/settings-page.tsx",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/account": "*",
+    "@casier/achats": "*",
+    "@casier/actualites": "*",
+    "@casier/banque": "*",
+    "@casier/core": "*",
+    "@casier/documents": "*",
+    "@casier/email": "*",
+    "@casier/factures": "*",
+    "@casier/informations": "*",
+    "@casier/journal-caisse": "*",
+    "@casier/livrables": "*",
+    "@casier/messagerie": "*",
+    "@casier/nouveautes": "*",
+    "@casier/ui": "*",
+    "@casier/ventes": "*",
+    "lucide-react": "^1.89.0",
+    "react-grid-layout": "^2.4.0"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

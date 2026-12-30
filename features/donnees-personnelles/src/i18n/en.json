@@ -1,0 +1,55 @@
+{
+  "page": {
+    "title": "Personal data",
+    "description": "Exercise your rights over your data (GDPR): download your entire file, or request its erasure."
+  },
+  "export": {
+    "title": "Download my data",
+    "description": "Get your entire file as a ZIP archive: your account, your preferences and app data (profile, notifications, messages, permissions…) and all your documents, with their folder structure.",
+    "excluded": "For security reasons, the keychain (passwords and code) and two-factor authentication backup codes are not included.",
+    "preparing": "Preparing the archive…",
+    "download": "Download (ZIP)",
+    "ready": "Your data is ready",
+    "files_one": "{{count}} file",
+    "files_other": "{{count}} files",
+    "skipped_one": "{{count}} not retrieved",
+    "skipped_other": "{{count}} not retrieved",
+    "failed": "The export failed",
+    "steps": {
+      "preparing": "Preparing…",
+      "account": "Account and profile…",
+      "listing": "Listing documents…",
+      "documents": "Documents: {{file}}…",
+      "archiving": "Creating the archive…"
+    }
+  },
+  "readme": {
+    "title": "Export of your personal data — Casier",
+    "account": "Account: {{name}} <{{email}}>",
+    "date": "Export date: {{date}}",
+    "contents": "Contents:",
+    "accountFolder": "- compte/        your account (without password)",
+    "dataFolder": "- donnees/       your preferences and app data (profile, notifications, messages, permissions…)",
+    "documentsFolder": "- documents/     your documents ({{count}}), with their folder structure, and index.json",
+    "excluded": "For security reasons, the keychain (passwords and code) and two-factor authentication backup codes are not exported.",
+    "skipped": "Files not retrieved: {{files}}"
+  },
+  "erasure": {
+    "title": "Right to be forgotten",
+    "description": "Request the erasure of your account and personal data. Your firm processes the request within {{days}} days; some accounting records may have to be kept for the legal retention period.",
+    "sentOn": "Request sent on {{date}}",
+    "deadline": "It will be processed by {{date}} at the latest. You can cancel it until then.",
+    "reason": "“{{reason}}”",
+    "cancel": "Cancel the request",
+    "cancelled": "Erasure request cancelled",
+    "request": "Request erasure of my account",
+    "sent": "Erasure request sent",
+    "sentHint": "Your firm will process it within {{days}} days.",
+    "dialogTitle": "Request erasure of your account?",
+    "dialogDescription": "Once processed, you will no longer have access to Casier and your personal data will be erased. Remember to download your data first.",
+    "reasonLabel": "Reason (optional)",
+    "confirmBefore": "To confirm, type",
+    "confirmWord": "DELETE",
+    "submit": "Send the request"
+  }
+}

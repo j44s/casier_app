@@ -1,0 +1,51 @@
+{
+  "title": "Home",
+  "shortcuts": {
+    "label": "Shortcuts",
+    "emails": "Unread emails",
+    "messages": "Unread messages"
+  },
+  "customize": "Customize",
+  "widgetError": "This widget could not be displayed.",
+  "settings": {
+    "title": "Home",
+    "reset": "Restore the default layout",
+    "moved": "“{{name}}” moved",
+    "resized": "Size of “{{name}}” changed",
+    "hidden": "“{{name}}” removed from your home page",
+    "shown": "“{{name}}” added",
+    "hide": "Remove “{{name}}”",
+    "drag": "Move “{{name}}”",
+    "unavailable": "Not visible with your current rights",
+    "keys": "Arrows: move the widget. Shift + arrows: resize it. Delete: remove it from your home page.",
+    "save": "Save",
+    "discard": "Discard changes",
+    "saved": "Home layout saved",
+    "discarded": "Changes discarded",
+    "unsaved": "Unsaved changes: save them to see them on your home page.",
+    "upToDate": "Your home page is up to date.",
+    "resetDone": "Default layout applied: save to keep it.",
+    "catalogTitle": "Add a widget",
+    "add": "Add",
+    "addNamed": "Add “{{name}}”",
+    "catalogHint": "Drag a widget onto the grid, or add it at the bottom with +.",
+    "closeCatalog": "Close the catalog",
+    "catalogEmpty": "All available widgets are already on your home page.",
+    "screenLabel": "Screen size",
+    "screens": {
+      "12": "Large screen",
+      "9": "Laptop",
+      "6": "Tablet",
+      "4": "Mobile"
+    },
+    "columns_one": "{{count}} column",
+    "columns_other": "{{count}} columns",
+    "thisScreen": "This screen",
+    "adapted": "Adapted from another screen size until you change it"
+  },
+  "empty": {
+    "title": "Your home page is empty",
+    "text": "Add the widgets you find useful: documents to file, bank accounts, news from your firm…",
+    "action": "Add widgets"
+  }
+}

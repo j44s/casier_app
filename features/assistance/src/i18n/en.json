@@ -1,0 +1,72 @@
+{
+  "title": "Support",
+  "settings": {
+    "currentEnvironment": "Current environment",
+    "recipients": "Recipients",
+    "recipientsMissing": "Add at least one address.",
+    "subjectPrefix": "Subject prefix",
+    "attachContext": "Attach context (user, company, page)",
+    "helpText": "Text below the message",
+    "helpTextPlaceholder": "E.g. Our team replies within 24 working hours.",
+    "helpTextHint": "Shown below the message box in the “Support” window. Leave empty to show nothing.",
+    "restoreDefaults": "Restore default values",
+    "missingFor": "Recipients are missing for: {{environments}}.",
+    "saved": "Support settings saved"
+  },
+  "dialog": {
+    "title": "Support",
+    "sentTo": "Sent to {{environment}} support ({{recipients}})",
+    "notConfigured": "No support address is set up for the {{environment}} environment.",
+    "message": "Your message",
+    "messagePlaceholder": "Describe your request…",
+    "tooShort": "Your message must be at least {{min}} characters long.",
+    "configure": "Set up support",
+    "sent": "Message sent to support"
+  },
+  "send": {
+    "send": "Send",
+    "sending": "Sending…"
+  },
+  "support": {
+    "title": "Help and support",
+    "description": "Describe your problem: we will reply to {{email}}.",
+    "recipients": "Recipients",
+    "recipientsHint": "Confirm each address with Enter, a comma or a space.",
+    "recipientsMissing": "Add at least one recipient.",
+    "problem": "Type of problem",
+    "problemMissing": "Choose the type of problem.",
+    "description_label": "Description",
+    "descriptionTooShort": "Describe the problem in at least {{min}} characters.",
+    "counter": "{{length}} / {{min}} min.",
+    "descriptionPlaceholder": "First choose a type of problem, then describe it here.",
+    "sent": "Request sent",
+    "sentTo_one": "Sent to {{count}} recipient.",
+    "sentTo_other": "Sent to {{count}} recipients."
+  },
+  "problems": {
+    "connexion": {
+      "label": "Sign-in problem",
+      "hint": "E.g. password rejected, environment unreachable…"
+    },
+    "import": {
+      "label": "File import",
+      "hint": "E.g. the import fails at 50%, file format rejected…"
+    },
+    "introuvable": {
+      "label": "Document not found",
+      "hint": "E.g. a file has disappeared from a folder…"
+    },
+    "acces": {
+      "label": "Access rights",
+      "hint": "E.g. I cannot access a company’s documents…"
+    },
+    "lenteur": {
+      "label": "Slowness",
+      "hint": "E.g. folders take a long time to load…"
+    },
+    "autre": {
+      "label": "Other",
+      "hint": "Describe your problem as precisely as possible."
+    }
+  }
+}

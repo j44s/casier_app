@@ -1,0 +1,243 @@
+{
+  "editor": {
+    "back": "Sales",
+    "saved": "Saved in this browser",
+    "restart": "Start over",
+    "restarted": "Document reset",
+    "number": "Number",
+    "draft": "Draft",
+    "draftHint": "Number assigned when generated",
+    "issuedOn": "Issue date",
+    "outline": "Outline",
+    "complete": "Complete",
+    "toComplete": "To complete",
+    "readOnly": "You are not allowed to create sales documents.",
+    "loading": "Loading the document",
+    "missing": "To complete: {{sections}}",
+    "missingCount_one": "{{count}} section to complete",
+    "missingCount_other": "{{count}} sections to complete"
+  },
+  "sections": {
+    "emitter": "Issuer",
+    "customer": "Customer",
+    "lines": "Products and services",
+    "conditions": "Terms"
+  },
+  "outline": {
+    "emitter": "Issuer",
+    "customer": "Customer",
+    "lines": "Lines",
+    "conditions": "Terms"
+  },
+  "emitter": {
+    "edit": "Edit",
+    "reset": "Use the company details",
+    "hint": "These changes apply to this document only: the company details stay unchanged.",
+    "siret": "SIRET {{siret}}",
+    "vat": "VAT {{vat}}",
+    "groups": {
+      "identity": "Identity",
+      "contact": "Contact details",
+      "tax": "Tax",
+      "bank": "Bank"
+    },
+    "fields": {
+      "siret": "SIRET",
+      "legalForm": "Legal form",
+      "legalName": "Company name",
+      "tradeName": "Trade name",
+      "address": "Address",
+      "address2": "Address line 2",
+      "postalCode": "Postcode",
+      "city": "City",
+      "country": "Country",
+      "email": "Email",
+      "phone": "Phone",
+      "vatNumber": "EU VAT number",
+      "naf": "NAF code",
+      "iban": "IBAN",
+      "bic": "BIC",
+      "vatFranchise": "VAT exemption (franchise en base)",
+      "deee": "WEEE eco-contribution",
+      "approvedAssociation": "Member of an approved association",
+      "vatOnDebits": "VAT on debits"
+    },
+    "hints": {
+      "vatNumber": "Required if you have one.",
+      "vatFranchise": "No VAT charged: “VAT not applicable, art. 293 B of the CGI” is added.",
+      "iban": "Required for payment by bank transfer."
+    },
+    "required": "To complete",
+    "title": "Document issuer",
+    "apply": "Apply to document",
+    "applied": "Issuer updated for this document"
+  },
+  "customer": {
+    "add": "Add a customer",
+    "addHint": "Pick a customer from your list or create one.",
+    "search": "Search for a customer",
+    "empty": "No customer found",
+    "create": "New customer",
+    "change": "Change customer",
+    "edit": "Edit details",
+    "remove": "Remove the customer",
+    "customerNumber": "Customer no. {{number}}",
+    "siret": "SIRET {{siret}}",
+    "vat": "VAT {{vat}}",
+    "created": "Customer created",
+    "updated": "Customer details updated",
+    "required": "Choose the customer of the document."
+  },
+  "lines": {
+    "columns": {
+      "label": "Description",
+      "quantity": "Qty",
+      "unit": "Unit",
+      "unitPrice": "Unit price",
+      "discount": "Discount",
+      "vat": "VAT",
+      "net": "Net amount"
+    },
+    "add": "Add a line",
+    "search": "Search for an item (code, description)",
+    "noArticle": "No item found",
+    "freeLine": "Custom line",
+    "newArticle": "New item",
+    "articleIssue": "Incomplete item: set the price on the line",
+    "empty": "No lines yet",
+    "emptyHint": "Add an item from your catalogue or a custom line.",
+    "addDetail": "Add details",
+    "detailPlaceholder": "Details shown on the document",
+    "labelPlaceholder": "Description",
+    "remove": "Delete the line",
+    "duplicate": "Duplicate the line",
+    "actionsFor": "Actions for line {{label}}",
+    "untitled": "without description",
+    "code": "Code {{code}}",
+    "articleCreated": "Item added to the catalogue",
+    "removed": "Line deleted",
+    "errors": {
+      "label": "Description required",
+      "quantity": "Quantity above zero",
+      "unitPrice": "Price required",
+      "discount": "Between 0 and 100%"
+    },
+    "kinds": {
+      "bien": "Goods",
+      "service": "Service"
+    },
+    "kindLabel": "Line type",
+    "kindFromArticle": "Article type: change it in the article base",
+    "drag": "Move line {{label}} (up and down arrows)",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "moved": "Line moved to position {{position}}"
+  },
+  "totals": {
+    "lines": "Subtotal excl. VAT",
+    "globalDiscount": "Overall discount",
+    "discountError": "Between 0 and 100%",
+    "net": "Total excl. VAT",
+    "vat": "Total VAT",
+    "gross": "Total incl. VAT",
+    "toPay": "Amount due",
+    "remaining": "Balance due",
+    "paid": "Already paid"
+  },
+  "actions": {
+    "preview": "Preview",
+    "saveDraft": "Save draft",
+    "more": "More actions"
+  },
+  "preview": {
+    "title": "Document preview",
+    "draft": "Draft",
+    "print": "Print",
+    "close": "Close the preview",
+    "issuedOn": "Issue date",
+    "emitter": "Issuer",
+    "customer": "Customer",
+    "columns": {
+      "label": "Description",
+      "quantity": "Qty",
+      "unit": "Unit",
+      "unitPrice": "Unit price",
+      "discount": "Disc. %",
+      "vat": "VAT %",
+      "net": "Net"
+    },
+    "vatTable": {
+      "rate": "VAT rate",
+      "base": "Net base",
+      "amount": "VAT amount"
+    },
+    "vatFranchise": "VAT not applicable, art. 293 B of the CGI.",
+    "siret": "SIRET: {{value}}",
+    "vat": "VAT: {{value}}",
+    "naf": "NAF: {{value}}",
+    "noCustomer": "Customer to choose",
+    "noLines": "No lines"
+  },
+  "paymentMethods": {
+    "virement": "Bank transfer",
+    "prelevement": "Direct debit",
+    "cheque": "Cheque",
+    "especes": "Cash",
+    "titre-interbancaire": "Interbank payment order",
+    "carte": "Card",
+    "lettre-de-change": "Bill of exchange"
+  },
+  "operations": {
+    "biens": "Supply of goods",
+    "services": "Supply of services",
+    "mixte": "Goods and services"
+  },
+  "conditionFields": {
+    "bankDetails": "Bank transfer requires the issuer’s IBAN and BIC on the document (EN 16931).",
+    "transferUnavailable": "Bank transfer unavailable: add the issuer’s IBAN and BIC.",
+    "completeEmitter": "Complete the issuer",
+    "operation": "Type of transaction",
+    "characters": "{{count}} / {{max}}",
+    "operationHint": "Derived from the lines: goods only, services only, or both."
+  },
+  "deliveryAddress": {
+    "name": "Business or customer name",
+    "address": "Address",
+    "postalCode": "Postcode",
+    "city": "City",
+    "country": "Country",
+    "fromCustomer": "Use the customer’s address",
+    "required": "Required",
+    "postalCodeInvalid": "Five digits"
+  },
+  "logo": {
+    "add": "Add your logo",
+    "hint": "PNG, JPG, SVG or WebP · 2 MB max",
+    "change": "Change",
+    "remove": "Remove logo",
+    "alt": "{{name}} logo",
+    "saved": "Logo saved for your next documents",
+    "removed": "Logo removed from the company profile",
+    "tooBig": "Image too large (2 MB max)",
+    "badType": "Unsupported format: PNG, JPG, SVG or WebP",
+    "drop": "Drop the image here"
+  },
+  "blocks": {
+    "payment": "Payment",
+    "paymentRequired": "Choose a payment method",
+    "delivery": "Delivery",
+    "otherAddress": "Delivery address different from the customer’s",
+    "otherAddressShort": "other address",
+    "addressRequired": "Delivery address to complete",
+    "mention": "Special note",
+    "none": "—",
+    "validate": "Confirm",
+    "rcp": "Private copying levy (RCP)",
+    "rcpHint": "Purchase of a recording medium only.",
+    "deliveryDate": "Delivery or performance date",
+    "deliveryDelay": "Delivery or performance lead time",
+    "deliveryDelayPlaceholder": "E.g. three weeks after the quote is accepted",
+    "noDate": "no date",
+    "noDelay": "no lead time"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "page": {
+    "title": "Bank accounts",
+    "description": "Balances and transactions of {{company}}’s accounts, synced by Bridge.",
+    "manage": "Manage my banks",
+    "connect": "Connect a bank",
+    "syncNow": "Sync",
+    "syncing": "Syncing…",
+    "syncedAt": "Updated {{when}}",
+    "income": "Money in",
+    "spending": "Money out",
+    "toJustify": "Missing receipts",
+    "thisMonth": "this month",
+    "allAccounts": "All accounts",
+    "history": "30-day balance",
+    "debitedFrom": "Debited from {{account}}",
+    "emptyTitle": "No bank connected",
+    "emptyText": "Connect the company’s bank to follow its accounts and pay your invoices from Casier.",
+    "accounts": "Accounts",
+    "transactions": "Transactions"
+  },
+  "kinds": {
+    "courant": "Current account",
+    "epargne": "Savings",
+    "carte": "Deferred debit card"
+  },
+  "status": {
+    "synced": "Synced",
+    "reconnect": "Reconnect needed",
+    "error": "Error"
+  },
+  "filters": {
+    "all": "All",
+    "debit": "Debits",
+    "credit": "Credits",
+    "search": "Search by label",
+    "amount": "Amount",
+    "min": "Min.",
+    "max": "Max.",
+    "unmatched": "Missing receipt",
+    "clear": "Clear filters",
+    "results_one": "{{count}} transaction",
+    "results_other": "{{count}} transactions",
+    "direction": "Direction"
+  },
+  "list": {
+    "toJustify": "Missing receipt",
+    "justified": "Matched",
+    "empty": "No transactions",
+    "emptyHint": "Change the filters or the period.",
+    "original": "{{amount}} {{currency}}",
+    "columns": {
+      "date": "Date",
+      "label": "Description",
+      "account": "Account",
+      "receipt": "Receipt",
+      "amount": "Amount"
+    },
+    "itemLabel": "transactions"
+  },
+  "means": {
+    "carte": "Card",
+    "virement": "Transfer",
+    "prelevement": "Direct debit",
+    "cheque": "Cheque",
+    "especes": "Cash",
+    "frais": "Bank fees",
+    "tip": "Interbank payment order",
+    "lettre-change": "Bill of exchange"
+  },
+  "categories": {
+    "restaurant": "Restaurants",
+    "transport": "Transport",
+    "carburant": "Fuel",
+    "fournisseur": "Supplier",
+    "client": "Customer",
+    "salaires": "Payroll",
+    "impots": "Taxes and contributions",
+    "abonnement": "Subscriptions",
+    "banque": "Bank",
+    "autre": "Other"
+  },
+  "detail": {
+    "title": "Transaction details",
+    "rawLabel": "Bank label",
+    "account": "Account",
+    "date": "Date",
+    "means": "Method",
+    "category": "Category",
+    "original": "Original amount",
+    "rate": "1 {{currency}} = {{rate}} €",
+    "receipt": "Receipt",
+    "noReceipt": "No receipt matched.",
+    "receiptHint": "Payments made from an invoice are matched automatically.",
+    "unmatch": "Remove the match",
+    "unmatched": "Match removed",
+    "note": "Note",
+    "notePlaceholder": "E.g. client lunch, to re-invoice…",
+    "saveNote": "Save note",
+    "noteSaved": "Note saved"
+  },
+  "settings": {
+    "title": "Manage my banks",
+    "description": "Bank connections, supplier IBANs and payments of {{company}}.",
+    "back": "Back to accounts",
+    "tabs": {
+      "banks": "Banks",
+      "ibans": "Supplier IBANs",
+      "payments": "Payments"
+    },
+    "banks": {
+      "add": "Connect a bank",
+      "sync": "Automatic sync",
+      "lastSync": "Last updated {{when}}",
+      "remove": "Remove bank",
+      "removeTitle": "Remove {{bank}}?",
+      "removeText": "Its accounts and transactions will no longer be shown in Casier. You can reconnect it later.",
+      "removed": "{{bank}} removed",
+      "reconnect": "Reconnect",
+      "reconnectHint": "The Bridge consent has expired: reconnect the bank to resume syncing.",
+      "accounts_one": "{{count}} account",
+      "accounts_other": "{{count}} accounts",
+      "empty": "No bank connected."
+    },
+    "ibans": {
+      "add": "Add an IBAN",
+      "party": "Supplier",
+      "iban": "IBAN",
+      "addedAt": "Added {{when}}",
+      "show": "Show IBAN",
+      "hide": "Hide IBAN",
+      "remove": "Delete",
+      "removed": "{{party}}’s IBAN deleted",
+      "empty": "No IBAN saved yet. They’re also added when paying an invoice.",
+      "dialogTitle": "New supplier IBAN",
+      "saved": "{{party}}’s IBAN saved"
+    },
+    "payments": {
+      "defaultAccount": "Default payment account",
+      "defaultAccountHint": "Suggested first when paying an invoice.",
+      "none": "None",
+      "means": "Payment methods offered",
+      "meansHint": "Options offered to record a payment made outside Casier.",
+      "autoMatch": "Match automatically",
+      "autoMatchHint": "A payment made from an invoice is linked to the bank transaction.",
+      "saved": "Settings saved"
+    }
+  },
+  "connect": {
+    "title": "Connect a bank",
+    "search": "Type your bank’s name",
+    "noBank": "No bank matches.",
+    "connecting": "Connecting to {{bank}}…",
+    "connectingHint": "Bridge redirects you to your bank to allow read access to your accounts.",
+    "connected": "{{bank}} is connected",
+    "secure": "Secure connection by Bridge, licensed by the ACPR",
+    "save": "Save bank"
+  },
+  "payment": {
+    "invoice": "Invoice {{number}}",
+    "remaining": "Amount due",
+    "remaining_receivable": "Amount to collect",
+    "total": "Total incl. VAT",
+    "paid": "Already paid",
+    "paid_receivable": "Already collected",
+    "issued": "Issued on",
+    "due": "Due date",
+    "noDate": "No date",
+    "back": "Back",
+    "cancel": "Cancel",
+    "secure": "100% secure payment",
+    "declare": {
+      "title": "Record a payment",
+      "title_receivable": "Record a payment received",
+      "date": "Payment date",
+      "date_receivable": "Date received",
+      "amount": "Amount paid",
+      "means": "Payment method",
+      "means_receivable": "Received by",
+      "comment": "Comment (optional)",
+      "submit": "Record",
+      "saving": "Saving…",
+      "done": "Payment of {{amount}} recorded",
+      "done_receivable": "Payment of {{amount}} received recorded"
+    },
+    "errors": {
+      "required": "Required",
+      "invalid": "Invalid amount",
+      "zero": "The amount must be positive",
+      "tooHigh": "More than the amount due ({{max}})",
+      "tooHigh_receivable": "More than the amount to collect ({{max}})",
+      "future": "The date can’t be in the future",
+      "tooLong": "{{max}} characters at most"
+    },
+    "bridge": {
+      "title": "Pay the invoice",
+      "motif": "Reference (seen by the payee)",
+      "account": "Account to debit",
+      "balance": "Balance {{amount}}",
+      "addBank": "Add a bank",
+      "noAccount": "No account can send transfers: connect a bank.",
+      "iban": "Supplier IBAN",
+      "addIban": "Add the supplier IBAN",
+      "changeIban": "Change",
+      "ibanAlert": "Please check carefully that the IBAN matches the one on the invoice.",
+      "ibanLabel": "Enter {{party}}’s IBAN",
+      "ibanInvalid": "Invalid IBAN: check what you typed.",
+      "saveIban": "Save IBAN",
+      "pay": "Pay {{amount}}",
+      "insufficient": "Insufficient balance on this account.",
+      "toPay": "Invoice to pay",
+      "steps": {
+        "connect": "Bank connection",
+        "auth": "Authentication",
+        "execute": "Payment"
+      },
+      "redirect": "Connecting to your bank…",
+      "redirectHint": "Bridge redirects you to your bank to approve the transfer.",
+      "sca": "Strong authentication",
+      "scaHint": "Enter the 6-digit code sent by your bank.",
+      "scaDemo": "Demo code: {{code}}",
+      "scaInvalid": "Wrong code.",
+      "confirm": "Approve transfer",
+      "processing": "Payment in progress…",
+      "processingHint": "Your bank is executing the {{amount}} transfer.",
+      "done": "Payment sent",
+      "doneHint": "{{amount}} to {{party}}. The invoice is marked as paid and the debit matched.",
+      "backToInvoice": "Back to the invoice"
+    }
+  },
+  "widgets": {
+    "bankAccounts": {
+      "name": "Bank accounts",
+      "description": "Total balance of your bank accounts.",
+      "title": "Bank accounts",
+      "caption": "Balance of your accounts"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "title": "Notifications",
+  "tabs": {
+    "list": "My notifications",
+    "preferences": "Preferences"
+  },
+  "events": {
+    "depot": {
+      "label": "File uploaded",
+      "description": "A document or invoice is uploaded to a vault."
+    },
+    "partage": {
+      "label": "Sharing",
+      "description": "You are given access to a folder or a company."
+    },
+    "import": {
+      "label": "Import complete",
+      "description": "A file import has finished."
+    },
+    "signature": {
+      "label": "Signature",
+      "description": "A document is awaiting your signature."
+    },
+    "echeance": {
+      "label": "Deadline",
+      "description": "A tax deadline is approaching (VAT, CFE…)."
+    },
+    "paie": {
+      "label": "Payroll",
+      "description": "Payslips are available."
+    },
+    "stockage": {
+      "label": "Storage",
+      "description": "A company’s storage space is almost full."
+    },
+    "securite": {
+      "label": "Security",
+      "description": "A sign-in from a new device is detected."
+    },
+    "message": {
+      "label": "Message",
+      "description": "Your accounting firm writes to you in Messages."
+    },
+    "message-client": {
+      "label": "Message from a company",
+      "description": "A company writes to the firm (all companies view)."
+    },
+    "actualite": {
+      "label": "News",
+      "description": "The firm publishes a new article."
+    },
+    "paiement": {
+      "label": "Payment",
+      "description": "An invoice is paid through Bridge or a payment is declared."
+    },
+    "banque": {
+      "label": "Bank to reconnect",
+      "description": "A bank connection has expired or failed."
+    },
+    "justificatif": {
+      "label": "Transactions to match",
+      "description": "New bank transactions are waiting for a receipt."
+    }
+  },
+  "domains": {
+    "comptabilite": "Accounting",
+    "fiscal": "Tax",
+    "social": "HR & payroll",
+    "juridique": "Legal",
+    "general": "General"
+  },
+  "personal": "Personal account",
+  "status": {
+    "unread": "Unread",
+    "read": "Read"
+  },
+  "list": {
+    "noMatch": "No notifications match the filters",
+    "empty": "No notifications",
+    "deleted_one": "{{count}} notification deleted",
+    "deleted_other": "{{count}} notifications deleted",
+    "markedRead_one": "{{count}} notification marked as read",
+    "markedRead_other": "{{count}} notifications marked as read",
+    "markedUnread_one": "{{count}} notification marked as unread",
+    "markedUnread_other": "{{count}} notifications marked as unread",
+    "allRead": "All notifications marked as read",
+    "removed": "Notification deleted"
+  },
+  "toolbar": {
+    "search": "Search notifications",
+    "query": "“{{query}}”",
+    "status": "Status",
+    "all": "All",
+    "unread": "Unread",
+    "unreadCount": "Unread ({{n}})",
+    "company": "Company",
+    "searchCompany": "Search for a company",
+    "eventType": "Event type",
+    "domain": "Area",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread",
+    "clearSelection": "Clear selection",
+    "results_one": "{{count}} notification",
+    "results_other": "{{count}} notifications",
+    "markAllRead": "Mark all as read"
+  },
+  "table": {
+    "selectAll_one": "Select the notification",
+    "selectAll_other": "Select all {{count}} notifications",
+    "select": "Select notification",
+    "type": "Type",
+    "company": "Company",
+    "detail": "Details",
+    "domain": "Area",
+    "date": "Date",
+    "open": "Open",
+    "unread": "(unread)",
+    "loadMore": "Load more",
+    "shown": "{{visible}} of {{total}}"
+  },
+  "sheet": {
+    "company": "Company",
+    "domain": "Area",
+    "status": "Status",
+    "openInFiles": "View in Files",
+    "openBank": "View bank accounts",
+    "previous": "Previous notification",
+    "next": "Next notification"
+  },
+  "preferences": {
+    "saved": "Notification preferences saved",
+    "types": {
+      "title": "Notification types",
+      "description": "Choose, for each event, where you want to be notified.",
+      "event": "Event",
+      "enableAll": "Turn on all {{channel}}",
+      "disableAll": "Turn off all {{channel}}",
+      "switch": "{{event}} — {{channel}}",
+      "footnote": "Security alerts are mandatory in the browser and by email. Types turned off “In the browser” no longer appear in the list or under the bell."
+    },
+    "groups": {
+      "documents": "Documents",
+      "fiscal": "Tax and payroll",
+      "banque": "Bank and payments",
+      "messagerie": "Messages and news",
+      "compte": "Account and workspace"
+    },
+    "channels": {
+      "app": {
+        "label": "In the browser",
+        "short": "Browser",
+        "inline": "in the browser"
+      },
+      "email": {
+        "label": "By email",
+        "short": "Email",
+        "inline": "by email"
+      },
+      "mobile": {
+        "label": "On the mobile app",
+        "short": "Mobile",
+        "inline": "on the mobile app"
+      }
+    },
+    "email": {
+      "title": "Emails",
+      "description": "How often to receive notifications by email.",
+      "frequency": "Email frequency",
+      "frequencies": {
+        "immediate": {
+          "label": "Immediately",
+          "description": "One email per notification."
+        },
+        "daily": {
+          "label": "Daily digest",
+          "description": "A single email per day, at the time you choose."
+        },
+        "weekly": {
+          "label": "Weekly digest",
+          "description": "One email every Monday, at the time you choose."
+        }
+      },
+      "sendTime": "Send time",
+      "none": "No notification type is turned on for email."
+    },
+    "quiet": {
+      "title": "Do not disturb",
+      "description": "No mobile notifications during this time window.",
+      "enable": "Turn on “Do not disturb” hours",
+      "from": "From",
+      "to": "To"
+    },
+    "companies": {
+      "title": "Followed companies",
+      "description": "Only receive notifications from these companies.",
+      "all": "All companies",
+      "personal": "Notifications for your personal account are always received."
+    },
+    "restoreDefaults": "Restore defaults",
+    "unsaved": "Unsaved changes"
+  }
+}

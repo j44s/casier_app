@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventaire exercice="2026" date="2026-12-01">
+  <article reference="A-001" designation="Ramettes A4" quantite="48" valeur="203.52"/>
+  <article reference="A-002" designation="Toner" quantite="6" valeur="384.00"/>
+  <article reference="A-003" designation="Classeurs" quantite="31" valeur="80.60"/>
+</inventaire>

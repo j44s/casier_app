@@ -1,0 +1,131 @@
+{
+  "roles": {
+    "client": "Customer",
+    "fournisseur": "Supplier"
+  },
+  "tab": {
+    "create_client": "New customer",
+    "create_fournisseur": "Create a supplier",
+    "search_client": "Search a customer",
+    "search_fournisseur": "Search a supplier",
+    "count_client_one": "{{count}} customer",
+    "count_client_other": "{{count}} customers",
+    "count_fournisseur_one": "{{count}} supplier",
+    "count_fournisseur_other": "{{count}} suppliers",
+    "items_client": "Customers",
+    "items_fournisseur": "Suppliers",
+    "empty_client": "No customers yet",
+    "empty_fournisseur": "No suppliers yet",
+    "emptyFiltered_client": "No customer matches the filters",
+    "emptyFiltered_fournisseur": "No supplier matches the filters",
+    "actionsFor": "Actions for {{name}}",
+    "view": "View details",
+    "created_client": "Customer created",
+    "created_fournisseur": "Supplier created",
+    "updated_client": "Customer updated",
+    "updated_fournisseur": "Supplier updated",
+    "deleted_client": "Customer deleted",
+    "deleted_fournisseur": "Supplier deleted",
+    "moveTo_client": "Move to Customers",
+    "moveTo_fournisseur": "Move to Suppliers",
+    "movedTo_client": "Moved to Customers",
+    "movedTo_fournisseur": "Moved to Suppliers",
+    "addRole_client": "Also add as customer",
+    "addRole_fournisseur": "Also add as supplier",
+    "addedRole_client": "Also added as customer",
+    "addedRole_fournisseur": "Also added as supplier",
+    "removeRole_client": "Remove from Customers",
+    "removeRole_fournisseur": "Remove from Suppliers",
+    "removedRole_client": "Removed from Customers",
+    "removedRole_fournisseur": "Removed from Suppliers"
+  },
+  "columns": {
+    "name_client": "Customer",
+    "name_fournisseur": "Supplier",
+    "contact": "Contact",
+    "address": "Address"
+  },
+  "siretShort": "SIRET: {{siret}}",
+  "sections": {
+    "identity": "Identity",
+    "address": "Address",
+    "billing": "Billing and payment",
+    "contact": "Contact"
+  },
+  "fields": {
+    "roles": "Roles",
+    "kind": "Kind",
+    "name": "Company name / Full name",
+    "contact": "Contact",
+    "siret": "SIREN / SIRET",
+    "addressingId": "Addressing ID",
+    "legalForm": "Legal form",
+    "country": "Country",
+    "address": "Address",
+    "postalCode": "Postcode",
+    "city": "City",
+    "vatNumber": "EU VAT number",
+    "customerNumber": "Customer no.",
+    "supplierNumber": "Supplier no.",
+    "paymentMeans": "Payment method",
+    "paymentTerms": "Payment terms",
+    "iban": "IBAN",
+    "email": "Email"
+  },
+  "hints": {
+    "roles": "The same party can be both a customer and a supplier.",
+    "siret": "9 digits (SIREN) or 14 (SIRET).",
+    "addressingId": "E-invoicing: directory identifier."
+  },
+  "errors": {
+    "required": "This field is required",
+    "roles": "Select at least one role",
+    "siret": "9 or 14 digits",
+    "vatNumber": "Invalid number (e.g. FR12345678901)",
+    "email": "Invalid email address",
+    "iban": "Invalid IBAN"
+  },
+  "kinds": {
+    "entreprise-francaise": "French company",
+    "entreprise-etrangere": "Foreign company",
+    "particulier": "Individual",
+    "association": "Non-profit",
+    "administration": "Public body"
+  },
+  "legalForms": {
+    "EI": "Sole proprietorship",
+    "EIRL": "EIRL",
+    "EURL": "EURL",
+    "SARL": "SARL",
+    "SAS": "SAS",
+    "SASU": "SASU",
+    "SA": "SA",
+    "SCEA": "SCEA",
+    "GAEC": "GAEC",
+    "SCI": "SCI"
+  },
+  "paymentMeans": {
+    "virement": "Bank transfer",
+    "prelevement": "Direct debit",
+    "cheque": "Cheque",
+    "carte": "Card",
+    "especes": "Cash"
+  },
+  "paymentTerms": {
+    "reception": "On receipt",
+    "30-jours": "30 days",
+    "45-jours-fin-de-mois": "45 days end of month",
+    "60-jours": "60 days"
+  },
+  "sheet": {
+    "createTitle_client": "New customer",
+    "createTitle_fournisseur": "Add a supplier",
+    "editTitle_client": "Edit customer",
+    "editTitle_fournisseur": "Edit supplier",
+    "choose": "Select",
+    "directoryTitle": "Select a company from our directory",
+    "directoryPlaceholder": "Search by name / city / SIREN / SIRET",
+    "paymentTermsHint_one": "Due date: {{count}} day from the invoice date.",
+    "paymentTermsHint_other": "Due date: {{count}} days from the invoice date."
+  }
+}

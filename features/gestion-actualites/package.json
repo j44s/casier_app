@@ -1,0 +1,27 @@
+{
+  "name": "@casier/gestion-actualites",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gestion des actualités (collaborateurs) : liste, édition, ciblage par activité (NAF) et conditions d'affichage.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/actualites": "*",
+    "@casier/core": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "react": "19.3.1"
+  }
+}

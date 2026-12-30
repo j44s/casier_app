@@ -1,0 +1,28 @@
+{
+  "name": "@casier/administration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Administration (collaborateurs) : entreprises, utilisateurs et leurs droits d'accès, contacts.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/account": "*",
+    "@casier/core": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "react": "19.3.1"
+  }
+}

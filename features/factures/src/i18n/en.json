@@ -1,0 +1,172 @@
+{
+  "tab": {
+    "create": "New invoice",
+    "createCredit": "New credit note",
+    "search": "Search a customer or number",
+    "count_one": "{{count}} invoice",
+    "count_other": "{{count}} invoices",
+    "items": "Invoices",
+    "empty": "No invoices yet",
+    "emptyFiltered": "No invoice matches the filters",
+    "actionsFor": "Actions for {{name}}",
+    "unknownClient": "Deleted customer",
+    "noNumber": "No number",
+    "sentOn": "Sent on {{date}}",
+    "selectAll": "Select the unpaid invoices on this page",
+    "select": "Select {{name}}",
+    "selected_one": "{{count}} invoice selected",
+    "selected_other": "{{count}} invoices selected",
+    "clearSelection": "Clear selection",
+    "paid_one": "Invoice marked as paid",
+    "paid_other": "{{count}} invoices marked as paid",
+    "deleted": "Draft deleted",
+    "editDraft": "Resume the draft",
+    "creditFrom": "Create a credit note",
+    "noClient": "Customer to choose",
+    "creditOf": "for {{number}}"
+  },
+  "filters": {
+    "state": "Invoice status",
+    "drafts": "Drafts",
+    "amount": "Amount",
+    "min": "Minimum",
+    "max": "Maximum",
+    "states": {
+      "all": "All",
+      "pending": "Unpaid",
+      "paid": "Paid",
+      "refused": "Declined"
+    }
+  },
+  "columns": {
+    "client": "Customer",
+    "invoice": "Invoice",
+    "issuedOn": "Invoice date",
+    "gross": "Amount incl. VAT",
+    "state": "Status"
+  },
+  "kinds": {
+    "credit": "Credit note"
+  },
+  "states": {
+    "draft": "Draft",
+    "pending": "Unpaid",
+    "paid": "Paid",
+    "refused": "Declined"
+  },
+  "actions": {
+    "markSent": "Mark as sent",
+    "markPaid": "Mark as paid",
+    "markRefused": "Mark as declined"
+  },
+  "editor": {
+    "heading": "New invoice",
+    "headingDraft": "Draft invoice",
+    "headingCredit": "New credit note",
+    "headingCreditDraft": "Draft credit note",
+    "paper": "INVOICE",
+    "paperCredit": "CREDIT NOTE",
+    "generate": "Generate the invoice",
+    "generateCredit": "Generate the credit note",
+    "generated": "Invoice {{number}} generated",
+    "generatedCredit": "Credit note {{number}} generated",
+    "draftSaved": "Draft saved",
+    "notFound": "This draft no longer exists",
+    "notFoundDescription": "It may have been deleted or already generated.",
+    "backToList": "Back to invoices",
+    "toRefund": "Amount to refund",
+    "fromQuote": "Taken from quote {{number}}",
+    "fromLastInvoice": "Terms taken from this customer’s last invoice ({{number}})"
+  },
+  "properties": {
+    "due": "Due",
+    "dueDays": "days",
+    "dueOn": "on {{date}}",
+    "dueToComplete": "to complete",
+    "paid": "Already paid",
+    "paidOf": "of {{gross}} incl. VAT",
+    "origin": "Original invoice",
+    "originPick": "Choose the invoice",
+    "reason": "Reason",
+    "settlement": "Settlement",
+    "daysCount_one": "{{count}} day",
+    "daysCount_other": "{{count}} days",
+    "refunded": "Already refunded"
+  },
+  "dueModes": {
+    "comptant": "Cash payment",
+    "reception": "On receipt (D+7)",
+    "jours": "Within X days",
+    "date": "Choose a date"
+  },
+  "conditions": {
+    "schedule": "Payment schedule",
+    "once": "In one payment",
+    "several": "In several payments",
+    "schedulePlaceholder": "E.g. 30% on order, balance on delivery",
+    "penalty": "Late payment",
+    "penaltyReset": "Restore the legal text",
+    "penaltyNone": "no statement",
+    "rcpText": "Private copying levy included.",
+    "none": "—",
+    "reasonDetail": "Reason details",
+    "reasonDetailPlaceholder": "E.g. two items returned on 10 Dec"
+  },
+  "defaults": {
+    "latePenalty": "Late payment incurs a penalty of three times the legal interest rate from the day after the due date, plus a fixed recovery fee of €40."
+  },
+  "errors": {
+    "dueDays": "Number of days (0 to 999)",
+    "dueDate": "Date after the invoice date",
+    "deposit": "At most the total incl. VAT",
+    "schedule": "Describe the schedule",
+    "deliveryAddress": "Enter the delivery address",
+    "origin": "Choose the original invoice",
+    "reasonDetail": "Give the reason",
+    "paymentMethod": "Choose a payment method"
+  },
+  "reasons": {
+    "retour": "Returned goods",
+    "remise": "Discount or goodwill gesture",
+    "erreur": "Invoicing error",
+    "annulation": "Sale cancelled",
+    "autre": "Other reason"
+  },
+  "settlements": {
+    "deduction": "Deducted from a future invoice",
+    "remboursement": "Refund"
+  },
+  "preview": {
+    "due": "Due date",
+    "origin": "Original invoice",
+    "operation": "Type of transaction: {{value}}",
+    "deliveryDate": "Delivery or completion: {{value}}",
+    "deliveryAddress": "Delivery address: {{value}}",
+    "payment": "Payment: {{value}}",
+    "bank": "IBAN: {{iban}} · BIC: {{bic}}",
+    "dueLine": "Payment due: {{date}} ({{mode}})",
+    "schedule": "Schedule: {{value}}",
+    "creditOf": "Credit note for invoice {{number}}",
+    "reason": "Reason: {{value}}",
+    "settlement": "Settlement: {{value}}"
+  },
+  "picker": {
+    "title": "New credit note",
+    "description": "Choose the invoice to correct: its customer and lines are copied.",
+    "search": "Search a customer or number",
+    "empty": "No invoice found"
+  },
+  "dueHints": {
+    "comptant": "Due on the invoice date",
+    "reception": "Due 7 days after the invoice date",
+    "jours": "Due X days after the invoice date",
+    "date": "Due on the date you choose"
+  },
+  "widgets": {
+    "invoicesToApprove": {
+      "name": "Invoices to approve",
+      "description": "Invoices awaiting your approval.",
+      "title": "Invoices to approve"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "page": {
+    "title": "Dashboard",
+    "description": "{{company}} · updated by your accounting firm on {{date}} · demo data",
+    "period": "Period",
+    "months_one": "{{count}} month",
+    "months_other": "{{count}} months",
+    "upload": "Upload documents"
+  },
+  "kpi": {
+    "revenue": "Revenue",
+    "expenses": "Expenses",
+    "result": "Net income",
+    "cash": "Cash",
+    "vsPrevious_one": "vs previous {{count}} month",
+    "vsPrevious_other": "vs previous {{count}} months",
+    "vsAgo_one": "vs {{count}} month ago",
+    "vsAgo_other": "vs {{count}} months ago"
+  },
+  "cards": {
+    "cash": {
+      "title": "Month-end cash balance",
+      "subtitle": "Bank account balances, in euros"
+    },
+    "revenueExpenses": {
+      "title": "Monthly revenue and expenses",
+      "subtitle": "Excluding VAT, in euros"
+    },
+    "lastYear": {
+      "title": "Monthly net income vs last year",
+      "subtitle": "Difference from the same month, in euros"
+    },
+    "expenses": {
+      "title": "Expense breakdown",
+      "subtitle": "Over the last 12 months"
+    },
+    "clients": {
+      "title": "Top customers",
+      "subtitle": "Revenue over 12 months"
+    },
+    "delays": {
+      "title": "Customer invoices by payment time",
+      "subtitle": "Invoices paid over 12 months"
+    },
+    "bookkeeping": {
+      "title": "Bookkeeping",
+      "subtitle": "This month’s documents entered by your accounting firm",
+      "hint": "Upload the missing receipts to speed up the month-end close."
+    },
+    "uploads": {
+      "title": "Documents uploaded per day",
+      "subtitle": "Over one year"
+    }
+  },
+  "charts": {
+    "month": "Month",
+    "percent": "{{value}}%",
+    "percentSign": "%",
+    "share": "{{label}}: {{amount}} ({{percent}}%)",
+    "meter": "{{label}}: {{value}}%",
+    "lastYear": {
+      "label": "Net income difference from last year",
+      "caption": "Difference from the same month last year",
+      "better": "Better than last year",
+      "worse": "Worse",
+      "previous": "Last year",
+      "gap": "Difference"
+    },
+    "delays": {
+      "label": "Invoices by payment time",
+      "delay": "Payment time",
+      "invoices": "Invoices",
+      "bar_one": "{{label}}: {{count}} invoice ({{percent}}%)",
+      "bar_other": "{{label}}: {{count}} invoices ({{percent}}%)"
+    },
+    "uploads": {
+      "label_one": "{{count}} document uploaded in {{weeks}} weeks",
+      "label_other": "{{count}} documents uploaded in {{weeks}} weeks",
+      "total_one": "{{count}} document over {{weeks}} weeks",
+      "total_other": "{{count}} documents over {{weeks}} weeks",
+      "less": "Less",
+      "more": "More",
+      "count": "Documents uploaded"
+    }
+  },
+  "expenseCategories": {
+    "purchases": "Purchases",
+    "payroll": "Payroll",
+    "rent": "Rent",
+    "subcontracting": "Subcontracting",
+    "energy": "Energy",
+    "other": "Other"
+  },
+  "paymentDelays": {
+    "under30": "Under 30 days",
+    "30to60": "30–60 days",
+    "60to90": "60–90 days",
+    "over90": "Over 90 days"
+  }
+}

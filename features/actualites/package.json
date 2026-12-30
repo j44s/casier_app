@@ -1,0 +1,27 @@
+{
+  "name": "@casier/actualites",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Actualités du cabinet : liste filtrable par date, carte d'actualité, store des actualités (partagé avec l'accueil et la gestion des actualités).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/core": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

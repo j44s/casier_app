@@ -1,0 +1,200 @@
+{
+  "page": {
+    "title": "Legal information",
+    "description": "Who publishes and hosts Casier, the terms of use, how your personal data is used, cookies and our certifications."
+  },
+  "tabs": {
+    "mentions": "Legal notice",
+    "cgu": "Terms of use",
+    "donnees": "Personal data",
+    "cookies": "Cookies",
+    "certifications": "Certifications"
+  },
+  "document": {
+    "versionUpdatedAt": "Version {{version}} · updated on {{date}}",
+    "updatedAt": "Updated on {{date}}",
+    "print": "Print",
+    "toc": "Contents"
+  },
+  "mentions": {
+    "editeur": {
+      "title": "Publisher and publication director",
+      "p1": "The Casier application is published by:",
+      "company": "Casier SAS (fictitious demo company), with a share capital of €10,000",
+      "address": "Registered office: 1 rue de l’Exemple, 00000 Ville-Exemple",
+      "registration": "Registration: RCS Ville-Exemple 000 000 000 (fictitious number)",
+      "contact": "Contact: contact@casier.example",
+      "p2": "The publication director is the president of Casier SAS."
+    },
+    "hebergement": {
+      "title": "Hosting",
+      "p1": "The platform and data are hosted in France, in certified data centres:",
+      "platform": "Application: Hébergeur Exemple SAS (fictitious), data centres located in France",
+      "data": "Documents and backups: Stockage Exemple SAS (fictitious), two separate sites in France, encrypted at rest"
+    },
+    "conception": {
+      "title": "Design and development",
+      "p1": "The application was designed and developed by the Casier SAS teams."
+    },
+    "propriete": {
+      "title": "Intellectual property",
+      "p1": "The structure of the application, its texts, logos, graphics and software are the property of Casier SAS or its partners and are protected by intellectual property law.",
+      "p2": "Any full or partial reproduction or representation without prior written permission is prohibited. The documents you upload remain your property."
+    },
+    "liens": {
+      "title": "Terms and personal data",
+      "p1": "Use of the application is governed by the terms of use. How your data is processed is described in the personal data policy and the cookie policy (tabs on this page)."
+    }
+  },
+  "cgu": {
+    "title": "Terms of use",
+    "description": "The terms of use are published on our partner’s website. Here are the key points:",
+    "points": {
+      "access": "Access to Casier is reserved for people invited by their company or their accounting firm.",
+      "account": "Your credentials are personal: you are responsible for keeping them confidential and for actions taken with your account.",
+      "content": "You remain the owner of the documents you upload; you guarantee that you have the right to share them.",
+      "liability": "The service is provided on a best-effort basis; maintenance downtime is announced in advance."
+    },
+    "external": "The full text opens in a new tab.",
+    "read": "Read the terms",
+    "newTab": "(new tab)"
+  },
+  "donnees": {
+    "definitions": {
+      "title": "Definitions",
+      "p1": "In this policy:",
+      "personal": "Personal data: any information relating to an identified or identifiable person (name, email address, login…).",
+      "processing": "Processing: any operation on this data (collection, recording, consultation, transmission, erasure…).",
+      "controller": "Controller: the organisation that determines why and how the data is processed."
+    },
+    "responsable": {
+      "title": "Controller",
+      "p1": "Casier SAS is the controller for processing related to your account and the operation of the application. For documents stored in a company’s vault, the company and its accounting firm remain responsible for their content; Casier SAS then acts as a processor."
+    },
+    "finalites": {
+      "title": "Purposes",
+      "p1": "Your data is used to:",
+      "account": "create and manage your account, and authenticate you;",
+      "documents": "store, organise and share your company’s documents;",
+      "exchanges": "enable exchanges with your firm (messaging, emails, notifications);",
+      "security": "keep the application secure (login logs, abuse detection);",
+      "support": "answer your support requests."
+    },
+    "bases": {
+      "title": "Legal bases",
+      "contract": "Performance of the contract: account, document vault, exchanges with the firm.",
+      "legal": "Legal obligation: retention of accounting records and login logs.",
+      "interest": "Legitimate interest: application security and service improvement.",
+      "consent": "Consent: audience measurement (see the Cookies tab), which you can withdraw at any time."
+    },
+    "durees": {
+      "title": "Retention periods",
+      "account": "Account: for the duration of your company’s subscription, then 3 years.",
+      "documents": "Accounting documents: 10 years, the legal retention period.",
+      "logs": "Login logs: 1 year.",
+      "cookies": "Cookie choice: 13 months, after which you are asked again."
+    },
+    "destinataires": {
+      "title": "Recipients",
+      "p1": "Your data is only accessible to authorised people in your company and your accounting firm, and to Casier SAS teams for support and maintenance. It is neither sold nor transferred outside the European Union."
+    },
+    "droits": {
+      "title": "Your rights",
+      "p1": "Under the GDPR, you have the following rights:",
+      "access": "access: obtain a copy of your data;",
+      "rectification": "rectification: correct inaccurate data (from your profile);",
+      "erasure": "erasure: request the deletion of your account (right to be forgotten);",
+      "objection": "objection and restriction: refuse some processing, such as audience measurement;",
+      "portability": "portability: retrieve your data in a reusable format."
+    },
+    "contact": {
+      "title": "Contact",
+      "p1": "For any question or to exercise your rights, write to the data protection officer: dpo@casier.example. You will receive an answer within one month.",
+      "p2": "If you believe your rights are not respected, you can contact the supervisory authority of your country (in France, the CNIL)."
+    },
+    "link": {
+      "title": "Exercise your rights",
+      "description": "Download all your data or request the erasure of your account.",
+      "action": "My personal data"
+    }
+  },
+  "cookies": {
+    "definition": {
+      "title": "What is a cookie?",
+      "p1": "A cookie is a small file saved by your browser when you visit a website. Casier also uses the browser’s local storage, which follows the same rules."
+    },
+    "utilisation": {
+      "title": "Cookies used",
+      "necessary": "Necessary: login session, language, theme, display preferences. Essential for the application to work, they do not require consent.",
+      "audience": "Audience measurement: anonymous usage statistics to improve the application. They are only set with your consent.",
+      "other": "Third-party features and advertising: none. Casier shows no ads and does not share your browsing."
+    },
+    "duree": {
+      "title": "Duration and changing your choice",
+      "p1": "Your choice is kept for 13 months. You can change it at any time below; you will be asked again if this policy changes."
+    },
+    "settings": {
+      "title": "Your preferences",
+      "decidedAt": "Choice saved on {{date}}.",
+      "undecided": "No choice saved: only necessary cookies are used.",
+      "saved": "Preferences saved",
+      "alwaysOn": "Always on",
+      "refuseAll": "Refuse all",
+      "acceptAll": "Accept all",
+      "categories": {
+        "necessaires": {
+          "title": "Necessary cookies",
+          "description": "Session, language, theme and display preferences."
+        },
+        "audience": {
+          "title": "Audience measurement",
+          "description": "Anonymous usage statistics."
+        }
+      }
+    }
+  },
+  "certifications": {
+    "intro": "Casier is regularly audited by independent bodies. Current certifications (demo data):",
+    "since": "Obtained on",
+    "validUntil": "Valid until",
+    "items": {
+      "iso27001": {
+        "title": "Information security",
+        "description": "Information security management system covering hosting, development and support."
+      },
+      "archivage": {
+        "title": "Electronic archiving",
+        "description": "Document retention that guarantees integrity and evidential value over time."
+      },
+      "pdp": {
+        "title": "Accredited e-invoicing platform",
+        "description": "Registration for sending and receiving electronic invoices between businesses."
+      }
+    }
+  },
+  "consent": {
+    "open": "Manage cookies",
+    "title": "Your cookie choices",
+    "text": "Casier uses cookies required for it to work and, with your consent, anonymous audience measurement to improve. Once signed in, you can change your mind in “Legal information”.",
+    "close": "Close (decide later)"
+  },
+  "widgets": {
+    "security": {
+      "name": "Security",
+      "description": "A reminder of good security practices.",
+      "title": "Keep your information safe: stay alert!",
+      "intro": "Our teams will never ask you for:",
+      "payments": "information about your payments (transactions, bank details…);",
+      "credentials": "your usernames or passwords.",
+      "advice": "If you receive a suspicious request by phone or email, do not reply and contact your usual advisor or our support team immediately.",
+      "priority": "The security of your data is our priority.",
+      "short": "We will never ask for your passwords or bank details: if in doubt, contact your usual advisor."
+    },
+    "banner": {
+      "name": "Your supplier invoices",
+      "description": "Paying supplier invoices on mobile.",
+      "title": "Your supplier invoices, now at your fingertips!",
+      "text": "Manage and pay your supplier invoices from your phone."
+    }
+  }
+}

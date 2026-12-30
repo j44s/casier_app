@@ -1,0 +1,9 @@
+{
+  "widgets": {
+    "releases": {
+      "name": "What’s new",
+      "description": "The latest improvements to the app.",
+      "title": "What’s new"
+    }
+  }
+}

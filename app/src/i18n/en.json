@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "files": "Files",
+    "emails": "E-mails",
+    "messaging": "Messages",
+    "bankAccounts": "Bank accounts",
+    "sales": "Sales",
+    "articles": "Items",
+    "purchases": "Purchases",
+    "cashJournal": "Cash register journal",
+    "dashboard": "Dashboard",
+    "procedures": "Online procedures",
+    "companySettings": "Company settings",
+    "profile": "My profile",
+    "notifications": "Notifications",
+    "homeSettings": "Home",
+    "emailSettings": "E-mails",
+    "messagingSettings": "Messages",
+    "keychain": "Keychain",
+    "support": "Support",
+    "firmNews": "Firm news",
+    "administration": "Administration",
+    "onboarding": "Onboarding tracking",
+    "personalData": "Personal data",
+    "legalInfo": "Legal information",
+    "systemStatus": "System status",
+    "news": "News"
+  },
+  "sidebar": {
+    "otherServices": "Other services",
+    "testTools": "Test tools",
+    "backToCompany": "Back to the company space",
+    "version": "Version {{v}}"
+  },
+  "header": {
+    "toggleMenu": "Show or hide the menu",
+    "accessDenied": "Access denied",
+    "accessDeniedDescription": "Your account cannot access this page."
+  },
+  "actions": {
+    "search": "Search",
+    "upload": "Upload",
+    "notifications": "Notifications",
+    "notificationPreferences": "Notification preferences",
+    "markAllRead": "Mark all as read ({{count}})",
+    "seeAllNotifications": "See all notifications",
+    "more": "More actions",
+    "withUnread_one": "{{label}} ({{count}} unread)",
+    "withUnread_other": "{{label}} ({{count}} unread)"
+  },
+  "account": {
+    "menu": "{{name}}’s account",
+    "environment": "Environment",
+    "role": "Role",
+    "lastLogin": "Last sign-in",
+    "lastLoginValue": "Today at 09:14",
+    "settings": "Settings",
+    "help": "Help and support",
+    "legalInfo": "Legal information",
+    "support": "Support",
+    "signOut": "Sign out"
+  },
+  "company": {
+    "connectedUser": "Signed in as {{name}}",
+    "files_one": "{{count}} file",
+    "files_other": "{{count}} files",
+    "search": "Search for a company…",
+    "list": "Companies",
+    "empty": "No company found.",
+    "favorite": "Favourite"
+  }
+}

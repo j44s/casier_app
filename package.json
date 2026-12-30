@@ -1,0 +1,50 @@
+{
+  "name": "casier",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "features/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "vp run @casier/web#dev",
+    "build": "vp run @casier/web#build",
+    "start": "vp run @casier/web#build && vp run @casier/web#start",
+    "typecheck": "npm run deps:check && npm run i18n:check && npm run widgets:check && vp run -r --cache typecheck",
+    "lint": "vp lint",
+    "fmt": "vp fmt",
+    "fmt:check": "vp fmt --check",
+    "seed": "node scripts/seed-demo.mjs",
+    "seed:reset": "node scripts/seed-demo.mjs --force",
+    "deps:sync": "node scripts/sync-deps.mjs",
+    "deps:check": "node scripts/sync-deps.mjs --check",
+    "arch:check": "node scripts/check-architecture.mjs",
+    "i18n": "node scripts/i18n.mjs",
+    "i18n:check": "node scripts/i18n.mjs --check",
+    "widgets": "node scripts/widgets.mjs",
+    "widgets:check": "node scripts/widgets.mjs --check",
+    "deadcode": "node scripts/find-dead-code.cjs",
+    "screenshot": "node scripts/screenshot.mjs"
+  },
+  "devDependencies": {
+    "@casier/tsconfig": "*",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vite-plus": "^1.10.0"
+  },
+  "packageManager": "npm@11.16.0",
+  "catalog": {
+    "@tanstack/react-query": "^5.108.7",
+    "@types/node": "^22",
+    "i18next": "^27.2.12",
+    "lucide-react": "^1.89.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sonner": "^2.0.8",
+    "tailwindcss": "^4.3.5"
+  }
+}

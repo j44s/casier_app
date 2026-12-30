@@ -1,0 +1,156 @@
+{
+  "kinds": {
+    "offline": {
+      "label": "Offline",
+      "title": "Internet connection lost",
+      "description": "Your latest changes stay saved locally and will resume once the network is back."
+    },
+    "maintenance": {
+      "label": "Maintenance",
+      "title": "Maintenance in progress",
+      "description": "The application is temporarily unavailable while maintenance is being performed."
+    },
+    "incident": {
+      "label": "Incident",
+      "title": "Service temporarily disrupted",
+      "description": "Some actions may fail. Our team is working on restoring normal service."
+    },
+    "degraded": {
+      "label": "Degraded",
+      "title": "Slowdowns detected",
+      "description": "Response times for some services are currently slower than usual."
+    },
+    "updating": {
+      "label": "Update",
+      "title": "New version available",
+      "description": "Reload the page to apply the update and get the latest fixes."
+    }
+  },
+  "actions": {
+    "retry": "Retry",
+    "reload": "Reload",
+    "dismiss": "Dismiss",
+    "details": "View details",
+    "hideDetails": "Hide details",
+    "showAll": "Show all"
+  },
+  "summary": {
+    "allOperational": "All systems operational",
+    "otherServicesOperational": "Other services operational",
+    "statusButtonLabel": "System status",
+    "servicesTitle": "Service status",
+    "issueCount_one": "{{count}} ongoing issue",
+    "issueCount_other": "{{count}} ongoing issues",
+    "since": "Since {{time}}"
+  },
+  "services": {
+    "api": "Main API",
+    "auth": "Authentication",
+    "documents": "Files and vault",
+    "cashJournal": "Cash journal",
+    "mail": "Messaging"
+  },
+  "test": {
+    "badge": "Test",
+    "title": "System status",
+    "description": "Development-only screen (NEXT_PUBLIC_SESSION_TEST_TOOLS=true) to preview hybrid Option D with preset or custom alerts.",
+    "resetAll": "Reset all",
+    "activeCount_zero": "No active alerts",
+    "activeCount_one": "{{count}} active alert",
+    "activeCount_other": "{{count}} active alerts",
+    "activate": "Enable",
+    "replace": "Replace",
+    "deactivate": "Remove",
+    "deactivateCombined": "Remove combined",
+    "active": "Active",
+    "islandSection": {
+      "title": "Dynamic Island",
+      "singleStateBadge": "1 state max",
+      "description": "Animated pill dedicated to global states. Enabling another state replaces the displayed one.",
+      "current": "Displayed state: {{label}}",
+      "idle": "No state displayed",
+      "ruleCentered": "Centered in the app bar",
+      "ruleFitContent": "Width fits content",
+      "ruleSingle": "Single state at a time",
+      "ruleAnimated": "Animated morph (Esc to close)",
+      "networkOnline": "Computer network: Online",
+      "networkOffline": "Computer network: Offline"
+    },
+    "servicesSection": {
+      "title": "Service alerts",
+      "activeBadge_zero": "None active",
+      "activeBadge_one": "{{count}} active",
+      "activeBadge_other": "{{count}} active",
+      "description": "Header pill with summary popover and contextual banner below the header. Multiple services can be affected simultaneously."
+    },
+    "scenarios": {
+      "offline": {
+        "title": "Offline",
+        "description": "Blocking red pill with arrival pulse, Retry action."
+      },
+      "maintenance": {
+        "title": "Maintenance in progress",
+        "description": "Blocking amber pill with arrival pulse, Reload action."
+      },
+      "updating": {
+        "title": "Update available",
+        "description": "Dismissible blue pill (moves to the header badge once dismissed)."
+      },
+      "incidentDocuments": {
+        "title": "Incident — Files",
+        "description": "Red header badge + inline banner below the header."
+      },
+      "degradedCashJournal": {
+        "title": "Slowdown — Cash journal",
+        "description": "Amber header badge + inline banner below the header."
+      },
+      "degradedApi": {
+        "title": "Slowdown — API",
+        "description": "Amber header badge + details in the popover."
+      },
+      "combined": {
+        "title": "Combined scenario",
+        "description": "Enables update, Files incident, and API slowdown simultaneously."
+      }
+    },
+    "custom": {
+      "title": "Custom alert",
+      "description": "Build a custom alert and publish it live into the application shell.",
+      "kindLabel": "Alert type",
+      "serviceLabel": "Affected service",
+      "serviceNone": "None (global alert)",
+      "customServiceLabel": "Custom service name",
+      "customServicePlaceholder": "E.g. E-signature",
+      "titleLabel": "Custom title (optional)",
+      "messageLabel": "Custom message (optional)",
+      "actionLabel": "Suggested action",
+      "actionNone": "None",
+      "dismissibleLabel": "Allow dismissing",
+      "dismissibleLocked": "Always blocking for offline and maintenance.",
+      "placementLabel": "Placement in Option D",
+      "placementIsland": "Dynamic Island (centered in the app bar, width fits content, single state)",
+      "placementHeaderAndBanner": "Header badge + popover + inline banner below the header",
+      "placementHeaderOnly": "Header badge + popover",
+      "publish": "Publish alert",
+      "update": "Update"
+    },
+    "activeCard": {
+      "title": "Active alerts",
+      "description": "Live view of the in-memory store and dismissal state.",
+      "empty": "All services are currently operational. Enable a scenario or publish a custom alert.",
+      "dismissed": "Dismissed",
+      "queued": "Queued",
+      "blocking": "Blocking",
+      "remove": "Remove",
+      "restore": "Show all",
+      "placementTagIsland": "Dynamic Island",
+      "placementTagHeaderBanner": "Header + banner",
+      "placementTagHeader": "Header"
+    },
+    "scopedPreview": {
+      "title": "Scoped in-page banner preview",
+      "description": "Example of <SystemStatusBanner service=\"documents\" /> embedded inside a screen.",
+      "empty": "No ongoing incident or slowdown on the Files service."
+    }
+  }
+}

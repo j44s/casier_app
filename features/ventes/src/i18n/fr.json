@@ -1,0 +1,18 @@
+{
+  "page": {
+    "title": "Ventes",
+    "description": "Devis et factures de {{company}}."
+  },
+  "tabs": {
+    "devis": "Devis",
+    "factures": "Factures"
+  },
+  "widgets": {
+    "sales": {
+      "name": "Ventes",
+      "description": "Montant de vos factures de vente restant à encaisser.",
+      "title": "Ventes",
+      "caption": "Solde restant à encaisser"
+    }
+  }
+}

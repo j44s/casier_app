@@ -1,0 +1,10 @@
+{
+  "widgets": {
+    "deliverablesToValidate": {
+      "name": "Deliverables to review",
+      "description": "Documents prepared by your accounting firm, awaiting your approval.",
+      "title": "Deliverables to review",
+      "soon": "The deliverables screen is coming soon: you will be able to view and approve the documents prepared by your firm."
+    }
+  }
+}

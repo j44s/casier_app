@@ -1,0 +1,212 @@
+{
+  "page": {
+    "title": "Password vault",
+    "loading": "Loading the password vault",
+    "lock": "Lock",
+    "add": "Add a password",
+    "firmName": "the firm",
+    "deleted": "“{{site}}” deleted",
+    "added": "Password added",
+    "updated": "Changes saved",
+    "confirmTitle": "Delete “{{site}}”?",
+    "confirmShared": "This password is shared: it will also disappear for everyone who has access to it.",
+    "confirmPersonal": "This password will be removed from your vault."
+  },
+  "session": {
+    "announce": "Your session ends after {{minutes}} min of inactivity.",
+    "announceText": "After that, you will be asked for your security code again.",
+    "locked": "Vault locked",
+    "expiredText": "No activity for {{minutes}} minutes.",
+    "timerHint": "Any activity on the page resets the timer.",
+    "lockIn": "Locks in"
+  },
+  "unlock": {
+    "title": "Security code",
+    "blockedTitle": "Security code blocked",
+    "text": "To access the secure area of the vault, enter your {{length}}-digit code.",
+    "blockedText": "After {{attempts}} incorrect attempts, the code is blocked to protect your passwords. Reset it to access the vault again.",
+    "expired": "The {{minutes}}-minute session has expired.",
+    "expiredText": "The vault locked itself due to inactivity.",
+    "reset": "Reset my code",
+    "label": "Security code",
+    "wrong_one": "Incorrect code · {{count}} attempt left",
+    "wrong_other": "Incorrect code · {{count}} attempts left",
+    "unlocked": "Unlocked",
+    "forgot": "I forgot or blocked my security code"
+  },
+  "reset": {
+    "title": "Forgot or blocked your code?",
+    "text": "Reset it in a few moments to access the vault again.",
+    "steps": "Reset steps",
+    "step": {
+      "identify": {
+        "title": "Verification",
+        "text": "Code received by email"
+      },
+      "code": {
+        "title": "New code",
+        "text": "6 digits, confirmed"
+      },
+      "done": {
+        "title": "All set",
+        "text": "Vault unlocked"
+      }
+    },
+    "sent": "Email sent to {{email}}",
+    "sentDemo": "Demo: your verification code is {{code}}.",
+    "expired": "This code has expired. Request a new one.",
+    "wrong": "Incorrect verification code.",
+    "send": "Get the code by email",
+    "label": "Verification code received by email",
+    "spam": "Remember to check your spam folder.",
+    "resendIn": "Resend the code in {{seconds}} s",
+    "resend": "Resend the code",
+    "saved": "Your new code has been saved",
+    "savedText": "Use it from now on to open the vault.",
+    "open": "Open the vault",
+    "back": "Back to security code",
+    "willSendTo": "We will send a verification code to",
+    "validFor": "It is valid for {{minutes}} minutes.",
+    "enterSentTo": "Enter the code sent to"
+  },
+  "setup": {
+    "title": "Create your security code",
+    "text": "This {{length}}-digit code protects your vault. You will be asked for it every time you open it and after {{minutes}} minutes of inactivity.",
+    "steps": "Steps",
+    "choose": "Choose",
+    "confirm": "Confirm",
+    "enterNew": "Enter your new code",
+    "enterAgain": "Enter it a second time",
+    "newLabel": "New security code",
+    "confirmLabel": "Security code confirmation",
+    "confirmHint": "Just to make sure there are no typos.",
+    "mismatch": "The two codes do not match. Please try again.",
+    "rules": "Code rules",
+    "rule": {
+      "length": "6 digits",
+      "repeated": "Not a single repeated digit",
+      "sequence": "No sequence (123456…)",
+      "pattern": "No repeated pattern (121212…)"
+    },
+    "weak": {
+      "length": "The code must contain 6 digits.",
+      "repeated": "Avoid a code made of a single repeated digit.",
+      "sequence": "Avoid sequences of digits (123456, 654321…).",
+      "pattern": "Avoid repeated patterns (121212, 123123…)."
+    },
+    "change": "Change code",
+    "neverClear": "The code is never stored in plain text."
+  },
+  "pin": {
+    "show": "Show code",
+    "hide": "Hide code"
+  },
+  "strength": {
+    "label": "Strength: {{level}}",
+    "veryWeak": "Very weak",
+    "weak": "Weak",
+    "fair": "Fair",
+    "good": "Good",
+    "excellent": "Excellent"
+  },
+  "copy": {
+    "login": "Copy username",
+    "password": "Copy password",
+    "loginDone": "Username copied",
+    "passwordDone": "Password copied"
+  },
+  "share": {
+    "owners": "Company password",
+    "personal": "Personal",
+    "firm": "Shared with the firm",
+    "firmWith": "Shared with {{firm}}",
+    "vaultOwners": "Vault owners"
+  },
+  "fields": {
+    "url": "Address",
+    "login": "Username",
+    "password": "Password",
+    "comment": "Comment",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "sheet": {
+    "createTitle": "Add a password",
+    "editTitle": "Edit “{{site}}”",
+    "createText": "Save a login in the secure vault.",
+    "editText": "Changes are visible to the people it is shared with.",
+    "submitCreate": "Add password",
+    "noUrl": "No address",
+    "weak": "Weak password",
+    "reused": "Reused password",
+    "weakAndReusedText": "It is easy to guess and is also used for another site. Change it as a priority.",
+    "weakText": "It is easy to guess: use “Generate” to create a strong one.",
+    "reusedText": "It is also used for another site: if one leaks, the other is exposed.",
+    "access": "Access",
+    "added": "Added on {{date}}",
+    "modified": "modified on {{date}}"
+  },
+  "form": {
+    "required": "Fields marked with * are required.",
+    "site": "Site",
+    "account": "Account",
+    "access": "Access",
+    "siteName": "Site name *",
+    "sitePlaceholder": "e.g. Tax portal",
+    "urlPlaceholder": "www.sitename.com",
+    "loginPlaceholder": "username@mail.com",
+    "password": "Password *",
+    "passwordPlaceholder": "Enter or generate a password",
+    "generate": "Generate",
+    "commentPlaceholder": "Add a comment",
+    "ownersText": "Shared with the vault owners. Otherwise, it stays personal.",
+    "firmText": "The firm's staff will be able to view it.",
+    "errors": {
+      "site": "Enter the site name.",
+      "url": "Invalid address (e.g. www.sitename.com).",
+      "password": "Enter the password."
+    }
+  },
+  "table": {
+    "health": "Vault health",
+    "healthExcellent": "Excellent, nothing to report.",
+    "healthFair": "A few passwords need strengthening.",
+    "healthPoor": "Several passwords need to be changed.",
+    "cards": {
+      "all": {
+        "label": "Passwords",
+        "hint": "The whole vault"
+      },
+      "weak": {
+        "label": "Weak",
+        "hint": "Easy to guess"
+      },
+      "reused": {
+        "label": "Reused",
+        "hint": "Same password on several sites"
+      },
+      "firm": {
+        "label": "Shared with the firm",
+        "hint": "Visible to your accountants"
+      }
+    },
+    "count_one": "{{count}} password",
+    "count_other": "{{count}} passwords",
+    "search": "Site, address, username, comment",
+    "share": "Sharing",
+    "site": "Site",
+    "strength": "Strength",
+    "modified": "Modified",
+    "open": "Open {{site}}",
+    "reused": "Reused",
+    "reusedHint": "Password used on several sites",
+    "actionsFor": "Actions for {{site}}",
+    "view": "View details",
+    "copyPassword": "Copy password",
+    "openSite": "Open site",
+    "itemLabel": "Passwords",
+    "notFound": "No passwords found",
+    "empty": "Your vault is empty",
+    "onDemand": "Passwords are only shown on request, in the details panel."
+  }
+}

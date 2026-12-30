@@ -1,0 +1,85 @@
+{
+  "page": {
+    "title": "Items",
+    "description": "Item catalog of {{company}}: goods, services, unit prices excl. VAT and VAT rates."
+  },
+  "tab": {
+    "create": "Add an item",
+    "search": "Search an item",
+    "count_one": "{{count}} item",
+    "count_other": "{{count}} items",
+    "items": "Items",
+    "empty": "No items yet",
+    "emptyFiltered": "No item matches the filters",
+    "actionsFor": "Actions for {{name}}",
+    "activeFor": "{{name}} active",
+    "issue": "Incomplete item",
+    "created": "Item added",
+    "updated": "Item updated",
+    "deleted": "Item deleted"
+  },
+  "filters": {
+    "allKinds": "All",
+    "issues": "With errors"
+  },
+  "columns": {
+    "unitPrice": "Unit price excl. VAT",
+    "active": "Active"
+  },
+  "fields": {
+    "code": "Product code",
+    "kind": "Type",
+    "label": "Name",
+    "detail": "Details",
+    "unitPrice": "Unit price excl. VAT",
+    "vatRate": "VAT rate",
+    "unit": "Unit",
+    "status": "Status"
+  },
+  "kinds": {
+    "bien": "Goods",
+    "service": "Service"
+  },
+  "kindsPlural": {
+    "bien": "Goods",
+    "service": "Services"
+  },
+  "vatRates": {
+    "normal": "20% (standard rate)",
+    "intermediaire": "10% (intermediate rate)",
+    "reduit": "5.5% (reduced rate)",
+    "particulier": "2.1% (special rate)",
+    "exonere": "0% (exempt)"
+  },
+  "units": {
+    "piece": "Piece",
+    "heure": "Hour",
+    "jour": "Day",
+    "forfait": "Flat fee",
+    "kg": "Kilogram",
+    "metre": "Metre"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "activeHint": "The item is offered on new quotes and invoices.",
+    "inactiveHint": "The item is no longer offered; existing documents do not change."
+  },
+  "totals": {
+    "net": "Amount excl. VAT",
+    "vat": "VAT amount",
+    "gross": "Amount incl. VAT"
+  },
+  "errors": {
+    "required": "This field is required",
+    "duplicate": "This code is already used",
+    "tooLong": "Text too long",
+    "invalid": "Invalid amount",
+    "tooHigh": "Amount too high"
+  },
+  "sheet": {
+    "createTitle": "Add an item",
+    "editTitle": "Edit item",
+    "detailCount": "{{count}} / {{max}}"
+  }
+}

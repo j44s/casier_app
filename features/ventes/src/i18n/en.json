@@ -1,0 +1,18 @@
+{
+  "page": {
+    "title": "Sales",
+    "description": "Quotes and invoices of {{company}}."
+  },
+  "tabs": {
+    "devis": "Quotes",
+    "factures": "Invoices"
+  },
+  "widgets": {
+    "sales": {
+      "name": "Sales",
+      "description": "Outstanding amount of your sales invoices.",
+      "title": "Sales",
+      "caption": "Outstanding amount to collect"
+    }
+  }
+}

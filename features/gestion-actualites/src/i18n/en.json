@@ -1,0 +1,103 @@
+{
+  "page": {
+    "title": "Firm news",
+    "search": "Search news",
+    "publicationDate": "Publication date",
+    "clearDate": "Clear date",
+    "count_one": "{{count}} news item",
+    "count_other": "{{count}} news items",
+    "add": "Add news",
+    "perPage": "News items per page",
+    "emptyFiltered": "No news found",
+    "empty": "No news yet",
+    "createFirst": "Create the first news item",
+    "reset": "Restore demo news",
+    "resetDone": "Demo news restored"
+  },
+  "columns": {
+    "illustration": "Illustration",
+    "publication": "Publication",
+    "title": "Title",
+    "activities": "Target activities",
+    "conditions": "Display conditions",
+    "actions": "Actions"
+  },
+  "toasts": {
+    "publishedOn": "Publishing enabled",
+    "publishedOff": "Publishing disabled",
+    "updated": "News updated",
+    "added": "News added",
+    "hiddenHint": "Publishing disabled: clients cannot see it.",
+    "deleted": "News deleted"
+  },
+  "delete": {
+    "title": "Delete this news item?",
+    "description": "“{{title}}” will no longer appear on the home page or the News page."
+  },
+  "row": {
+    "unpublished": "Unpublished",
+    "scheduled": "Scheduled",
+    "published": "Published",
+    "allActivities": "All",
+    "allClients": "All clients",
+    "unpublish": "Unpublish “{{title}}”",
+    "publish": "Publish “{{title}}”",
+    "edit": "Edit “{{title}}”",
+    "delete": "Delete “{{title}}”"
+  },
+  "form": {
+    "editTitle": "Edit news",
+    "description": "It will appear on the home page of the relevant clients.",
+    "publicationSection": "Publication details",
+    "contentSection": "News content",
+    "activitiesSection": "Target activities",
+    "conditionsSection": "Display conditions",
+    "publish": "Enable publishing",
+    "hidden": "Not visible to clients.",
+    "visibleFrom": "Visible from {{date}}.",
+    "visibleNow": "Visible as soon as it is saved.",
+    "preview": "Preview",
+    "title": "News title",
+    "excerpt": "Details",
+    "excerptPlaceholder": "News details.",
+    "imageUrl": "Image URL",
+    "url": "Article URL",
+    "noActivities": "No activity selected: the news is shown to all activities.",
+    "legalForm": "Legal form",
+    "allLegalForms": "All legal forms",
+    "incomeCategory": "Income category",
+    "allIncomeCategories": "All categories",
+    "payroll": "Client with a payroll engagement letter",
+    "requiredFields": "Required fields",
+    "submit": "Save news",
+    "fixErrors": "Some fields need to be corrected",
+    "errors": {
+      "date": "The publication date is required",
+      "title": "The title is required",
+      "excerpt": "The details are required",
+      "url": "Invalid link (it must start with http:// or https://)"
+    }
+  },
+  "activities": {
+    "add": "Add an activity",
+    "description": "The news will only be shown to clients engaged in one of these activities (NAF).",
+    "searchCode": "Search by NAF code",
+    "searchName": "Search by category name",
+    "sections": "Sections",
+    "divisions_one": "{{count}} division",
+    "divisions_other": "{{count}} divisions",
+    "divisionsSelected_one": "{{selected}} / {{count}} division",
+    "divisionsSelected_other": "{{selected}} / {{count}} divisions",
+    "noMatch": "No activity matches your search.",
+    "section": "Section {{code}}",
+    "sectionFull": "SECTION {{code}} - {{label}}",
+    "division": "{{code}} - {{label}}",
+    "divisionShort": "NAF {{code}}",
+    "summary": "Summary",
+    "clearAll": "Deselect all",
+    "noneSelected": "No activity selected",
+    "backToSections": "Back to sections",
+    "saveSelection": "Save selection",
+    "remove": "Remove {{label}}"
+  }
+}

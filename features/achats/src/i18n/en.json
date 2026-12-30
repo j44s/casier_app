@@ -1,0 +1,134 @@
+{
+  "widgets": {
+    "purchases": {
+      "name": "Purchases",
+      "description": "Outstanding amount of your supplier invoices.",
+      "title": "Purchases",
+      "caption": "Outstanding amount to pay"
+    }
+  },
+  "page": {
+    "title": "Purchases",
+    "description": "Supplier invoices for {{company}}."
+  },
+  "tabs": {
+    "factures": "My invoices"
+  },
+  "columns": {
+    "supplier": "Supplier",
+    "contact": "Contact",
+    "address": "Address"
+  },
+  "siretShort": "SIRET: {{siret}}",
+  "tab": {
+    "create": "Create a supplier",
+    "search": "Search a supplier",
+    "count_one": "{{count}} supplier",
+    "count_other": "{{count}} suppliers",
+    "items": "Suppliers",
+    "empty": "No suppliers yet",
+    "emptyFiltered": "No supplier matches the filters",
+    "view": "View the record",
+    "deleteOf": "Delete {{name}}",
+    "created": "Supplier created",
+    "updated": "Supplier updated",
+    "deleted": "Supplier deleted"
+  },
+  "fields": {
+    "kind": "Kind",
+    "name": "Company name / First and last name",
+    "contact": "Contact",
+    "siret": "SIREN / SIRET",
+    "legalForm": "Legal form",
+    "country": "Country",
+    "address": "Address",
+    "postalCode": "Postal code",
+    "city": "City",
+    "vatNumber": "Intra-community VAT number",
+    "supplierNumber": "Supplier no.",
+    "paymentMeans": "Payment means",
+    "paymentTerms": "Payment terms",
+    "iban": "IBAN",
+    "email": "Email"
+  },
+  "errors": {
+    "required": "This field is required",
+    "siret": "9 or 14 digits",
+    "vatNumber": "Invalid number (e.g. FR12345678901)",
+    "email": "Invalid email address",
+    "iban": "Invalid IBAN"
+  },
+  "kinds": {
+    "entreprise-francaise": "French company",
+    "entreprise-etrangere": "Foreign company",
+    "particulier": "Individual"
+  },
+  "legalForms": {
+    "EI": "Sole proprietorship",
+    "EIRL": "EIRL",
+    "EURL": "EURL",
+    "SARL": "SARL",
+    "SAS": "SAS",
+    "SASU": "SASU",
+    "SA": "SA",
+    "SCEA": "SCEA",
+    "GAEC": "GAEC",
+    "SCI": "SCI"
+  },
+  "paymentMeans": {
+    "virement": "Bank transfer",
+    "prelevement": "Direct debit",
+    "cheque": "Cheque",
+    "carte": "Card",
+    "especes": "Cash"
+  },
+  "paymentTerms": {
+    "reception": "On receipt",
+    "30-jours": "30 days",
+    "45-jours-fin-de-mois": "45 days end of month",
+    "60-jours": "60 days"
+  },
+  "sheet": {
+    "createTitle": "Add a supplier",
+    "editTitle": "Edit the supplier",
+    "choose": "Select",
+    "directoryTitle": "Select a company from our directory",
+    "directoryPlaceholder": "Search by name / city / SIREN / SIRET",
+    "paymentTermsHint_one": "Due date: {{count}} day from the invoice date.",
+    "paymentTermsHint_other": "Due date: {{count}} days from the invoice date.",
+    "sections": {
+      "identity": "Identity",
+      "address": "Address",
+      "payment": "Payment",
+      "contact": "Contact"
+    }
+  },
+  "filters": {
+    "state": "Status",
+    "all": "All",
+    "amount": "Amount",
+    "min": "Minimum",
+    "max": "Maximum"
+  },
+  "invoices": {
+    "count_one": "{{count}} invoice",
+    "count_other": "{{count}} invoices",
+    "items": "Invoices",
+    "search": "Search a supplier",
+    "file": "Invoice",
+    "invoiceDate": "Invoice date",
+    "amount": "Gross amount",
+    "status": "Status",
+    "view": "View the invoice",
+    "credit": "Credit note",
+    "unknownSupplier": "Unknown supplier",
+    "empty": "No supplier invoices yet",
+    "emptyFiltered": "No invoice matches the filters",
+    "statuses": {
+      "a-approuver": "To approve",
+      "a-payer": "To pay",
+      "payee": "Paid",
+      "refusee": "Refused"
+    }
+  }
+}

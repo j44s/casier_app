@@ -1,0 +1,70 @@
+{
+  "page": {
+    "title": "Online procedures",
+    "description": "The government portals your business needs. They open in a new tab.",
+    "searchPlaceholder": "Search for a procedure (Kbis, VAT…)",
+    "searchLabel": "Search for a procedure",
+    "empty": "No procedure matches “{{query}}”. Your accounting firm can also take care of it: message them from Messages."
+  },
+  "groups": {
+    "sante": "Health",
+    "social": "HR and payroll",
+    "fiscal": "Tax",
+    "juridique": "Legal and corporate"
+  },
+  "portals": {
+    "ameli": {
+      "name": "ameli",
+      "description": "French health insurance: sick leave, certificates, reimbursements."
+    },
+    "urssaf": {
+      "name": "URSSAF",
+      "description": "Social security contributions, compliance certificate, new hires."
+    },
+    "netEntreprises": {
+      "name": "net-entreprises",
+      "description": "Payroll filings: DSN and social security declarations."
+    },
+    "franceTravail": {
+      "name": "France Travail",
+      "description": "Recruitment, job postings, hiring incentives."
+    },
+    "impots": {
+      "name": "impots.gouv — business account",
+      "description": "VAT, corporate income tax, CFE, notices and payments."
+    },
+    "inpi": {
+      "name": "INPI one-stop shop",
+      "description": "Company formalities: incorporation, changes, closure."
+    },
+    "infogreffe": {
+      "name": "Infogreffe",
+      "description": "Kbis extracts, filing of annual accounts."
+    },
+    "servicePublic": {
+      "name": "Entreprendre.Service-Public",
+      "description": "The official government information site for businesses."
+    }
+  },
+  "tasks": {
+    "sickLeave": "Report sick leave",
+    "salaryCertificate": "Salary certificate",
+    "workAccident": "Workplace accident",
+    "vigilanceCertificate": "Compliance certificate (attestation de vigilance)",
+    "hiringDeclaration": "Pre-hiring declaration (DPAE)",
+    "paymentSchedule": "Payment plan",
+    "fileDsn": "File the DSN",
+    "trackDeclarations": "Track your filings",
+    "postJob": "Post a job",
+    "hiringAid": "Hiring incentives",
+    "vat": "File and pay VAT",
+    "cfeNotices": "View CFE notices",
+    "secureMessaging": "Secure messaging",
+    "amendStatutes": "Amend your articles of association",
+    "moveHeadOffice": "Move your registered office",
+    "kbis": "Get a Kbis extract",
+    "fileAccounts": "File annual accounts",
+    "guides": "Practical guides",
+    "simulators": "Simulators"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@casier/login",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Écran de connexion avec les comptes de démonstration.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts",
+    "./server/*": "./src/server/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/core": "*",
+    "@casier/informations": "*",
+    "@casier/session-loader": "*",
+    "@casier/ui": "*",
+    "@tanstack/react-query": "^5.108.7",
+    "lucide-react": "^1.89.0",
+    "server-only": "^0.0.1",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

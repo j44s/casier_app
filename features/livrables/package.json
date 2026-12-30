@@ -1,0 +1,25 @@
+{
+  "name": "@casier/livrables",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Livrables : documents produits par le cabinet (bilans, déclarations…) à valider par l'entreprise. Module sans page ; pour l'instant, son widget de l'accueil.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@casier/messagerie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Messagerie instantanée : conversations de l'entreprise avec le cabinet (pièces jointes depuis Fichiers), vue de toutes les entreprises pour les collaborateurs et réglages d'affichage.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./settings-page": "./src/settings-page.tsx",
+    "./domain/*": "./src/domain/*.ts",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/account": "*",
+    "@casier/core": "*",
+    "@casier/documents": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0",
+    "sonner": "^2.0.8"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

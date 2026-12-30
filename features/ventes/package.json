@@ -1,0 +1,32 @@
+{
+  "name": "@casier/ventes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ventes : écran qui assemble les modules devis, factures et clients en onglets, et les générateurs du facturier (/ventes/devis, /ventes/facture, /ventes/avoir).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./page": "./src/page.tsx",
+    "./new-document-page": "./src/new-document-page.tsx",
+    "./application/*": "./src/application/*.ts",
+    "./ui/*": "./src/ui/*.tsx",
+    "./i18n/*": "./src/i18n/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@casier/account": "*",
+    "@casier/core": "*",
+    "@casier/devis": "*",
+    "@casier/factures": "*",
+    "@casier/facturier": "*",
+    "@casier/tiers": "*",
+    "@casier/ui": "*",
+    "lucide-react": "^1.89.0"
+  },
+  "peerDependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1"
+  }
+}

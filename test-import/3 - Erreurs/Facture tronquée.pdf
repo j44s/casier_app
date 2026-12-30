@@ -1,0 +1,39 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 1873 >>
+stream
+0.16 0.17 0.21 rg 0 784 595 58 re f
+BT /F2 14 Tf 1 1 1 rg 40 806 Td (Casier Démo SARL) Tj ET
+BT /F1 10 Tf 0.85 0.86 0.9 rg 520 806 Td (Facture) Tj ET
+BT /F2 22 Tf 0.12 0.12 0.14 rg 40 732 Td (Facture n° F-2026-0500) Tj ET
+BT /F1 10.5 Tf 0.45 0.46 0.5 rg 40 704 Td (Facture adressée à : Atelier Morel) Tj ET
+BT /F1 10.5 Tf 0.45 0.46 0.5 rg 40 688 Td (Date : 30/04/2026) Tj ET
+BT /F1 10.5 Tf 0.45 0.46 0.5 rg 40 672 Td (Échéance : 30/05/2026) Tj ET
+0.94 0.94 0.96 rg 40 636 515 22 re f
+BT /F2 9.5 Tf 0.12 0.12 0.14 rg 48 644 Td (Désignation) Tj ET
+BT /F2 9.5 Tf 0.12 0.12 0.14 rg 352.75 644 Td (Qté) Tj ET
+BT /F2 9.5 Tf 0.12 0.12 0.14 rg 433.25 644 Td (PU HT) Tj ET
+BT /F2 9.5 Tf 0.12 0.12 0.14 rg 509 644 Td (Total HT) Tj ET
+BT /F1 10 Tf 0.12 0.12 0.14 rg 48 616 Td (Accompagnement comptable \226

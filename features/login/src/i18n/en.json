@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "welcome": "Welcome",
+    "intro": "Sign in to access your files and folders securely.",
+    "features": {
+      "storage": {
+        "title": "Secure storage",
+        "text": "Your files are stored on a server you control, away from prying eyes."
+      },
+      "access": {
+        "title": "Controlled access",
+        "text": "No one but you can access your vault without your consent."
+      }
+    }
+  },
+  "steps": {
+    "identifier": {
+      "title": "Welcome back",
+      "subtitle": "Start with your email address or your username."
+    },
+    "environment": {
+      "title": "Choose an environment",
+      "subtitle": "Which environment would you like to sign in to?"
+    },
+    "role": {
+      "title": "Choose your role",
+      "subtitle": "You have several roles: which one do you want to sign in with? You can switch companies later."
+    },
+    "password": {
+      "title": "Enter your password",
+      "subtitle": "One last step before accessing your vault."
+    }
+  },
+  "progress": "Step {{current}}: {{step}}",
+  "stepper": {
+    "identifier": "Identifier",
+    "environment": "Environment",
+    "role": "Role",
+    "password": "Password"
+  },
+  "expired": {
+    "title": "Your session has expired.",
+    "text": "Sign in again to continue."
+  },
+  "editIdentifier": "Change email address",
+  "changeEnvironment": "Change environment",
+  "changeRole": "Change role",
+  "identifier": {
+    "label": "Email address or username",
+    "placeholder": "you@example.com or Ab12Cd",
+    "error": "Enter a valid email address or a 6-character username (letters and numbers)."
+  },
+  "environment": {
+    "label": "Environment",
+    "placeholder": "Select an environment",
+    "loading": "Loading environments…",
+    "error": "Could not load the environments.",
+    "retry": "Retry",
+    "empty": "No environment available. Contact your firm."
+  },
+  "password": {
+    "label": "Password",
+    "forgot": "Forgot password?"
+  },
+  "error": {
+    "title": "Incorrect username or password",
+    "description": "No account matches these details. Please check what you entered.",
+    "inline": "Incorrect username or password."
+  },
+  "previousStep": "Previous step",
+  "continue": "Continue",
+  "signingIn": "Signing in…",
+  "signIn": "Sign in",
+  "demo": "Demo — no real verification is performed.",
+  "forgot": {
+    "title": "Forgot password",
+    "description": "Enter your email address or username to receive a reset link.",
+    "send": "Send link",
+    "sentTitle": "Request sent",
+    "sentBefore": "If an account matches",
+    "sentAfter": ", you will receive a link to reset your password.",
+    "backToLogin": "Back to sign-in"
+  },
+  "role": {
+    "label": "Session role"
+  }
+}

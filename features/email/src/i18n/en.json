@@ -1,7 +1,6 @@
 {
   "settingsPage": {
-    "title": "Email settings",
-    "description": "Mailbox layout, automatic sorting, labels, blocked senders, signature and automatic reply."
+    "title": "Email settings"
   },
   "folders": {
     "inbox": "Inbox",

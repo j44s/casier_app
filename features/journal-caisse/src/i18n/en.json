@@ -1,7 +1,6 @@
 {
   "page": {
     "title": "Cash register journal",
-    "description": "Monthly tracking and Z-report closing for {{company}}.",
     "settings": "Settings",
     "today": "Today: {{date}}",
     "ttc": "Incl. VAT: {{amount}}",
@@ -55,7 +54,6 @@
   },
   "settings": {
     "title": "Settings",
-    "description": "Configure your cash registers, product categories and payment methods.",
     "back": "Back to cash register journal",
     "sharedNotice": "Categories and payment methods are shared across all cash registers",
     "setupIncomplete": "Complete these requirements to enable the calendar and daily entry:",

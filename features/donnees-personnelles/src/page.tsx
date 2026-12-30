@@ -12,10 +12,7 @@ export default function PersonalDataPage() {
   return (
     <PageStack>
       <div className="grid page-container gap-6 py-8">
-        <div className="grid gap-1">
-          <h1 className="text-2xl font-bold tracking-tight">{t("page.title")}</h1>
-          <p className="text-muted-foreground text-sm">{t("page.description")}</p>
-        </div>
+        <h1 className="sr-only">{t("page.title")}</h1>
         <div className="grid items-start gap-6 lg:grid-cols-2">
           <ExportCard />
           <ErasureCard />

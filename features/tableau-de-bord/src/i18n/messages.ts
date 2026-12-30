@@ -10,7 +10,6 @@ declare module "i18next" {
     "tableau-de-bord": {
       page: {
         title: "Tableau de bord";
-        description: "{{company}} · mis à jour par le cabinet le {{date}} · données de démonstration";
         period: "Période";
         months_one: "{{count}} mois";
         months_other: "{{count}} mois";

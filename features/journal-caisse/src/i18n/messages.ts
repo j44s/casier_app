@@ -10,7 +10,6 @@ declare module "i18next" {
     "journal-caisse": {
       page: {
         title: "Journal de caisse";
-        description: "Suivi mensuel et clôture des Z de caisse de {{company}}.";
         settings: "Paramètres";
         today: "Aujourd’hui : {{date}}";
         ttc: "TTC : {{amount}}";
@@ -64,7 +63,6 @@ declare module "i18next" {
       };
       settings: {
         title: "Paramètres";
-        description: "Configurez vos caisses enregistreuses, vos catégories de produits et vos moyens de paiement.";
         back: "Retour au journal de caisse";
         sharedNotice: "Les catégories et moyens de paiement sont communs à toutes les caisses";
         setupIncomplete: "Finalisez ces prérequis pour activer le calendrier et la saisie journalière :";

@@ -40,21 +40,11 @@ export function CashJournalSettingsView() {
 
   return (
     <div className="grid gap-6">
-      <div className="flex items-start gap-3">
-        <Button
-          variant="outline"
-          size="icon"
-          aria-label={t("settings.back")}
-          nativeButton={false}
-          render={<Link href="/journal-caisse" />}
-          className="mt-0.5 shrink-0"
-        >
-          <ArrowLeft />
+      <h1 className="sr-only">{t("settings.title")}</h1>
+      <div className="flex items-center">
+        <Button variant="outline" size="sm" nativeButton={false} render={<Link href="/journal-caisse" />}>
+          <ArrowLeft /> {t("settings.back")}
         </Button>
-        <div className="grid gap-1">
-          <h1 className="text-2xl font-semibold">{t("settings.title")}</h1>
-          <p className="text-muted-foreground text-sm">{t("settings.description")}</p>
-        </div>
       </div>
 
       {!setup.complete && (

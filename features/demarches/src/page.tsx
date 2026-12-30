@@ -1,11 +1,11 @@
 "use client";
 
-import { ExternalLink, Search } from "lucide-react";
+import { ExternalLink, Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { Card } from "@casier/ui/components/card";
 import { Initials } from "@casier/ui/components/initials";
-import { Input } from "@casier/ui/components/input";
+import { InputGroup, InputGroupAddon, InputGroupButton, InputGroupInput } from "@casier/ui/components/input-group";
 import { PageStack } from "@casier/ui/components/page-stack";
 import { useTranslation } from "@casier/ui/hooks/use-i18n";
 
@@ -29,21 +29,26 @@ export default function DemarchesPage() {
   return (
     <PageStack>
       <div className="grid page-container gap-6 py-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="grid gap-1">
-            <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-            <p className="text-muted-foreground text-sm">{t("page.description")}</p>
-          </div>
-          <div className="relative w-full sm:w-72">
-            <Search className="text-muted-foreground absolute top-1/2 left-2.5 size-4 -translate-y-1/2" />
-            <Input
+        <h1 className="sr-only">{t("page.title")}</h1>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <InputGroup className="w-full sm:max-w-sm">
+            <InputGroupAddon>
+              <Search />
+            </InputGroupAddon>
+            <InputGroupInput
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t("page.searchPlaceholder")}
               aria-label={t("page.searchLabel")}
-              className="pl-8"
             />
-          </div>
+            {query ? (
+              <InputGroupAddon align="inline-end">
+                <InputGroupButton size="icon-xs" aria-label={t("common:actions.reset")} onClick={() => setQuery("")}>
+                  <X />
+                </InputGroupButton>
+              </InputGroupAddon>
+            ) : null}
+          </InputGroup>
         </div>
 
         {groups.length === 0 && (

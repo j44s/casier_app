@@ -1,7 +1,6 @@
 {
   "page": {
     "title": "Company settings",
-    "description": "{{company}} profile, document collection and vault access.",
     "missingBadge": "Fields to complete"
   },
   "tabs": {

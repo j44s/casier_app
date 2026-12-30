@@ -1,7 +1,6 @@
 {
   "page": {
     "title": "Online procedures",
-    "description": "The government portals your business needs. They open in a new tab.",
     "searchPlaceholder": "Search for a procedure (Kbis, VAT…)",
     "searchLabel": "Search for a procedure",
     "empty": "No procedure matches “{{query}}”. Your accounting firm can also take care of it: message them from Messages."

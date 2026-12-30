@@ -18,10 +18,7 @@ export default function EmailSettingsPage() {
   return (
     <PageStack>
       <div className="grid page-container gap-6 py-8">
-        <div className="grid gap-1">
-          <h1 className="text-2xl font-semibold">{t("settingsPage.title")}</h1>
-          <p className="text-muted-foreground text-sm">{t("settingsPage.description")}</p>
-        </div>
+        <h1 className="sr-only">{t("settingsPage.title")}</h1>
         <EmailSettingsPanel />
       </div>
     </PageStack>

@@ -8,8 +8,7 @@
     }
   },
   "page": {
-    "title": "Purchases",
-    "description": "Supplier invoices for {{company}}."
+    "title": "Purchases"
   },
   "tabs": {
     "factures": "My invoices"

@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
 import { useServices } from "@casier/account/lib/access-store";
-import { useCurrentCompany } from "@casier/account/lib/current-company";
 import { formatLongDay, formatMonthLabel, localDay, weekdayLabels } from "@casier/core/dates";
 import { Button } from "@casier/ui/components/button";
 import { useLocale, useTranslation } from "@casier/ui/hooks/use-i18n";
@@ -24,7 +23,6 @@ const MONTH_RE = /^(\d{4})-(\d{2})$/;
  */
 export function CashJournalCalendarView() {
   const { t } = useTranslation(["journal-caisse", "common"]);
-  const company = useCurrentCompany();
   const locale = useLocale();
   const { can } = useServices();
   const canToggleRest = can("journal-caisse", "update");
@@ -101,17 +99,14 @@ export function CashJournalCalendarView() {
 
   return (
     <div className="grid gap-6">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="grid gap-1">
-          <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-          <p className="text-muted-foreground text-sm">{t("page.description", { company: company.name })}</p>
-        </div>
-        {canSettings && (
-          <Button variant="outline" nativeButton={false} render={<Link href="/journal-caisse/parametres" />}>
+      <h1 className="sr-only">{t("page.title")}</h1>
+      {canSettings && (
+        <div className="flex items-center justify-end">
+          <Button variant="outline" size="sm" nativeButton={false} render={<Link href="/journal-caisse/parametres" />}>
             <Settings /> {t("page.settings")}
           </Button>
-        )}
-      </div>
+        </div>
+      )}
 
       <CalendarKpiStrip totalMonth={totalMonth} closedCount={closedCount} openCount={openCount} />
 

@@ -10,7 +10,6 @@ declare module "i18next" {
     "donnees-personnelles": {
       page: {
         title: "Données personnelles";
-        description: "Exercez vos droits sur vos données (RGPD) : récupérer l’ensemble de votre dossier, ou en demander l’effacement.";
       };
       export: {
         title: "Télécharger mes données";

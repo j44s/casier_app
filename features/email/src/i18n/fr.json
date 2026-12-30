@@ -1,7 +1,6 @@
 {
   "settingsPage": {
-    "title": "Réglages des e-mails",
-    "description": "Affichage de la boîte, tri automatique, libellés, expéditeurs bloqués, signature et réponse automatique."
+    "title": "Réglages des e-mails"
   },
   "folders": {
     "inbox": "Boîte de réception",

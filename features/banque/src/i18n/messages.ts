@@ -10,7 +10,6 @@ declare module "i18next" {
     banque: {
       page: {
         title: "Comptes bancaires";
-        description: "Soldes et mouvements des comptes de {{company}}, synchronisés par Bridge.";
         manage: "Gérer mes banques";
         connect: "Connecter une banque";
         syncNow: "Synchroniser";
@@ -110,7 +109,6 @@ declare module "i18next" {
       };
       settings: {
         title: "Gestion de mes banques";
-        description: "Connexions bancaires, IBAN des fournisseurs et paiements de {{company}}.";
         back: "Retour aux comptes";
         tabs: {
           banks: "Banques";

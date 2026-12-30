@@ -54,10 +54,7 @@ export default function InformationsPage() {
   return (
     <PageStack>
       <div className="grid page-container grid-cols-[minmax(0,1fr)] gap-6 py-8">
-        <div className="grid gap-1">
-          <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-          <p className="text-muted-foreground text-sm">{t("page.description")}</p>
-        </div>
+        <h1 className="sr-only">{t("page.title")}</h1>
 
         <StickyTabBar>
           <Tabs value={tab} onValueChange={(v) => changeTab(v as LegalTab)} className="print:hidden">

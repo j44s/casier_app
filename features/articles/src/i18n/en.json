@@ -1,7 +1,6 @@
 {
   "page": {
-    "title": "Items",
-    "description": "Item catalog of {{company}}: goods, services, unit prices excl. VAT and VAT rates."
+    "title": "Items"
   },
   "tab": {
     "create": "Add an item",

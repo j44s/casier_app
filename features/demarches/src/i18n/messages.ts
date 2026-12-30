@@ -10,7 +10,6 @@ declare module "i18next" {
     demarches: {
       page: {
         title: "Démarches en ligne";
-        description: "Les portails administratifs utiles à votre entreprise. Ils s’ouvrent dans un nouvel onglet.";
         searchPlaceholder: "Rechercher une démarche (Kbis, TVA…)";
         searchLabel: "Rechercher une démarche";
         empty: "Aucune démarche ne correspond à « {{query}} ». Votre cabinet peut aussi s’en charger : écrivez-lui depuis la Messagerie.";

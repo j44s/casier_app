@@ -18,7 +18,6 @@ declare module "i18next" {
       };
       page: {
         title: "Achats";
-        description: "Factures fournisseurs de {{company}}.";
       };
       tabs: {
         factures: "Mes factures";

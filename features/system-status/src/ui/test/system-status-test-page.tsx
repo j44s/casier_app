@@ -116,21 +116,18 @@ export function SystemStatusTestPage() {
 
   return (
     <PageStack>
-      <div className="grid page-container gap-8 py-8">
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="grid gap-1.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <h1 className="text-2xl font-semibold">{t("test.title")}</h1>
-              <span className="bg-muted text-muted-foreground rounded border border-dashed px-2 py-0.5 text-[10px] font-semibold tracking-wide uppercase">
-                {t("test.badge")}
-              </span>
-            </div>
-            <p className="text-muted-foreground max-w-2xl text-sm">{t("test.description")}</p>
-          </div>
+      <div className="grid page-container gap-6 py-8">
+        <h1 className="sr-only">{t("test.title")}</h1>
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
+            <span className="bg-muted text-muted-foreground rounded border border-dashed px-2 py-0.5 text-[10px] font-semibold tracking-wide uppercase">
+              {t("test.badge")}
+            </span>
             <span className="bg-muted text-muted-foreground rounded-full px-3 py-1 text-xs font-medium tabular-nums">
               {t("test.activeCount", { count: allNotices.length })}
             </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
             <Button type="button" size="sm" variant={combinedActive ? "default" : "outline"} onClick={toggleCombined}>
               <Sparkles /> {combinedActive ? t("test.deactivateCombined") : t("test.scenarios.combined.title")}
             </Button>

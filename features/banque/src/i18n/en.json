@@ -1,7 +1,6 @@
 {
   "page": {
     "title": "Bank accounts",
-    "description": "Balances and transactions of {{company}}’s accounts, synced by Bridge.",
     "manage": "Manage my banks",
     "connect": "Connect a bank",
     "syncNow": "Sync",
@@ -101,7 +100,6 @@
   },
   "settings": {
     "title": "Manage my banks",
-    "description": "Bank connections, supplier IBANs and payments of {{company}}.",
     "back": "Back to accounts",
     "tabs": {
       "banks": "Banks",

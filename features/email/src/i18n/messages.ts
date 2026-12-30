@@ -10,7 +10,6 @@ declare module "i18next" {
     email: {
       settingsPage: {
         title: "Réglages des e-mails";
-        description: "Affichage de la boîte, tri automatique, libellés, expéditeurs bloqués, signature et réponse automatique.";
       };
       folders: {
         inbox: "Boîte de réception";

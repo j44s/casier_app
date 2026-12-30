@@ -62,7 +62,6 @@ declare module "i18next" {
       test: {
         badge: "Test";
         title: "État du système";
-        description: "Écran réservé au développement (NEXT_PUBLIC_SESSION_TEST_TOOLS=true) pour prévisualiser l’option D hybride avec des alertes prêtes à l’emploi ou personnalisées.";
         resetAll: "Tout réinitialiser";
         activeCount_zero: "Aucune alerte active";
         activeCount_one: "{{count}} alerte active";

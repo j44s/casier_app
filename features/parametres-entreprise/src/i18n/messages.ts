@@ -10,7 +10,6 @@ declare module "i18next" {
     "parametres-entreprise": {
       page: {
         title: "Paramètres de l’entreprise";
-        description: "Fiche de {{company}}, collecte des documents et accès au coffre.";
         missingBadge: "Champs à compléter";
       };
       tabs: {

@@ -6,9 +6,9 @@ import { useMemo, useState } from "react";
 import type * as React from "react";
 
 import { useServices } from "@casier/account/lib/access-store";
-import { useCurrentCompany } from "@casier/account/lib/current-company";
 import { localDay } from "@casier/core/dates";
 import { Button } from "@casier/ui/components/button";
+import { ButtonGroup } from "@casier/ui/components/button-group";
 import { PageStack } from "@casier/ui/components/page-stack";
 import { useTranslation } from "@casier/ui/hooks/use-i18n";
 import { cn } from "@casier/ui/lib/utils";
@@ -28,7 +28,6 @@ import { useMoney } from "./ui/use-money";
 export default function BanquePage() {
   const { t } = useTranslation(["banque", "common"]);
   const { money, when } = useMoney();
-  const company = useCurrentCompany();
   const { can } = useServices();
   const bank = useBanque();
   const [filters, setFilters] = useState<TransactionFilters>(NO_FILTERS);
@@ -56,15 +55,12 @@ export default function BanquePage() {
   return (
     <PageStack>
       <div className="grid page-container grid-cols-[minmax(0,1fr)] gap-6 py-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="grid gap-1">
-            <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-            <p className="text-muted-foreground text-sm">{t("page.description", { company: company.name })}</p>
-          </div>
-          <div className="flex items-center gap-2">
+        <h1 className="sr-only">{t("page.title")}</h1>
+        <div className="flex flex-wrap items-center justify-end gap-2">
+          <ButtonGroup>
             {bank.connections.length > 0 && (
               <Button variant="outline" size="sm" disabled={syncing} onClick={() => void bank.syncAll()}>
-                <RefreshCw className={cn(syncing && "animate-spin")} />
+                <RefreshCw className={cn({ "animate-spin": syncing })} />
                 {syncing
                   ? t("page.syncing")
                   : lastSync
@@ -75,7 +71,7 @@ export default function BanquePage() {
             <Button variant="outline" size="sm" nativeButton={false} render={<Link href="/banque/reglages" />}>
               <Settings2 /> {t("page.manage")}
             </Button>
-          </div>
+          </ButtonGroup>
         </div>
 
         {bank.connections.length === 0 ? (

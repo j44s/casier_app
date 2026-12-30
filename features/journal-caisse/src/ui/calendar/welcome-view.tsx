@@ -19,9 +19,7 @@ export function CalendarWelcomeView({ checks, canSettings }: CalendarWelcomeView
   const { t } = useTranslation("journal-caisse");
   return (
     <div className="grid gap-6">
-      <div className="grid gap-1">
-        <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-      </div>
+      <h1 className="sr-only">{t("page.title")}</h1>
       <div className="grid min-h-[26rem] place-content-center justify-items-center gap-5 rounded-2xl border border-dashed px-6 py-16 text-center">
         <span className="bg-muted text-muted-foreground grid size-16 place-items-center rounded-2xl">
           <Calculator className="size-8" />

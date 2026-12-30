@@ -1,7 +1,6 @@
 {
   "page": {
     "title": "Dashboard",
-    "description": "{{company}} · updated by your accounting firm on {{date}} · demo data",
     "period": "Period",
     "months_one": "{{count}} month",
     "months_other": "{{count}} months",

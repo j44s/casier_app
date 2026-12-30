@@ -10,7 +10,6 @@ declare module "i18next" {
     articles: {
       page: {
         title: "Articles";
-        description: "Base article de {{company}} : produits, prestations, prix HT et taux de TVA.";
       };
       tab: {
         create: "Ajouter un article";

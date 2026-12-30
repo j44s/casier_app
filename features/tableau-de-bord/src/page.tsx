@@ -8,8 +8,8 @@ import { useCurrentCompany } from "@casier/account/lib/current-company";
 import { Button } from "@casier/ui/components/button";
 import { PageStack } from "@casier/ui/components/page-stack";
 import { Skeleton } from "@casier/ui/components/skeleton";
+import { Segmented } from "@casier/ui/custom/segmented";
 import { useTranslation } from "@casier/ui/hooks/use-i18n";
-import { cn } from "@casier/ui/lib/utils";
 
 import { useDashboard } from "./application/use-dashboard";
 import { ChartCard, VizRoot } from "./ui/chart-kit";
@@ -22,7 +22,6 @@ import { OrdinalColumns } from "./ui/charts/ordinal-columns";
 import { RadialMeter } from "./ui/charts/radial-meter";
 import { RankedBars } from "./ui/charts/ranked-bars";
 import { SegmentedBar } from "./ui/charts/segmented-bar";
-import { useFormats } from "./ui/use-formats";
 
 const PERIODS = [3, 6, 12] as const;
 type Period = (typeof PERIODS)[number];
@@ -35,7 +34,6 @@ type Period = (typeof PERIODS)[number];
  */
 export default function TableauDeBordPage() {
   const { t } = useTranslation(["tableau-de-bord", "common"]);
-  const { dayMonth } = useFormats();
   const company = useCurrentCompany();
   const [period, setPeriod] = useState<Period>(12);
   // Calculé dans le navigateur seulement (mois et dates relatifs au jour) : squelette en attendant.
@@ -45,7 +43,7 @@ export default function TableauDeBordPage() {
     return (
       <PageStack>
         <div className="grid page-container gap-6 py-8">
-          <Skeleton className="h-8 w-60" />
+          <Skeleton className="ml-auto h-9 w-56" />
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {[0, 1, 2, 3].map((i) => (
               <Skeleton key={i} className="h-32 rounded-xl" />
@@ -68,31 +66,16 @@ export default function TableauDeBordPage() {
   return (
     <PageStack>
       <VizRoot className="grid page-container gap-6 py-8">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div className="grid gap-1">
-            <h1 className="text-2xl font-semibold">{t("page.title")}</h1>
-            <p className="text-muted-foreground text-sm">
-              {t("page.description", { company: company.name, date: dayMonth(data.lastUpdate) })}
-            </p>
-          </div>
+        <h1 className="sr-only">{t("page.title")}</h1>
+        <div className="flex flex-wrap items-center justify-end gap-3">
           {/* Filtre unique, au-dessus de tous les graphiques. */}
-          <div role="radiogroup" aria-label={t("page.period")} className="bg-muted inline-flex rounded-lg p-1">
-            {PERIODS.map((p) => (
-              <button
-                key={p}
-                type="button"
-                role="radio"
-                aria-checked={period === p}
-                onClick={() => setPeriod(p)}
-                className={cn("rounded-md px-3 py-1 text-sm transition-colors", {
-                  "bg-background font-medium shadow-sm": period === p,
-                  "text-muted-foreground hover:text-foreground": period !== p,
-                })}
-              >
-                {t("page.months", { count: p })}
-              </button>
-            ))}
-          </div>
+          <Segmented
+            variant="field"
+            label={t("page.period")}
+            value={String(period)}
+            options={PERIODS.map((p) => ({ value: String(p), label: t("page.months", { count: p }) }))}
+            onChange={(v) => setPeriod(Number(v) as Period)}
+          />
         </div>
 
         {/* ---------- indicateurs ---------- */}

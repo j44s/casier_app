@@ -1,7 +1,6 @@
 {
   "page": {
-    "title": "Articles",
-    "description": "Base article de {{company}} : produits, prestations, prix HT et taux de TVA."
+    "title": "Articles"
   },
   "tab": {
     "create": "Ajouter un article",

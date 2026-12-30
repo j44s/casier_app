@@ -1,7 +1,6 @@
 {
   "page": {
-    "title": "Ventes",
-    "description": "Devis et factures de {{company}}."
+    "title": "Ventes"
   },
   "tabs": {
     "devis": "Devis",

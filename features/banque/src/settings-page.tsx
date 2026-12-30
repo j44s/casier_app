@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { useServices } from "@casier/account/lib/access-store";
-import { useCurrentCompany } from "@casier/account/lib/current-company";
 import { Button } from "@casier/ui/components/button";
 import { PageStack } from "@casier/ui/components/page-stack";
 import { StickyTabBar, TabSlider } from "@casier/ui/components/tab-slider";
@@ -32,7 +31,6 @@ const tabFromHash = (): Tab => TABS.find((t) => `#${t.id}` === window.location.h
  */
 export default function BanqueSettingsPage() {
   const { t } = useTranslation("banque");
-  const company = useCurrentCompany();
   const { can } = useServices();
   const bank = useBanque();
   const [tab, setTab] = useState<Tab>("banques");
@@ -51,22 +49,11 @@ export default function BanqueSettingsPage() {
   return (
     <PageStack>
       <div className="grid page-container grid-cols-[minmax(0,1fr)] gap-6 py-8">
-        <div className="flex items-start gap-3">
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label={t("settings.back")}
-            title={t("settings.back")}
-            nativeButton={false}
-            render={<Link href="/banque" />}
-            className="-ml-2"
-          >
-            <ArrowLeft />
+        <h1 className="sr-only">{t("settings.title")}</h1>
+        <div className="flex items-center">
+          <Button variant="outline" size="sm" nativeButton={false} render={<Link href="/banque" />}>
+            <ArrowLeft /> {t("settings.back")}
           </Button>
-          <div className="grid gap-1">
-            <h1 className="text-2xl font-semibold">{t("settings.title")}</h1>
-            <p className="text-muted-foreground text-sm">{t("settings.description", { company: company.name })}</p>
-          </div>
         </div>
 
         <StickyTabBar>

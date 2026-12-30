@@ -53,7 +53,6 @@
   "test": {
     "badge": "Test",
     "title": "System status",
-    "description": "Development-only screen (NEXT_PUBLIC_SESSION_TEST_TOOLS=true) to preview hybrid Option D with preset or custom alerts.",
     "resetAll": "Reset all",
     "activeCount_zero": "No active alerts",
     "activeCount_one": "{{count}} active alert",

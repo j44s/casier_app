@@ -10,7 +10,6 @@ declare module "i18next" {
     informations: {
       page: {
         title: "Informations légales";
-        description: "Qui édite et héberge Casier, les conditions d’utilisation, l’usage de vos données personnelles, les cookies et nos certifications.";
       };
       tabs: {
         mentions: "Mentions légales";

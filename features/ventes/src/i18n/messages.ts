@@ -10,7 +10,6 @@ declare module "i18next" {
     ventes: {
       page: {
         title: "Ventes";
-        description: "Devis et factures de {{company}}.";
       };
       tabs: {
         devis: "Devis";
